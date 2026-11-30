@@ -178,12 +178,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Verene Transmissao Subholding S.A."
+        "example": "B3 S.A. Brasil, Bolsa, Balcao"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/equatorial-transmissao-sa-97153792"
+        "example": "https://www.fitchratings.com/entity/b3-sa-brasil-bolsa-balcao-97156065"
       }
     ]
   },
@@ -217,7 +217,7 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "R&G FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISEGMENTOS"
+        "example": "AV GLOBAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA"
       },
       {
         "name": "no_setor",
@@ -227,7 +227,7 @@
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29376"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29335"
       }
     ]
   },
@@ -239,12 +239,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "R&G FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISEGMENTOS"
+        "example": "AV GLOBAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29376"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29335"
       },
       {
         "name": "no_tipo_rating",
@@ -254,17 +254,17 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "A"
+        "example": "B-"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-11-26"
+        "example": "2026-11-30"
       },
       {
         "name": "de_acao_rating",
         "type": "str",
-        "example": "Encerramento"
+        "example": "Atribuição"
       },
       {
         "name": "de_outlook",
@@ -274,7 +274,7 @@
       {
         "name": "de_classe",
         "type": "str",
-        "example": "Senior"
+        "example": "Mezanino"
       },
       {
         "name": "de_escala",
@@ -291,12 +291,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "AÇO CEARENSE FIDC - SENIORES ÚNICA"
+        "example": "AÇO CEARENSE FIDC - SUBORDINADAS JÚNIOR"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.austin.com.br/Historico-Rating/5237/Aço_Cearense_FIDC_-_Seniores_Única"
+        "example": "https://www.austin.com.br/Historico-Rating/5241/Aço_Cearense_FIDC_-_Subordinadas_Júnior_"
       },
       {
         "name": "no_tipo_rating",
@@ -306,7 +306,7 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "brBBB-"
+        "example": "brCCC"
       },
       {
         "name": "de_rating_cp",
@@ -316,7 +316,7 @@
       {
         "name": "de_rating_lp",
         "type": "str",
-        "example": "brBBB-"
+        "example": "brCCC"
       },
       {
         "name": "dt_acao_rating",
@@ -336,7 +336,7 @@
       {
         "name": "link_relatorio",
         "type": "str",
-        "example": "https://www.austin.com.br/Relatorio/Rating/Aço_Cearense_FIDC/11646"
+        "example": "https://www.austin.com.br/Relatorio/Rating/Aço_Cearense_FIDC/11649"
       }
     ]
   },
@@ -348,27 +348,27 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Verene Transmissao Subholding S.A."
+        "example": "B3 S.A. Brasil, Bolsa, Balcao"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/equatorial-transmissao-sa-97153792"
+        "example": "https://www.fitchratings.com/entity/b3-sa-brasil-bolsa-balcao-97156065"
       },
       {
         "name": "no_tipo_rating",
         "type": "str",
-        "example": "National Long Term Rating"
+        "example": "Long Term Issuer Default Rating"
       },
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "AAA(bra)"
+        "example": "BB+"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-11-27"
+        "example": "2026-11-30"
       },
       {
         "name": "de_acao_rating",
