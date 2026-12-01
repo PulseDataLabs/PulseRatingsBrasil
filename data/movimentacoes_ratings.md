@@ -1,17 +1,17 @@
-# 📊 Relatório de Movimentações de Ratings (30/11/2026)
+# 📊 Relatório de Movimentações de Ratings (01/12/2026)
 
 *Painel consolidado de **Upgrades**, **Downgrades**, **Novos Ratings** e **Alterações de Perspectiva**.*
 
-*Período monitorado: **31/10/2026** a **30/11/2026**.*
+*Período monitorado: **31/10/2026** a **01/12/2026**.*
 
 ### 📈 Resumo Geral do Período Monitorado
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
 | 🟢 **Upgrades (Elevações)** | 7 | 24 | **31** |
-| 🔴 **Downgrades (Rebaixamentos)** | 7 | 41 | **48** |
-| 🔵 **Novos Ratings** | 9 | 45 | **54** |
+| 🔴 **Downgrades (Rebaixamentos)** | 7 | 42 | **49** |
+| 🔵 **Novos Ratings** | 9 | 43 | **52** |
 | 🟡 **Mudanças de Perspectiva** | 11 | 12 | **23** |
-| ⚪ **Ratings Retirados / Liquidados** | 1 | 4 | **5** |
+| ⚪ **Ratings Retirados / Liquidados** | 1 | 5 | **6** |
 
 ### 🟢 Elevações de Rating (Upgrades) — 31
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
@@ -23,7 +23,7 @@
 | Fitch | **UNIDAS LOCACOES SERVICOS** | Local Currency Long Term Issuer Default Rating | `BB-` | **`BB`** | `+1` | Estável | 04/11/2026 |
 | Fitch | **UNIDAS LOCACOES SERVICOS** | National Long Term Rating | `AA(bra)` | **`AA+(bra)`** | `+1` | Estável | 04/11/2026 |
 | Fitch | **VERTERA HOLDING** | National Long Term Rating | `A+(bra)` | **`AA-(bra)`** | `+1` | Estável | 19/11/2026 |
-| Liberum | **VIA CAPITAL ARTEMUS FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL** | Mezanino - Curto prazo | `CP5` | **`CP3`** | `+2` | Negativa | 30/11/2026 |
+| Liberum | **VIA CAPITAL ARTEMUS FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL** | Mezanino - Curto prazo | `CP5` | **`CP3`** | `+2` | Negativa | 01/12/2026 |
 | Liberum | **REALINVEST FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP4` | **`CP3`** | `+1` | Estável | 12/11/2026 |
 | Liberum | **REALINVEST FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Longo prazo | `BB` | **`BBB-`** | `+2` | Estável | 12/11/2026 |
 | Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS EMPIRICA OPORTUNA PRECATORIOS FEDERAIS** | Mezanino - Longo prazo | `BB-` | **`BBB`** | `+4` | Negativa | 12/11/2026 |
@@ -48,7 +48,7 @@
 | Fitch | **UNIDAS LOCACOES SERVICOS** | 21st Debentures Issuance - BRL 1 bln Floating CDI (Brazil) 2.35% bond/note 05-Jan-2032 | `AA(bra)` | **`AA+(bra)`** | `+1` | Estável | 04/11/2026 |
 | Fitch | **OPEA SECURITIZADORA 2025** | notes ser 3 | `AA+sf(bra)` | **`AAAsf(bra)`** | `+1` | Estável | 05/11/2026 |
 
-### 🔴 Rebaixamentos de Rating (Downgrades) — 48
+### 🔴 Rebaixamentos de Rating (Downgrades) — 49
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Liberum | **ESTADO ISRAEL** | Finanças Públicas | `AAA` | **`A`** | `-5` | Estável | 06/10/2026 |
@@ -69,10 +69,11 @@
 | Austin | **FIDC** | SUBORDINADAS MEZANINO | `brBB` | **`brB`** | `-3` | Estável | 22/02/2021 |
 | Austin | **FIDC** | SUBORDINADAS JÚNIOR | `brCC` | **`brC`** | `-1` | Estável | 09/09/2022 |
 | Austin | **FIDC** | ÚNICA | `brB-` | **`brCCC`** | `-2` | Estável | 15/06/2022 |
-| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBBB` | **`brBB-`** | `-4` | Negativa | 09/10/2025 |
+| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBBB` | **`brBB+`** | `-2` | Negativa | 09/10/2025 |
 | Fitch | **UTE GNA II GERACAO ENERGIA** | 1a serie - 2nd Debenture  BRL 375 mln bond/note 15-Dec-2045 | `AA-(bra)` | **`BBB-(bra)`** | `-6` | Em Observação | 05/11/2026 |
 | Fitch | **UTE GNA II GERACAO ENERGIA** | 2a serie - 2nd Debenture  BRL 375 mln bond/note 01-Dec-2042 | `AA-(bra)` | **`BBB-(bra)`** | `-6` | Em Observação | 05/11/2026 |
 | Fitch | **VIA MT 320 CONCESSIONARIA RODOVIAS** | BRL 135 mln bond/note 15-Dec-2036 | `BB(bra)` | **`CCC(bra)`** | `-6` | Estável | 10/11/2026 |
+| Fitch | **ENEL GREEN POWER DAMASCENA EOLICA** | BRL 4 mln bond/note 15-Jun-2029 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **ENEL GREEN POWER MANICOBA EOLICA** | BRL 3 mln bond/note 15-Dec-2028 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **ENEL GREEN POWER VOLTA GRANDE** | BRL 156 mln bond/note 15-Oct-2029 | `AAA(bra)` | **`AA+(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **COMPANHIA ENERGETICA CEARA** | Enel CE 12th 2nd Tranche BRL 500 mln Floating IPCA (Brazil) 8.3% bond/note 15-May-2030 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
@@ -119,15 +120,15 @@
 | Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS CONCREDITO RESPONSABILIDADE ILIMITADA** | Mezanino - Longo prazo | `BBB+` | Negativa | **Estável** | 03/11/2026 |
 | Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS CONCREDITO RESPONSABILIDADE ILIMITADA** | Senior - Longo prazo | `AA` | Negativa | **Estável** | 03/11/2026 |
 | Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS CONCREDITO RESPONSABILIDADE ILIMITADA** | Senior - Curto prazo | `CP1` | Negativa | **Estável** | 03/11/2026 |
-| Liberum | **VIA CAPITAL ARTEMUS FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL** | Subordinada - Longo prazo | `CCC` | Negativa | **Estável** | 30/11/2026 |
-| Liberum | **CAPITAL FINANCAS FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Longo prazo | `BBB+` | Estável | **Negativa** | 30/11/2026 |
-| Liberum | **CAPITAL FINANCAS FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP3` | Estável | **Negativa** | 30/11/2026 |
-| Liberum | **ARGENTA FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP3` | Estável | **Negativa** | 30/11/2026 |
+| Liberum | **VIA CAPITAL ARTEMUS FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL** | Subordinada - Longo prazo | `CCC` | Negativa | **Estável** | 01/12/2026 |
+| Liberum | **CAPITAL FINANCAS FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Longo prazo | `BBB+` | Estável | **Negativa** | 01/12/2026 |
+| Liberum | **CAPITAL FINANCAS FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP3` | Estável | **Negativa** | 01/12/2026 |
+| Liberum | **ARGENTA FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP3` | Estável | **Negativa** | 01/12/2026 |
 | Moody's | **RODOVIAS INTEGRADAS OESTE** | 14ª Emissão de Debêntures - Série Única | `AA.br` | Estável | **Positiva** | 30/10/2026 |
 | Fitch | **GSH PARTICIPACOES** | BRL 13.78 mln bond/note | `A(bra)` | Em Observação | **Estável** | 16/11/2026 |
 | Fitch | **VERENE TRANSMISSAO SUBHOLDING** | BRL 800 mln bond/note 15-Mar-2036 | `AAA(bra)` | Em Observação | **Estável** | 27/11/2026 |
 
-### 🔵 Novos Ratings Atribuídos (54)
+### 🔵 Novos Ratings Atribuídos (52)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Moody's | **GUARARAPES CONFECCOES** | Rating de Emissor | **`AA-.br`** | Estável | 06/11/2026 |
@@ -154,23 +155,24 @@
 | Fitch | **VERDE TRANSMISSAO ENERGIA** | Debentures 3rd Issuance | **`AAA(bra)`** | Estável | 09/11/2026 |
 | Fitch | **VERDE TRANSMISSAO ENERGIA** | Debentures 2nd Issuance | **`AAA(bra)`** | Estável | 09/11/2026 |
 | Fitch | **BURITI TRANSMISSAO ENERGIA** | BRL 618 mln Floating IPCA (Brazil) 7.01% bond/note 15-Mar-2050 | **`AAA(bra)`** | Estável | 09/11/2026 |
-| Fitch | **PARANA** | BRL 24 mln Floating bond/note 15-Mar-2028 | **`AAA(bra)`** | Estável | 09/11/2026 |
 | Austin | **REAL INVESTOR CREDITO ESTRUTURADO 30 FIC FIDC** | ÚNICA | **`brAA-`** | Estável | 10/11/2026 |
 | Moody's | **UNIDAS LOCADORA** | 5ª Emissão de Debentures | **`AA+.br`** | Estável | 11/11/2026 |
 | Moody's | **UNIDAS LOCADORA** | 5ª Emissão de Debêntures - Série Única | **`AA+.br`** | Estável | 11/11/2026 |
 | Moody's | **BRK AMBIENTAL PARTICIPACOES** | 16ª Emissão de Debentures - Série Única | **`A+.br`** | Estável | 13/11/2026 |
 | Moody's | **AFINITTY FUNDO INVESTIMENTO COTAS FUNDO INVESTIMENTO DIREITOS CEDITORIOS** | 6ª Série de Cotas Seniores | **`A+.br (sf)`** | Estável | 16/11/2026 |
-| *...e mais 24 novos ratings.* | | | | | |
+| Moody's | **AFINITTY FUNDO INVESTIMENTO COTAS FUNDO INVESTIMENTO DIREITOS CEDITORIOS** | 7ª Série de Cotas Seniores | **`A+.br (sf)`** | Estável | 16/11/2026 |
+| *...e mais 22 novos ratings.* | | | | | |
 
-### ⚪ Ratings Retirados / Liquidados (5)
+### ⚪ Ratings Retirados / Liquidados (6)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **COMPANHIA PARAIBANA GAS PBGAS** | National Long Term Rating | `A(bra)` | Negativa | 05/11/2026 |
+| Fitch | **OPEA SECURITIZADORA 2019** | notes ser 1 | `AAAsf(bra)` | Estável | 05/12/2019 |
 | Fitch | **CREDITO UNIVERSITARIO FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | notes | `AAsf(bra)` | Estável | 04/11/2026 |
 | Fitch | **TRUSTHUB SECURITIZADORA 2022** | commercial paper ser 4 | `BBBsf(bra)` | Em Observação | 25/11/2026 |
 | Fitch | **BEFLY FIDC** | notes ser 2 | `AAAsf(bra)` | Em Observação | 18/11/2026 |
 | Fitch | **EMPREENDIMENTOS PAGUE MENOS** | BRL 100 mln / 6th debenture / tranche 1 / NOV.2026 | `AA-(bra)` | Estável | 05/11/2026 |
 
 ---
-### ⚡ Movimentações da Última Captura Diária (28/11/2026 → 30/11/2026)
-*Total nas últimas 24h: 🟢 2 upgrades | 🔴 2 downgrades | 🔵 4 novos | 🟡 0 perspectivas | ⚪ 1 retirados.*
+### ⚡ Movimentações da Última Captura Diária (30/11/2026 → 01/12/2026)
+*Total nas últimas 24h: 🟢 1 upgrades | 🔴 0 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 1 retirados.*
