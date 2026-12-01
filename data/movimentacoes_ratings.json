@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T02:27:46.018480",
+  "timestamp": "2026-12-01T10:46:18.484770",
   "dt_atual": "2026-12-01",
   "dt_anterior": "2026-11-30",
   "resumo": {
@@ -7,8 +7,8 @@
     "upgrades_emissoes": 24,
     "total_upgrades": 31,
     "downgrades_emissores": 7,
-    "downgrades_emissoes": 42,
-    "total_downgrades": 49,
+    "downgrades_emissoes": 43,
+    "total_downgrades": 50,
     "novos_emissores": 9,
     "novos_emissoes": 43,
     "total_novos": 52,
@@ -16,8 +16,8 @@
     "outlooks_emissoes": 12,
     "total_outlooks": 23,
     "retirados_emissores": 1,
-    "retirados_emissoes": 5,
-    "total_retirados": 6
+    "retirados_emissoes": 4,
+    "total_retirados": 5
   },
   "periodo_recente": {
     "dt_atual": "2026-12-01",
@@ -27,8 +27,8 @@
       "upgrades_emissoes": 24,
       "total_upgrades": 31,
       "downgrades_emissores": 7,
-      "downgrades_emissoes": 42,
-      "total_downgrades": 49,
+      "downgrades_emissoes": 43,
+      "total_downgrades": 50,
       "novos_emissores": 9,
       "novos_emissoes": 43,
       "total_novos": 52,
@@ -36,8 +36,8 @@
       "outlooks_emissoes": 12,
       "total_outlooks": 23,
       "retirados_emissores": 1,
-      "retirados_emissoes": 5,
-      "total_retirados": 6
+      "retirados_emissoes": 4,
+      "total_retirados": 5
     },
     "emissores": {
       "tipo": "emissores",
@@ -1017,17 +1017,31 @@
         },
         {
           "agencia": "Austin",
+          "emissor": "HIGH YIELD YALEEH FIDC",
+          "cnpj_emissor": "",
+          "instrumento": "SUBORDINADAS PREFERENCIAIS",
+          "dt_acao": "2024-03-06",
+          "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+          "rating_anterior": "brBBB+",
+          "rating_atual": "brBBB-",
+          "outlook_anterior": "Estável",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "DOWNGRADE",
+          "variacao_notches": "-2"
+        },
+        {
+          "agencia": "Austin",
           "emissor": "FICTOR INVEST FIDC",
           "cnpj_emissor": "12536691000121",
           "instrumento": "SUBORDINADAS MEZANINO",
           "dt_acao": "2025-10-09",
-          "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+          "link": "https://www.austin.com.br/Historico-Rating/5036/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
           "rating_anterior": "brBBB",
-          "rating_atual": "brBB+",
+          "rating_atual": "brBB",
           "outlook_anterior": "Negativa",
           "outlook_atual": "Negativa",
           "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-2"
+          "variacao_notches": "-3"
         },
         {
           "agencia": "Fitch",
@@ -1073,6 +1087,20 @@
         },
         {
           "agencia": "Fitch",
+          "emissor": "ENEL GREEN POWER VOLTA GRANDE",
+          "cnpj_emissor": "25176391000120",
+          "instrumento": "BRL 156 mln bond/note 15-Oct-2029",
+          "dt_acao": "2026-11-19",
+          "link": "https://www.fitchratings.com/entity/enel-green-power-volta-grande-sa-96819597#issues",
+          "rating_anterior": "AAA(bra)",
+          "rating_atual": "AA+(bra)",
+          "outlook_anterior": "Em Observação",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "DOWNGRADE",
+          "variacao_notches": "-1"
+        },
+        {
+          "agencia": "Fitch",
           "emissor": "ENEL GREEN POWER DAMASCENA EOLICA",
           "cnpj_emissor": "",
           "instrumento": "BRL 4 mln bond/note 15-Jun-2029",
@@ -1094,20 +1122,6 @@
           "link": "https://www.fitchratings.com/entity/enel-green-power-manicoba-eolica-sa-96386802#issues",
           "rating_anterior": "AA+(bra)",
           "rating_atual": "AA(bra)",
-          "outlook_anterior": "Em Observação",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-1"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "ENEL GREEN POWER VOLTA GRANDE",
-          "cnpj_emissor": "25176391000120",
-          "instrumento": "BRL 156 mln bond/note 15-Oct-2029",
-          "dt_acao": "2026-11-19",
-          "link": "https://www.fitchratings.com/entity/enel-green-power-volta-grande-sa-96819597#issues",
-          "rating_anterior": "AAA(bra)",
-          "rating_atual": "AA+(bra)",
           "outlook_anterior": "Em Observação",
           "outlook_atual": "Estável",
           "tipo_movimento": "DOWNGRADE",
@@ -2133,20 +2147,6 @@
       "retirados": [
         {
           "agencia": "Fitch",
-          "emissor": "OPEA SECURITIZADORA 2019",
-          "cnpj_emissor": "02.773.542/0001-22",
-          "instrumento": "notes ser 1",
-          "dt_acao": "2019-12-05",
-          "link": "https://www.fitchratings.com/entity/rb-capital-companhia-de-securitizacao-2019-232-233-vci-96808579#issues",
-          "rating_anterior": "AAAsf(bra)",
-          "rating_atual": "WDsf(bra)",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "RETIRADO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Fitch",
           "emissor": "CREDITO UNIVERSITARIO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
           "cnpj_emissor": "08417544000165",
           "instrumento": "notes",
@@ -2212,8 +2212,8 @@
       "upgrades_emissoes": 1,
       "total_upgrades": 1,
       "downgrades_emissores": 0,
-      "downgrades_emissoes": 0,
-      "total_downgrades": 0,
+      "downgrades_emissoes": 1,
+      "total_downgrades": 1,
       "novos_emissores": 0,
       "novos_emissoes": 0,
       "total_novos": 0,
@@ -2221,8 +2221,8 @@
       "outlooks_emissoes": 0,
       "total_outlooks": 0,
       "retirados_emissores": 0,
-      "retirados_emissoes": 1,
-      "total_retirados": 1
+      "retirados_emissoes": 0,
+      "total_retirados": 0
     },
     "emissores": {
       "tipo": "emissores",
@@ -2245,34 +2245,34 @@
           "cnpj_emissor": "12536691000121",
           "instrumento": "SUBORDINADAS MEZANINO",
           "dt_acao": "2025-10-09",
-          "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+          "link": "https://www.austin.com.br/Historico-Rating/5036/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
           "rating_anterior": "brBB-",
-          "rating_atual": "brBB+",
+          "rating_atual": "brBB",
           "outlook_anterior": "Negativa",
           "outlook_atual": "Negativa",
           "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+2"
+          "variacao_notches": "+1"
         }
       ],
-      "downgrades": [],
-      "novos": [],
-      "outlooks": [],
-      "retirados": [
+      "downgrades": [
         {
-          "agencia": "Fitch",
-          "emissor": "OPEA SECURITIZADORA 2019",
-          "cnpj_emissor": "02.773.542/0001-22",
-          "instrumento": "notes ser 1",
-          "dt_acao": "2019-12-05",
-          "link": "https://www.fitchratings.com/entity/rb-capital-companhia-de-securitizacao-2019-232-233-vci-96808579#issues",
-          "rating_anterior": "AAAsf(bra)",
-          "rating_atual": "WDsf(bra)",
+          "agencia": "Austin",
+          "emissor": "HIGH YIELD YALEEH FIDC",
+          "cnpj_emissor": "",
+          "instrumento": "SUBORDINADAS PREFERENCIAIS",
+          "dt_acao": "2024-03-06",
+          "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+          "rating_anterior": "brBBB+",
+          "rating_atual": "brBBB-",
           "outlook_anterior": "Estável",
           "outlook_atual": "Estável",
-          "tipo_movimento": "RETIRADO",
-          "variacao_notches": "—"
+          "tipo_movimento": "DOWNGRADE",
+          "variacao_notches": "-2"
         }
-      ]
+      ],
+      "novos": [],
+      "outlooks": [],
+      "retirados": []
     }
   },
   "movimentacoes": [
@@ -2908,6 +2908,23 @@
     },
     {
       "agencia": "Fitch",
+      "emissor": "ENEL GREEN POWER VOLTA GRANDE",
+      "cnpj_emissor": "25176391000120",
+      "instrumento": "BRL 156 mln bond/note 15-Oct-2029",
+      "dt_acao": "2026-11-19",
+      "link": "https://www.fitchratings.com/entity/enel-green-power-volta-grande-sa-96819597#issues",
+      "rating_anterior": "AAA(bra)",
+      "rating_atual": "AA+(bra)",
+      "outlook_anterior": "Em Observação",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "DOWNGRADE",
+      "variacao_notches": "-1",
+      "categoria": "Emissão",
+      "tipo": "DOWNGRADE",
+      "dt_captura": "2026-12-01"
+    },
+    {
+      "agencia": "Fitch",
       "emissor": "ENEL GREEN POWER DAMASCENA EOLICA",
       "cnpj_emissor": "",
       "instrumento": "BRL 4 mln bond/note 15-Jun-2029",
@@ -2932,23 +2949,6 @@
       "link": "https://www.fitchratings.com/entity/enel-green-power-manicoba-eolica-sa-96386802#issues",
       "rating_anterior": "AA+(bra)",
       "rating_atual": "AA(bra)",
-      "outlook_anterior": "Em Observação",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-1",
-      "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-01"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "ENEL GREEN POWER VOLTA GRANDE",
-      "cnpj_emissor": "25176391000120",
-      "instrumento": "BRL 156 mln bond/note 15-Oct-2029",
-      "dt_acao": "2026-11-19",
-      "link": "https://www.fitchratings.com/entity/enel-green-power-volta-grande-sa-96819597#issues",
-      "rating_anterior": "AAA(bra)",
-      "rating_atual": "AA+(bra)",
       "outlook_anterior": "Em Observação",
       "outlook_atual": "Estável",
       "tipo_movimento": "DOWNGRADE",
@@ -4612,13 +4612,13 @@
       "cnpj_emissor": "12536691000121",
       "instrumento": "SUBORDINADAS MEZANINO",
       "dt_acao": "2025-10-09",
-      "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+      "link": "https://www.austin.com.br/Historico-Rating/5036/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
       "rating_anterior": "brBBB",
-      "rating_atual": "brBB+",
+      "rating_atual": "brBB",
       "outlook_anterior": "Negativa",
       "outlook_atual": "Negativa",
       "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-2",
+      "variacao_notches": "-3",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
       "dt_captura": "2026-12-01"
@@ -4637,6 +4637,23 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
+      "dt_captura": "2026-12-01"
+    },
+    {
+      "agencia": "Austin",
+      "emissor": "HIGH YIELD YALEEH FIDC",
+      "cnpj_emissor": "",
+      "instrumento": "SUBORDINADAS PREFERENCIAIS",
+      "dt_acao": "2024-03-06",
+      "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+      "rating_anterior": "brBBB+",
+      "rating_atual": "brBBB-",
+      "outlook_anterior": "Estável",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "DOWNGRADE",
+      "variacao_notches": "-2",
+      "categoria": "Emissão",
+      "tipo": "DOWNGRADE",
       "dt_captura": "2026-12-01"
     },
     {
@@ -4874,23 +4891,6 @@
       "variacao_notches": "+4",
       "categoria": "Emissão",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-01"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "OPEA SECURITIZADORA 2019",
-      "cnpj_emissor": "02.773.542/0001-22",
-      "instrumento": "notes ser 1",
-      "dt_acao": "2019-12-05",
-      "link": "https://www.fitchratings.com/entity/rb-capital-companhia-de-securitizacao-2019-232-233-vci-96808579#issues",
-      "rating_anterior": "AAAsf(bra)",
-      "rating_atual": "WDsf(bra)",
-      "outlook_anterior": "Estável",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "RETIRADO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "RETIRADO",
       "dt_captura": "2026-12-01"
     }
   ],
@@ -113622,17 +113622,31 @@
       },
       {
         "agencia": "Austin",
+        "emissor": "HIGH YIELD YALEEH FIDC",
+        "cnpj_emissor": "",
+        "instrumento": "SUBORDINADAS PREFERENCIAIS",
+        "dt_acao": "2024-03-06",
+        "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+        "rating_anterior": "brBBB+",
+        "rating_atual": "brBBB-",
+        "outlook_anterior": "Estável",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "DOWNGRADE",
+        "variacao_notches": "-2"
+      },
+      {
+        "agencia": "Austin",
         "emissor": "FICTOR INVEST FIDC",
         "cnpj_emissor": "12536691000121",
         "instrumento": "SUBORDINADAS MEZANINO",
         "dt_acao": "2025-10-09",
-        "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+        "link": "https://www.austin.com.br/Historico-Rating/5036/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
         "rating_anterior": "brBBB",
-        "rating_atual": "brBB+",
+        "rating_atual": "brBB",
         "outlook_anterior": "Negativa",
         "outlook_atual": "Negativa",
         "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-2"
+        "variacao_notches": "-3"
       },
       {
         "agencia": "Fitch",
@@ -113678,6 +113692,20 @@
       },
       {
         "agencia": "Fitch",
+        "emissor": "ENEL GREEN POWER VOLTA GRANDE",
+        "cnpj_emissor": "25176391000120",
+        "instrumento": "BRL 156 mln bond/note 15-Oct-2029",
+        "dt_acao": "2026-11-19",
+        "link": "https://www.fitchratings.com/entity/enel-green-power-volta-grande-sa-96819597#issues",
+        "rating_anterior": "AAA(bra)",
+        "rating_atual": "AA+(bra)",
+        "outlook_anterior": "Em Observação",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "DOWNGRADE",
+        "variacao_notches": "-1"
+      },
+      {
+        "agencia": "Fitch",
         "emissor": "ENEL GREEN POWER DAMASCENA EOLICA",
         "cnpj_emissor": "",
         "instrumento": "BRL 4 mln bond/note 15-Jun-2029",
@@ -113699,20 +113727,6 @@
         "link": "https://www.fitchratings.com/entity/enel-green-power-manicoba-eolica-sa-96386802#issues",
         "rating_anterior": "AA+(bra)",
         "rating_atual": "AA(bra)",
-        "outlook_anterior": "Em Observação",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-1"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "ENEL GREEN POWER VOLTA GRANDE",
-        "cnpj_emissor": "25176391000120",
-        "instrumento": "BRL 156 mln bond/note 15-Oct-2029",
-        "dt_acao": "2026-11-19",
-        "link": "https://www.fitchratings.com/entity/enel-green-power-volta-grande-sa-96819597#issues",
-        "rating_anterior": "AAA(bra)",
-        "rating_atual": "AA+(bra)",
         "outlook_anterior": "Em Observação",
         "outlook_atual": "Estável",
         "tipo_movimento": "DOWNGRADE",
@@ -114736,20 +114750,6 @@
       }
     ],
     "retirados": [
-      {
-        "agencia": "Fitch",
-        "emissor": "OPEA SECURITIZADORA 2019",
-        "cnpj_emissor": "02.773.542/0001-22",
-        "instrumento": "notes ser 1",
-        "dt_acao": "2019-12-05",
-        "link": "https://www.fitchratings.com/entity/rb-capital-companhia-de-securitizacao-2019-232-233-vci-96808579#issues",
-        "rating_anterior": "AAAsf(bra)",
-        "rating_atual": "WDsf(bra)",
-        "outlook_anterior": "Estável",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "RETIRADO",
-        "variacao_notches": "—"
-      },
       {
         "agencia": "Fitch",
         "emissor": "CREDITO UNIVERSITARIO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
