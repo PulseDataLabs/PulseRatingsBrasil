@@ -5,35 +5,35 @@ window.PULSERATINGS_LAST_UPDATES = {
   },
   "ratings_emissores.csv": {
     "min": "2026-06-05",
-    "max": "2026-12-01"
+    "max": "2026-12-02"
   },
   "ratings_emissoes.csv": {
     "min": "2026-06-08",
-    "max": "2026-12-01"
+    "max": "2026-12-02"
   },
   "fitch_emissores.csv": {
-    "min": "2026-12-01",
-    "max": "2026-12-01"
+    "min": "2026-12-02",
+    "max": "2026-12-02"
   },
   "austin_emissores.csv": {
-    "min": "2026-12-01",
-    "max": "2026-12-01"
+    "min": "2026-12-02",
+    "max": "2026-12-02"
   },
   "liberum_emissores.csv": {
-    "min": "2026-12-01",
-    "max": "2026-12-01"
+    "min": "2026-12-02",
+    "max": "2026-12-02"
   },
   "liberum_ratings.csv": {
     "min": "2026-08-04",
-    "max": "2026-12-01"
+    "max": "2026-12-02"
   },
   "austin_ratings.csv": {
     "min": "2026-09-04",
-    "max": "2026-12-01"
+    "max": "2026-12-02"
   },
   "fitch_ratings.csv": {
     "min": "2026-06-05",
-    "max": "2026-12-01"
+    "max": "2026-12-02"
   },
   "moodys_emissores.csv": {
     "min": "2026-11-30",
