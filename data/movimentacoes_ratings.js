@@ -1,43 +1,43 @@
 window.PULSERATINGS_MOVIMENTACOES = {
-  "timestamp": "2026-12-03T08:36:28.827138",
+  "timestamp": "2026-12-03T14:32:40.573765",
   "dt_atual": "2026-12-03",
   "dt_anterior": "2026-12-02",
   "resumo": {
     "upgrades_emissores": 6,
-    "upgrades_emissoes": 23,
-    "total_upgrades": 29,
+    "upgrades_emissoes": 25,
+    "total_upgrades": 31,
     "downgrades_emissores": 7,
-    "downgrades_emissoes": 49,
-    "total_downgrades": 56,
+    "downgrades_emissoes": 50,
+    "total_downgrades": 57,
     "novos_emissores": 9,
-    "novos_emissoes": 44,
-    "total_novos": 53,
+    "novos_emissoes": 45,
+    "total_novos": 54,
     "outlooks_emissores": 11,
     "outlooks_emissoes": 10,
     "total_outlooks": 21,
     "retirados_emissores": 1,
-    "retirados_emissoes": 8,
-    "total_retirados": 9
+    "retirados_emissoes": 7,
+    "total_retirados": 8
   },
   "periodo_recente": {
     "dt_atual": "2026-12-03",
     "dt_anterior": "2026-11-03",
     "resumo": {
       "upgrades_emissores": 6,
-      "upgrades_emissoes": 23,
-      "total_upgrades": 29,
+      "upgrades_emissoes": 25,
+      "total_upgrades": 31,
       "downgrades_emissores": 7,
-      "downgrades_emissoes": 49,
-      "total_downgrades": 56,
+      "downgrades_emissoes": 50,
+      "total_downgrades": 57,
       "novos_emissores": 9,
-      "novos_emissoes": 44,
-      "total_novos": 53,
+      "novos_emissoes": 45,
+      "total_novos": 54,
       "outlooks_emissores": 11,
       "outlooks_emissoes": 10,
       "total_outlooks": 21,
       "retirados_emissores": 1,
-      "retirados_emissoes": 8,
-      "total_retirados": 9
+      "retirados_emissoes": 7,
+      "total_retirados": 8
     },
     "emissores": {
       "tipo": "emissores",
@@ -689,6 +689,34 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "variacao_notches": "+1"
         },
         {
+          "agencia": "Liberum",
+          "emissor": "IN",
+          "cnpj_emissor": "05208211001703",
+          "instrumento": "Mezanino - Curto prazo",
+          "dt_acao": "2022-12-20",
+          "link": "https://www.liberumratings.com.br/detalhes-ativo/25370",
+          "rating_anterior": "CP5",
+          "rating_atual": "CP3",
+          "outlook_anterior": "Estável",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "UPGRADE",
+          "variacao_notches": "+2"
+        },
+        {
+          "agencia": "Liberum",
+          "emissor": "IN",
+          "cnpj_emissor": "05208211001703",
+          "instrumento": "Mezanino - Longo prazo",
+          "dt_acao": "2022-12-20",
+          "link": "https://www.liberumratings.com.br/detalhes-ativo/25370",
+          "rating_anterior": "CCC",
+          "rating_atual": "BBB-",
+          "outlook_anterior": "Estável",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "UPGRADE",
+          "variacao_notches": "+8"
+        },
+        {
           "agencia": "Fitch",
           "emissor": "FACTA INSS CB FIDC",
           "cnpj_emissor": "35946113000169",
@@ -1041,6 +1069,20 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "outlook_atual": "Estável",
           "tipo_movimento": "DOWNGRADE",
           "variacao_notches": "-5"
+        },
+        {
+          "agencia": "Austin",
+          "emissor": "FICTOR INVEST FIDC",
+          "cnpj_emissor": "12536691000121",
+          "instrumento": "SUBORDINADAS MEZANINO",
+          "dt_acao": "2025-10-09",
+          "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+          "rating_anterior": "brBBB",
+          "rating_atual": "brBB+",
+          "outlook_anterior": "Negativa",
+          "outlook_atual": "Negativa",
+          "tipo_movimento": "DOWNGRADE",
+          "variacao_notches": "-2"
         },
         {
           "agencia": "Fitch",
@@ -1480,7 +1522,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
         {
           "agencia": "Fitch",
           "emissor": "APIUNA PARTICIPACOES",
-          "cnpj_emissor": "49272860000173",
+          "cnpj_emissor": "",
           "instrumento": "BRL 370 mln 8.896% bond/note 15-Dec-2043",
           "dt_acao": "2026-11-25",
           "link": "https://www.fitchratings.com/entity/apiuna-participacoes-s-a-97828981#issues",
@@ -1649,7 +1691,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
         {
           "agencia": "Fitch",
           "emissor": "BURITI TRANSMISSAO ENERGIA",
-          "cnpj_emissor": "47290852000124",
+          "cnpj_emissor": "",
           "instrumento": "BRL bond/note",
           "dt_acao": "2026-11-09",
           "link": "https://www.fitchratings.com/entity/buriti-transmissao-de-energia-sa-97965586#issues",
@@ -1660,8 +1702,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
         },
         {
           "agencia": "Fitch",
-          "emissor": "VERDE TRANSMISSAO ENERGIA",
-          "cnpj_emissor": "",
+          "emissor": "ARCOVERDE TRANSMISSAO ENERGIA",
+          "cnpj_emissor": "28008887000183",
           "instrumento": "Debentures 3rd Issuance",
           "dt_acao": "2026-11-09",
           "link": "https://www.fitchratings.com/entity/verde-transmissao-de-energia-sa-97966028#issues",
@@ -1672,8 +1714,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
         },
         {
           "agencia": "Fitch",
-          "emissor": "VERDE TRANSMISSAO ENERGIA",
-          "cnpj_emissor": "",
+          "emissor": "ARCOVERDE TRANSMISSAO ENERGIA",
+          "cnpj_emissor": "28008887000183",
           "instrumento": "Debentures 2nd Issuance",
           "dt_acao": "2026-11-09",
           "link": "https://www.fitchratings.com/entity/verde-transmissao-de-energia-sa-97966028#issues",
@@ -1685,7 +1727,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
         {
           "agencia": "Fitch",
           "emissor": "BURITI TRANSMISSAO ENERGIA",
-          "cnpj_emissor": "47290852000124",
+          "cnpj_emissor": "",
           "instrumento": "BRL 618 mln Floating IPCA (Brazil) 7.01% bond/note 15-Mar-2050",
           "dt_acao": "2026-11-09",
           "link": "https://www.fitchratings.com/entity/buriti-transmissao-de-energia-sa-97965586#issues",
@@ -1983,6 +2025,18 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "variacao_notches": "—"
         },
         {
+          "agencia": "Fitch",
+          "emissor": "BRK AMBIENTAL",
+          "cnpj_emissor": "05380441000180",
+          "instrumento": "BRL 474 mln Floating bond/note 20-Dec-2027",
+          "dt_acao": "2026-11-30",
+          "link": "https://www.fitchratings.com/entity/brk-ambiental-manso-sa-94377892#issues",
+          "rating_atual": "AAA(bra)",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
           "agencia": "Liberum",
           "emissor": "AV GLOBAL FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
           "cnpj_emissor": "44680388000194",
@@ -2190,20 +2244,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "retirados": [
         {
           "agencia": "Fitch",
-          "emissor": "OPEA SECURITIZADORA 2019",
-          "cnpj_emissor": "02.773.542/0001-22",
-          "instrumento": "notes ser 1",
-          "dt_acao": "2019-12-05",
-          "link": "https://www.fitchratings.com/entity/rb-capital-companhia-de-securitizacao-2019-232-233-vci-96808579#issues",
-          "rating_anterior": "AAAsf(bra)",
-          "rating_atual": "WDsf(bra)",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "RETIRADO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Fitch",
           "emissor": "CREDITO UNIVERSITARIO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
           "cnpj_emissor": "08417544000165",
           "instrumento": "notes",
@@ -2321,8 +2361,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "outlooks_emissoes": 0,
       "total_outlooks": 1,
       "retirados_emissores": 0,
-      "retirados_emissoes": 3,
-      "total_retirados": 3
+      "retirados_emissoes": 2,
+      "total_retirados": 2
     },
     "emissores": {
       "tipo": "emissores",
@@ -2373,13 +2413,13 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "cnpj_emissor": "12536691000121",
           "instrumento": "SUBORDINADAS MEZANINO",
           "dt_acao": "2025-10-09",
-          "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+          "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
           "rating_anterior": "brBB-",
-          "rating_atual": "brBBB",
+          "rating_atual": "brBB+",
           "outlook_anterior": "Negativa",
           "outlook_atual": "Negativa",
           "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+4"
+          "variacao_notches": "+2"
         }
       ],
       "downgrades": [
@@ -2428,20 +2468,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
       ],
       "outlooks": [],
       "retirados": [
-        {
-          "agencia": "Fitch",
-          "emissor": "OPEA SECURITIZADORA 2019",
-          "cnpj_emissor": "02.773.542/0001-22",
-          "instrumento": "notes ser 1",
-          "dt_acao": "2019-12-05",
-          "link": "https://www.fitchratings.com/entity/rb-capital-companhia-de-securitizacao-2019-232-233-vci-96808579#issues",
-          "rating_anterior": "AAAsf(bra)",
-          "rating_atual": "WDsf(bra)",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "RETIRADO",
-          "variacao_notches": "—"
-        },
         {
           "agencia": "Fitch",
           "emissor": "OPEA SECURITIZADORA 2026",
@@ -2769,6 +2795,21 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "dt_captura": "2026-12-03"
     },
     {
+      "agencia": "Fitch",
+      "emissor": "BRK AMBIENTAL",
+      "cnpj_emissor": "05380441000180",
+      "instrumento": "BRL 474 mln Floating bond/note 20-Dec-2027",
+      "dt_acao": "2026-11-30",
+      "link": "https://www.fitchratings.com/entity/brk-ambiental-manso-sa-94377892#issues",
+      "rating_atual": "AAA(bra)",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-03"
+    },
+    {
       "agencia": "Liberum",
       "emissor": "AV GLOBAL FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
       "cnpj_emissor": "44680388000194",
@@ -2994,7 +3035,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
     {
       "agencia": "Fitch",
       "emissor": "APIUNA PARTICIPACOES",
-      "cnpj_emissor": "49272860000173",
+      "cnpj_emissor": "",
       "instrumento": "BRL 370 mln 8.896% bond/note 15-Dec-2043",
       "dt_acao": "2026-11-25",
       "link": "https://www.fitchratings.com/entity/apiuna-participacoes-s-a-97828981#issues",
@@ -4242,7 +4283,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
     {
       "agencia": "Fitch",
       "emissor": "BURITI TRANSMISSAO ENERGIA",
-      "cnpj_emissor": "47290852000124",
+      "cnpj_emissor": "",
       "instrumento": "BRL bond/note",
       "dt_acao": "2026-11-09",
       "link": "https://www.fitchratings.com/entity/buriti-transmissao-de-energia-sa-97965586#issues",
@@ -4256,8 +4297,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
     },
     {
       "agencia": "Fitch",
-      "emissor": "VERDE TRANSMISSAO ENERGIA",
-      "cnpj_emissor": "",
+      "emissor": "ARCOVERDE TRANSMISSAO ENERGIA",
+      "cnpj_emissor": "28008887000183",
       "instrumento": "Debentures 3rd Issuance",
       "dt_acao": "2026-11-09",
       "link": "https://www.fitchratings.com/entity/verde-transmissao-de-energia-sa-97966028#issues",
@@ -4271,8 +4312,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
     },
     {
       "agencia": "Fitch",
-      "emissor": "VERDE TRANSMISSAO ENERGIA",
-      "cnpj_emissor": "",
+      "emissor": "ARCOVERDE TRANSMISSAO ENERGIA",
+      "cnpj_emissor": "28008887000183",
       "instrumento": "Debentures 2nd Issuance",
       "dt_acao": "2026-11-09",
       "link": "https://www.fitchratings.com/entity/verde-transmissao-de-energia-sa-97966028#issues",
@@ -4287,7 +4328,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
     {
       "agencia": "Fitch",
       "emissor": "BURITI TRANSMISSAO ENERGIA",
-      "cnpj_emissor": "47290852000124",
+      "cnpj_emissor": "",
       "instrumento": "BRL 618 mln Floating IPCA (Brazil) 7.01% bond/note 15-Mar-2050",
       "dt_acao": "2026-11-09",
       "link": "https://www.fitchratings.com/entity/buriti-transmissao-de-energia-sa-97965586#issues",
@@ -4876,6 +4917,23 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "dt_captura": "2026-12-03"
     },
     {
+      "agencia": "Austin",
+      "emissor": "FICTOR INVEST FIDC",
+      "cnpj_emissor": "12536691000121",
+      "instrumento": "SUBORDINADAS MEZANINO",
+      "dt_acao": "2025-10-09",
+      "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+      "rating_anterior": "brBBB",
+      "rating_atual": "brBB+",
+      "outlook_anterior": "Negativa",
+      "outlook_atual": "Negativa",
+      "tipo_movimento": "DOWNGRADE",
+      "variacao_notches": "-2",
+      "categoria": "Emissão",
+      "tipo": "DOWNGRADE",
+      "dt_captura": "2026-12-03"
+    },
+    {
       "agencia": "S&P",
       "emissor": "BANCO FIBRA",
       "cnpj_emissor": "05722758000157",
@@ -4922,6 +4980,40 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
+      "dt_captura": "2026-12-03"
+    },
+    {
+      "agencia": "Liberum",
+      "emissor": "IN",
+      "cnpj_emissor": "05208211001703",
+      "instrumento": "Mezanino - Curto prazo",
+      "dt_acao": "2022-12-20",
+      "link": "https://www.liberumratings.com.br/detalhes-ativo/25370",
+      "rating_anterior": "CP5",
+      "rating_atual": "CP3",
+      "outlook_anterior": "Estável",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "UPGRADE",
+      "variacao_notches": "+2",
+      "categoria": "Emissão",
+      "tipo": "UPGRADE",
+      "dt_captura": "2026-12-03"
+    },
+    {
+      "agencia": "Liberum",
+      "emissor": "IN",
+      "cnpj_emissor": "05208211001703",
+      "instrumento": "Mezanino - Longo prazo",
+      "dt_acao": "2022-12-20",
+      "link": "https://www.liberumratings.com.br/detalhes-ativo/25370",
+      "rating_anterior": "CCC",
+      "rating_atual": "BBB-",
+      "outlook_anterior": "Estável",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "UPGRADE",
+      "variacao_notches": "+8",
+      "categoria": "Emissão",
+      "tipo": "UPGRADE",
       "dt_captura": "2026-12-03"
     },
     {
@@ -5163,23 +5255,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "dt_captura": "2026-12-03"
     },
     {
-      "agencia": "Fitch",
-      "emissor": "OPEA SECURITIZADORA 2019",
-      "cnpj_emissor": "02.773.542/0001-22",
-      "instrumento": "notes ser 1",
-      "dt_acao": "2019-12-05",
-      "link": "https://www.fitchratings.com/entity/rb-capital-companhia-de-securitizacao-2019-232-233-vci-96808579#issues",
-      "rating_anterior": "AAAsf(bra)",
-      "rating_atual": "WDsf(bra)",
-      "outlook_anterior": "Estável",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "RETIRADO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "RETIRADO",
-      "dt_captura": "2026-12-03"
-    },
-    {
       "agencia": "Austin",
       "emissor": "K",
       "cnpj_emissor": "09414761000164",
@@ -5394,6 +5469,24 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "dt_acao": "2026-12-02",
       "dt_captura": "2026-12-03",
       "link": "https://www.fitchratings.com/entity/smartfit-escola-de-ginastica-e-danca-sa-96173422#issues"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "BRK AMBIENTAL",
+      "cnpj_emissor": "05380441000180",
+      "cnpj_devedor_vinculado": "",
+      "instrumento": "BRL 474 mln Floating bond/note 20-Dec-2027",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "tipo_movimento": "NOVO",
+      "rating_anterior": "",
+      "rating_atual": "AAA(bra)",
+      "variacao_notches": "—",
+      "outlook_anterior": "",
+      "outlook_atual": "Estável",
+      "dt_acao": "2026-11-30",
+      "dt_captura": "2026-12-03",
+      "link": "https://www.fitchratings.com/entity/brk-ambiental-manso-sa-94377892#issues"
     },
     {
       "agencia": "Liberum",
@@ -114028,6 +114121,34 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "variacao_notches": "+1"
       },
       {
+        "agencia": "Liberum",
+        "emissor": "IN",
+        "cnpj_emissor": "05208211001703",
+        "instrumento": "Mezanino - Curto prazo",
+        "dt_acao": "2022-12-20",
+        "link": "https://www.liberumratings.com.br/detalhes-ativo/25370",
+        "rating_anterior": "CP5",
+        "rating_atual": "CP3",
+        "outlook_anterior": "Estável",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "UPGRADE",
+        "variacao_notches": "+2"
+      },
+      {
+        "agencia": "Liberum",
+        "emissor": "IN",
+        "cnpj_emissor": "05208211001703",
+        "instrumento": "Mezanino - Longo prazo",
+        "dt_acao": "2022-12-20",
+        "link": "https://www.liberumratings.com.br/detalhes-ativo/25370",
+        "rating_anterior": "CCC",
+        "rating_atual": "BBB-",
+        "outlook_anterior": "Estável",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "UPGRADE",
+        "variacao_notches": "+8"
+      },
+      {
         "agencia": "Fitch",
         "emissor": "FACTA INSS CB FIDC",
         "cnpj_emissor": "35946113000169",
@@ -114380,6 +114501,20 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "outlook_atual": "Estável",
         "tipo_movimento": "DOWNGRADE",
         "variacao_notches": "-5"
+      },
+      {
+        "agencia": "Austin",
+        "emissor": "FICTOR INVEST FIDC",
+        "cnpj_emissor": "12536691000121",
+        "instrumento": "SUBORDINADAS MEZANINO",
+        "dt_acao": "2025-10-09",
+        "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+        "rating_anterior": "brBBB",
+        "rating_atual": "brBB+",
+        "outlook_anterior": "Negativa",
+        "outlook_atual": "Negativa",
+        "tipo_movimento": "DOWNGRADE",
+        "variacao_notches": "-2"
       },
       {
         "agencia": "Fitch",
@@ -114819,7 +114954,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       {
         "agencia": "Fitch",
         "emissor": "APIUNA PARTICIPACOES",
-        "cnpj_emissor": "49272860000173",
+        "cnpj_emissor": "",
         "instrumento": "BRL 370 mln 8.896% bond/note 15-Dec-2043",
         "dt_acao": "2026-11-25",
         "link": "https://www.fitchratings.com/entity/apiuna-participacoes-s-a-97828981#issues",
@@ -114988,7 +115123,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       {
         "agencia": "Fitch",
         "emissor": "BURITI TRANSMISSAO ENERGIA",
-        "cnpj_emissor": "47290852000124",
+        "cnpj_emissor": "",
         "instrumento": "BRL bond/note",
         "dt_acao": "2026-11-09",
         "link": "https://www.fitchratings.com/entity/buriti-transmissao-de-energia-sa-97965586#issues",
@@ -114999,8 +115134,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
       },
       {
         "agencia": "Fitch",
-        "emissor": "VERDE TRANSMISSAO ENERGIA",
-        "cnpj_emissor": "",
+        "emissor": "ARCOVERDE TRANSMISSAO ENERGIA",
+        "cnpj_emissor": "28008887000183",
         "instrumento": "Debentures 3rd Issuance",
         "dt_acao": "2026-11-09",
         "link": "https://www.fitchratings.com/entity/verde-transmissao-de-energia-sa-97966028#issues",
@@ -115011,8 +115146,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
       },
       {
         "agencia": "Fitch",
-        "emissor": "VERDE TRANSMISSAO ENERGIA",
-        "cnpj_emissor": "",
+        "emissor": "ARCOVERDE TRANSMISSAO ENERGIA",
+        "cnpj_emissor": "28008887000183",
         "instrumento": "Debentures 2nd Issuance",
         "dt_acao": "2026-11-09",
         "link": "https://www.fitchratings.com/entity/verde-transmissao-de-energia-sa-97966028#issues",
@@ -115024,7 +115159,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       {
         "agencia": "Fitch",
         "emissor": "BURITI TRANSMISSAO ENERGIA",
-        "cnpj_emissor": "47290852000124",
+        "cnpj_emissor": "",
         "instrumento": "BRL 618 mln Floating IPCA (Brazil) 7.01% bond/note 15-Mar-2050",
         "dt_acao": "2026-11-09",
         "link": "https://www.fitchratings.com/entity/buriti-transmissao-de-energia-sa-97965586#issues",
@@ -115322,6 +115457,18 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "variacao_notches": "—"
       },
       {
+        "agencia": "Fitch",
+        "emissor": "BRK AMBIENTAL",
+        "cnpj_emissor": "05380441000180",
+        "instrumento": "BRL 474 mln Floating bond/note 20-Dec-2027",
+        "dt_acao": "2026-11-30",
+        "link": "https://www.fitchratings.com/entity/brk-ambiental-manso-sa-94377892#issues",
+        "rating_atual": "AAA(bra)",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
         "agencia": "Liberum",
         "emissor": "AV GLOBAL FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
         "cnpj_emissor": "44680388000194",
@@ -115527,20 +115674,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
       }
     ],
     "retirados": [
-      {
-        "agencia": "Fitch",
-        "emissor": "OPEA SECURITIZADORA 2019",
-        "cnpj_emissor": "02.773.542/0001-22",
-        "instrumento": "notes ser 1",
-        "dt_acao": "2019-12-05",
-        "link": "https://www.fitchratings.com/entity/rb-capital-companhia-de-securitizacao-2019-232-233-vci-96808579#issues",
-        "rating_anterior": "AAAsf(bra)",
-        "rating_atual": "WDsf(bra)",
-        "outlook_anterior": "Estável",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "RETIRADO",
-        "variacao_notches": "—"
-      },
       {
         "agencia": "Fitch",
         "emissor": "CREDITO UNIVERSITARIO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
