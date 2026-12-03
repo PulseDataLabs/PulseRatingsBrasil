@@ -7,13 +7,13 @@
 ### 📈 Resumo Geral do Período Monitorado
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
-| 🟢 **Upgrades (Elevações)** | 6 | 25 | **31** |
+| 🟢 **Upgrades (Elevações)** | 6 | 23 | **29** |
 | 🔴 **Downgrades (Rebaixamentos)** | 7 | 50 | **57** |
-| 🔵 **Novos Ratings** | 9 | 45 | **54** |
+| 🔵 **Novos Ratings** | 9 | 46 | **55** |
 | 🟡 **Mudanças de Perspectiva** | 11 | 10 | **21** |
 | ⚪ **Ratings Retirados / Liquidados** | 1 | 7 | **8** |
 
-### 🟢 Elevações de Rating (Upgrades) — 31
+### 🟢 Elevações de Rating (Upgrades) — 29
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Moody's | **IN** | Avaliações de Qualidade de Gestor de Investimentos | `MQ3.br` | **`MQ2.br`** | `+3` | Estável | 14/05/2026 |
@@ -35,8 +35,6 @@
 | Austin | **RED** | SUBORDINADAS MEZANINO I | `brCCC` | **`brB-`** | `+2` | Estável | 02/04/2020 |
 | Austin | **K** | ÚNICA | `brBBB` | **`brA`** | `+3` | Estável | 28/10/2019 |
 | Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA-` | **`brAA`** | `+1` | Estável | 27/09/2019 |
-| Liberum | **IN** | Mezanino - Curto prazo | `CP5` | **`CP3`** | `+2` | Estável | 20/12/2022 |
-| Liberum | **IN** | Mezanino - Longo prazo | `CCC` | **`BBB-`** | `+8` | Estável | 20/12/2022 |
 | Fitch | **FACTA INSS CB FIDC** | bonds ser 2022-1,2,3 | `CCsf(bra)` | **`AAAsf(bra)`** | `+19` | Em Observação | 12/06/2026 |
 | Fitch | **IS GREEN SOLFACIL III FIDC** | notes ser 2022 | `BBB+sf(bra)` | **`AAAsf(bra)`** | `+7` | Estável | 28/01/2026 |
 | Fitch | **CSCF CARTOES CONSIGNADOS II 2025** | notes ser 1,2,3 | `AAsf(bra)` | **`AAAsf(bra)`** | `+2` | Estável | 29/04/2026 |
@@ -72,17 +70,17 @@
 | Austin | **RED** | SUBORDINADAS JÚNIOR | `brCCC` | **`brCC`** | `-2` | Estável | 02/04/2020 |
 | Austin | **FIDC** | ÚNICA | `brB-` | **`brCCC`** | `-2` | Estável | 15/06/2022 |
 | Austin | **IN** | SENIORES ÚNICA | `brA` | **`brBBB`** | `-3` | Estável | 10/12/2020 |
+| Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB+` | **`brBBB-`** | `-2` | Estável | 06/03/2024 |
 | Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brBB+` | **`brB-`** | `-5` | Estável | 12/08/2024 |
-| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBBB` | **`brBB+`** | `-2` | Negativa | 09/10/2025 |
 | Fitch | **ECO SECURITIZADORA 2025** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2022** | notes ser 2 | `AAAsf(bra)` | **`AA-sf(bra)`** | `-3` | Estável | 24/06/2026 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **UTE GNA II GERACAO ENERGIA** | 1a serie - 2nd Debenture  BRL 375 mln bond/note 15-Dec-2045 | `AA-(bra)` | **`BBB-(bra)`** | `-6` | Em Observação | 05/11/2026 |
 | Fitch | **UTE GNA II GERACAO ENERGIA** | 2a serie - 2nd Debenture  BRL 375 mln bond/note 01-Dec-2042 | `AA-(bra)` | **`BBB-(bra)`** | `-6` | Em Observação | 05/11/2026 |
 | Fitch | **VIA MT 320 CONCESSIONARIA RODOVIAS** | BRL 135 mln bond/note 15-Dec-2036 | `BB(bra)` | **`CCC(bra)`** | `-6` | Estável | 10/11/2026 |
-| Fitch | **ENEL GREEN POWER VOLTA GRANDE** | BRL 156 mln bond/note 15-Oct-2029 | `AAA(bra)` | **`AA+(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **ENEL GREEN POWER DAMASCENA EOLICA** | BRL 4 mln bond/note 15-Jun-2029 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **ENEL GREEN POWER MANICOBA EOLICA** | BRL 3 mln bond/note 15-Dec-2028 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
+| Fitch | **ENEL GREEN POWER VOLTA GRANDE** | BRL 156 mln bond/note 15-Oct-2029 | `AAA(bra)` | **`AA+(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **COMPANHIA ENERGETICA CEARA** | Enel CE 12th 2nd Tranche BRL 500 mln Floating IPCA (Brazil) 8.3% bond/note 15-May-2030 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **COMPANHIA ENERGETICA CEARA** | Enel CE 12th 1st Tranche BRL 500 mln Floating CDI (Brazil) 1.1% bond/note 15-May-2029 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **COMPANHIA ENERGETICA CEARA** | 8th debenture issuance BRL 600 mln Floating IPCA (Brazil) 6.214% bond/note 15-May-2032 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
@@ -134,7 +132,7 @@
 | Fitch | **HABITASEC 2022** | notes ser 2 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2024** | certificates ser 3 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (54)
+### 🔵 Novos Ratings Atribuídos (55)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Moody's | **GUARARAPES CONFECCOES** | Rating de Emissor | **`AA-.br`** | Estável | 06/11/2026 |
@@ -157,8 +155,8 @@
 | Fitch | **PRIO FORTE** | PEJA12 BRL 800 mln 11.1155% bond/note 15-Feb-2029 | **`AAA(bra)`** | Estável | 06/11/2026 |
 | Fitch | **PRIO FORTE** | BRL 780 mln 6.5102% Series 23 bond/note 15-Apr-2034 | **`AAA(bra)`** | Estável | 06/11/2026 |
 | Fitch | **BURITI TRANSMISSAO ENERGIA** | BRL bond/note | **`AAA(bra)`** | Estável | 09/11/2026 |
-| Fitch | **ARCOVERDE TRANSMISSAO ENERGIA** | Debentures 3rd Issuance | **`AAA(bra)`** | Estável | 09/11/2026 |
-| Fitch | **ARCOVERDE TRANSMISSAO ENERGIA** | Debentures 2nd Issuance | **`AAA(bra)`** | Estável | 09/11/2026 |
+| Fitch | **VERDE TRANSMISSAO ENERGIA** | Debentures 3rd Issuance | **`AAA(bra)`** | Estável | 09/11/2026 |
+| Fitch | **VERDE TRANSMISSAO ENERGIA** | Debentures 2nd Issuance | **`AAA(bra)`** | Estável | 09/11/2026 |
 | Fitch | **BURITI TRANSMISSAO ENERGIA** | BRL 618 mln Floating IPCA (Brazil) 7.01% bond/note 15-Mar-2050 | **`AAA(bra)`** | Estável | 09/11/2026 |
 | Austin | **REAL INVESTOR CREDITO ESTRUTURADO 30 FIC FIDC** | ÚNICA | **`brAA-`** | Estável | 10/11/2026 |
 | Moody's | **UNIDAS LOCADORA** | 5ª Emissão de Debentures | **`AA+.br`** | Estável | 11/11/2026 |
@@ -167,7 +165,7 @@
 | Moody's | **AFINITTY FUNDO INVESTIMENTO COTAS FUNDO INVESTIMENTO DIREITOS CEDITORIOS** | 6ª Série de Cotas Seniores | **`A+.br (sf)`** | Estável | 16/11/2026 |
 | Moody's | **AFINITTY FUNDO INVESTIMENTO COTAS FUNDO INVESTIMENTO DIREITOS CEDITORIOS** | 7ª Série de Cotas Seniores | **`A+.br (sf)`** | Estável | 16/11/2026 |
 | Moody's | **IS GREEN SOLFACIL II FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | 1ª Série de Cotas Seniores | **`AAA.br (sf)`** | Estável | 16/11/2026 |
-| *...e mais 24 novos ratings.* | | | | | |
+| *...e mais 25 novos ratings.* | | | | | |
 
 ### ⚪ Ratings Retirados / Liquidados (8)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
@@ -183,4 +181,4 @@
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (02/12/2026 → 03/12/2026)
-*Total nas últimas 24h: 🟢 2 upgrades | 🔴 2 downgrades | 🔵 1 novos | 🟡 1 perspectivas | ⚪ 2 retirados.*
+*Total nas últimas 24h: 🟢 1 upgrades | 🔴 2 downgrades | 🔵 3 novos | 🟡 1 perspectivas | ⚪ 2 retirados.*

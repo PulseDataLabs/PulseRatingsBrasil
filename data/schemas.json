@@ -178,12 +178,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Athena Saude Brasil S.A."
+        "example": "Grupo Fartura de Hortifrut S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/athena-saude-brasil-sa-97268134"
+        "example": "https://www.fitchratings.com/entity/grupo-fartura-de-hortifrut-sa-97263297"
       }
     ]
   },
@@ -217,7 +217,7 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "AV GLOBAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA"
+        "example": "MAIS TODOS PF FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS FINANCEIRO RESPONSABILIDADE LIMITADA"
       },
       {
         "name": "no_setor",
@@ -227,7 +227,7 @@
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29335"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29382"
       }
     ]
   },
@@ -239,12 +239,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "AV GLOBAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA"
+        "example": "MAIS TODOS PF FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS FINANCEIRO RESPONSABILIDADE LIMITADA"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29335"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29382"
       },
       {
         "name": "no_tipo_rating",
@@ -254,17 +254,17 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "B-"
+        "example": "CP4"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-11-30"
+        "example": "2026-12-03"
       },
       {
         "name": "de_acao_rating",
         "type": "str",
-        "example": "Atribuição"
+        "example": "Confirmação"
       },
       {
         "name": "de_outlook",
@@ -274,12 +274,12 @@
       {
         "name": "de_classe",
         "type": "str",
-        "example": "Mezanino"
+        "example": "Senior"
       },
       {
         "name": "de_escala",
         "type": "str",
-        "example": "Longo prazo"
+        "example": "Curto prazo"
       }
     ]
   },
@@ -291,12 +291,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "ADJUD I FIDC NP  - SENIORES ÚNICA"
+        "example": "ACRE BG FIDC - SENIORES ÚNICA"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.austin.com.br/Historico-Rating/4790/Adjud_I_FIDC_NP__-_Seniores_Única"
+        "example": "https://www.austin.com.br/Historico-Rating/4679/Acre_BG_FIDC_-_Seniores_Única"
       },
       {
         "name": "no_tipo_rating",
@@ -306,7 +306,7 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "brBBB-"
+        "example": "brBB+"
       },
       {
         "name": "de_rating_cp",
@@ -316,12 +316,12 @@
       {
         "name": "de_rating_lp",
         "type": "str",
-        "example": "brBBB-"
+        "example": "brBB+"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2024-08-13"
+        "example": "2024-08-14"
       },
       {
         "name": "de_acao_rating",
@@ -336,7 +336,7 @@
       {
         "name": "link_relatorio",
         "type": "str",
-        "example": "https://www.austin.com.br/Relatorio/Rating/Adjud_I_FIDC_NP_/11203"
+        "example": "https://www.austin.com.br/Relatorio/Rating/Acre_BG_FIDC/11068"
       }
     ]
   },
@@ -348,12 +348,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Athena Saude Brasil S.A."
+        "example": "Grupo Fartura de Hortifrut S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/athena-saude-brasil-sa-97268134"
+        "example": "https://www.fitchratings.com/entity/grupo-fartura-de-hortifrut-sa-97263297"
       },
       {
         "name": "no_tipo_rating",
@@ -363,12 +363,12 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "A(bra)"
+        "example": "A-(bra)"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-02"
+        "example": "2026-12-03"
       },
       {
         "name": "de_acao_rating",
@@ -378,7 +378,7 @@
       {
         "name": "de_outlook",
         "type": "str",
-        "example": "Rating Outlook Negative"
+        "example": "Rating Outlook Stable"
       },
       {
         "name": "de_instrumento",
