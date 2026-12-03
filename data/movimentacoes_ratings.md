@@ -1,19 +1,19 @@
-# 📊 Relatório de Movimentações de Ratings (02/12/2026)
+# 📊 Relatório de Movimentações de Ratings (03/12/2026)
 
 *Painel consolidado de **Upgrades**, **Downgrades**, **Novos Ratings** e **Alterações de Perspectiva**.*
 
-*Período monitorado: **02/11/2026** a **02/12/2026**.*
+*Período monitorado: **03/11/2026** a **03/12/2026**.*
 
 ### 📈 Resumo Geral do Período Monitorado
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
-| 🟢 **Upgrades (Elevações)** | 6 | 24 | **30** |
-| 🔴 **Downgrades (Rebaixamentos)** | 7 | 45 | **52** |
-| 🔵 **Novos Ratings** | 9 | 43 | **52** |
-| 🟡 **Mudanças de Perspectiva** | 10 | 14 | **24** |
-| ⚪ **Ratings Retirados / Liquidados** | 1 | 5 | **6** |
+| 🟢 **Upgrades (Elevações)** | 6 | 23 | **29** |
+| 🔴 **Downgrades (Rebaixamentos)** | 7 | 49 | **56** |
+| 🔵 **Novos Ratings** | 9 | 44 | **53** |
+| 🟡 **Mudanças de Perspectiva** | 11 | 10 | **21** |
+| ⚪ **Ratings Retirados / Liquidados** | 1 | 8 | **9** |
 
-### 🟢 Elevações de Rating (Upgrades) — 30
+### 🟢 Elevações de Rating (Upgrades) — 29
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Moody's | **IN** | Avaliações de Qualidade de Gestor de Investimentos | `MQ3.br` | **`MQ2.br`** | `+3` | Estável | 14/05/2026 |
@@ -22,19 +22,18 @@
 | Fitch | **UNIDAS LOCACOES SERVICOS** | Local Currency Long Term Issuer Default Rating | `BB-` | **`BB`** | `+1` | Estável | 04/11/2026 |
 | Fitch | **UNIDAS LOCACOES SERVICOS** | National Long Term Rating | `AA(bra)` | **`AA+(bra)`** | `+1` | Estável | 04/11/2026 |
 | Fitch | **VERTERA HOLDING** | National Long Term Rating | `A+(bra)` | **`AA-(bra)`** | `+1` | Estável | 19/11/2026 |
-| Liberum | **VIA CAPITAL ARTEMUS FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL** | Mezanino - Curto prazo | `CP5` | **`CP3`** | `+2` | Negativa | 02/12/2026 |
+| Liberum | **VIA CAPITAL ARTEMUS FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL** | Mezanino - Curto prazo | `CP5` | **`CP3`** | `+2` | Negativa | 03/12/2026 |
 | Liberum | **REALINVEST FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP4` | **`CP3`** | `+1` | Estável | 12/11/2026 |
 | Liberum | **REALINVEST FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Longo prazo | `BB` | **`BBB-`** | `+2` | Estável | 12/11/2026 |
 | Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS EMPIRICA OPORTUNA PRECATORIOS FEDERAIS** | Mezanino - Longo prazo | `BB-` | **`BBB`** | `+4` | Negativa | 12/11/2026 |
-| Austin | **FIDC** | SENIORES ÚNICA | `brD` | **`brBB-`** | `+9` | Estável | 22/02/2021 |
 | Austin | **FIDC** | MEZANINO CLASSE A | `brCC` | **`brCCC`** | `+2` | Estável | 23/06/2022 |
-| Austin | **FIDC** | SUBORDINADAS | `brCCC` | **`brBBB+`** | `+10` | Estável | 17/12/2020 |
-| Austin | **FIDC** | MEZANINO CLASSE B | `brD` | **`brBBB+`** | `+14` | Estável | 11/12/2020 |
-| Austin | **FIDC** | MEZANINO CLASSE C | `brD` | **`brBBB`** | `+13` | Estável | 02/04/2020 |
-| Austin | **RED** | SUBORDINADAS JÚNIOR | `brC` | **`brCC`** | `+1` | Estável | 02/04/2020 |
+| Austin | **FIDC** | SUBORDINADAS | `brBB-` | **`brBBB+`** | `+5` | Estável | 17/12/2020 |
+| Austin | **FIDC** | MEZANINO CLASSE B | `brBBB` | **`brBBB+`** | `+1` | Estável | 11/12/2020 |
 | Austin | **FIDC** | SUBORDINADAS MEZANINO I | `brCCC` | **`brB+`** | `+4` | Estável | 02/04/2020 |
 | Austin | **IN** | SUBORDINADAS JÚNIOR | `brCCC` | **`brA`** | `+12` | Estável | 23/02/2021 |
 | Austin | **IN** | SENIORES 1ª SÉRIE | `brBB-` | **`brBBB`** | `+4` | Estável | 02/04/2020 |
+| Austin | **RED** | SUBORDINADAS MEZANINO I | `brCCC` | **`brB-`** | `+2` | Estável | 02/04/2020 |
+| Austin | **K** | ÚNICA | `brBBB` | **`brA`** | `+3` | Estável | 28/10/2019 |
 | Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA-` | **`brAA`** | `+1` | Estável | 27/09/2019 |
 | Fitch | **FACTA INSS CB FIDC** | bonds ser 2022-1,2,3 | `CCsf(bra)` | **`AAAsf(bra)`** | `+19` | Em Observação | 12/06/2026 |
 | Fitch | **IS GREEN SOLFACIL III FIDC** | notes ser 2022 | `BBB+sf(bra)` | **`AAAsf(bra)`** | `+7` | Estável | 28/01/2026 |
@@ -47,7 +46,7 @@
 | Fitch | **UNIDAS LOCACOES SERVICOS** | 21st Debentures Issuance - BRL 1 bln Floating CDI (Brazil) 2.35% bond/note 05-Jan-2032 | `AA(bra)` | **`AA+(bra)`** | `+1` | Estável | 04/11/2026 |
 | Fitch | **OPEA SECURITIZADORA 2025** | notes ser 3 | `AA+sf(bra)` | **`AAAsf(bra)`** | `+1` | Estável | 05/11/2026 |
 
-### 🔴 Rebaixamentos de Rating (Downgrades) — 52
+### 🔴 Rebaixamentos de Rating (Downgrades) — 56
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Liberum | **ESTADO ISRAEL** | Finanças Públicas | `AAA` | **`A`** | `-5` | Estável | 06/10/2026 |
@@ -64,11 +63,14 @@
 | Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS EMPIRICA MEZZO SAUDE** | Mezanino - Longo prazo | `BBB-` | **`BB`** | `-2` | Estável | 16/10/2026 |
 | Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS EMPIRICA MEZZO SAUDE** | Mezanino - Curto prazo | `CP3` | **`CP4`** | `-1` | Estável | 16/10/2026 |
 | Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS EMPIRICA OPORTUNA PRECATORIOS FEDERAIS** | Mezanino - Curto prazo | `CP3` | **`CP4`** | `-1` | Negativa | 12/11/2026 |
-| Austin | **FIDC** | SENIORES 2ª SÉRIE | `brA-` | **`brBB+`** | `-4` | Estável | 23/06/2022 |
+| Austin | **FIDC** | SENIORES ÚNICA | `brBB` | **`brBB-`** | `-1` | Estável | 22/02/2021 |
+| Austin | **FIDC** | SENIORES 2ª SÉRIE | `brA` | **`brBB+`** | `-5` | Estável | 23/06/2022 |
 | Austin | **FIDC** | SUBORDINADAS MEZANINO | `brBB` | **`brB`** | `-3` | Estável | 22/02/2021 |
 | Austin | **FIDC** | SUBORDINADAS JÚNIOR | `brCC` | **`brC`** | `-1` | Estável | 09/09/2022 |
+| Austin | **RED** | SUBORDINADAS JÚNIOR | `brCCC` | **`brCC`** | `-2` | Estável | 02/04/2020 |
 | Austin | **FIDC** | ÚNICA | `brB-` | **`brCCC`** | `-2` | Estável | 15/06/2022 |
-| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB+` | **`brBB-`** | `-2` | Negativa | 09/10/2025 |
+| Austin | **IN** | SENIORES ÚNICA | `brA` | **`brBBB`** | `-3` | Estável | 10/12/2020 |
+| Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brBB+` | **`brB-`** | `-5` | Estável | 12/08/2024 |
 | Fitch | **ECO SECURITIZADORA 2025** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2022** | notes ser 2 | `AAAsf(bra)` | **`AA-sf(bra)`** | `-3` | Estável | 24/06/2026 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
@@ -102,8 +104,9 @@
 | Fitch | **MIRANTE ENERGETICA** | BRL 100 mln bond/note 15-Feb-2035 | `A+(bra)` | **`A(bra)`** | `-1` | Negativa | 23/11/2026 |
 | Fitch | **APIUNA PARTICIPACOES** | BRL 370 mln 8.896% bond/note 15-Dec-2043 | `AA+(bra)` | **`A+(bra)`** | `-3` | Negativa | 25/11/2026 |
 | Fitch | **VOLTALIA SAO MIGUEL GOSTOSO PARTICIPACOES** | BRL 20 mln bond/note | `A-(bra)` | **`BBB+(bra)`** | `-1` | Negativa | 27/11/2026 |
+| Fitch | **ROTA PARA** | BRL 400 mln Hybrid 8.723% Series 11 bond/note 15-Dec-2034 | `BBB-(bra)` | **`CC(bra)`** | `-10` | Estável | 02/12/2026 |
 
-### 🟡 Mudanças de Perspectiva (Outlook) — 24
+### 🟡 Mudanças de Perspectiva (Outlook) — 21
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva Anterior | Nova Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | S&P | **ADAMI MADEIRAS** | Escala Nacional Brasil de Longo Prazo | `brA+` | Estável | **Positiva** | 13/04/2023 |
@@ -116,22 +119,19 @@
 | Fitch | **NOVO BANCO CONTINENTAL** | National Short Term Rating | `F1+(bra)` | Estável | **Em Observação** | 24/11/2026 |
 | Fitch | **LAR COOPERATIVA AGROINDUSTRIAL** | National Long Term Rating | `A(bra)` | Estável | **Positiva** | 25/11/2026 |
 | Fitch | **UNIPAR CARBOCLORO** | National Long Term Rating | `AA+(bra)` | Positiva | **Estável** | 26/11/2026 |
+| Fitch | **ATHENA SAUDE** | National Long Term Rating | `A(bra)` | Estável | **Negativa** | 02/12/2026 |
 | Liberum | **CREDIT PARTNERS FUNDO INVESTIMENTO DIREITO CREDITORIOS** | Subordinada - Longo prazo | `CCC` | Negativa | **Estável** | 16/11/2026 |
-| Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS CONCREDITO RESPONSABILIDADE ILIMITADA** | Mezanino - Curto prazo | `CP3` | Negativa | **Estável** | 03/11/2026 |
-| Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS CONCREDITO RESPONSABILIDADE ILIMITADA** | Mezanino - Longo prazo | `BBB+` | Negativa | **Estável** | 03/11/2026 |
-| Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS CONCREDITO RESPONSABILIDADE ILIMITADA** | Senior - Longo prazo | `AA` | Negativa | **Estável** | 03/11/2026 |
-| Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS CONCREDITO RESPONSABILIDADE ILIMITADA** | Senior - Curto prazo | `CP1` | Negativa | **Estável** | 03/11/2026 |
-| Liberum | **VIA CAPITAL ARTEMUS FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL** | Subordinada - Longo prazo | `CCC` | Negativa | **Estável** | 02/12/2026 |
-| Liberum | **CAPITAL FINANCAS FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Longo prazo | `BBB+` | Estável | **Negativa** | 02/12/2026 |
-| Liberum | **CAPITAL FINANCAS FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP3` | Estável | **Negativa** | 02/12/2026 |
-| Liberum | **ARGENTA FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP3` | Estável | **Negativa** | 02/12/2026 |
+| Liberum | **VIA CAPITAL ARTEMUS FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL** | Subordinada - Longo prazo | `CCC` | Negativa | **Estável** | 03/12/2026 |
+| Liberum | **CAPITAL FINANCAS FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Longo prazo | `BBB+` | Estável | **Negativa** | 03/12/2026 |
+| Liberum | **CAPITAL FINANCAS FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP3` | Estável | **Negativa** | 03/12/2026 |
+| Liberum | **ARGENTA FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP3` | Estável | **Negativa** | 03/12/2026 |
 | Fitch | **GSH PARTICIPACOES** | BRL 13.78 mln bond/note | `A(bra)` | Em Observação | **Estável** | 16/11/2026 |
 | Fitch | **VERENE TRANSMISSAO SUBHOLDING** | BRL 800 mln bond/note 15-Mar-2036 | `AAA(bra)` | Em Observação | **Estável** | 27/11/2026 |
 | Fitch | **HABITASEC 2022** | notes ser 1 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **HABITASEC 2022** | notes ser 2 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2024** | certificates ser 3 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (52)
+### 🔵 Novos Ratings Atribuídos (53)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Moody's | **GUARARAPES CONFECCOES** | Rating de Emissor | **`AA-.br`** | Estável | 06/11/2026 |
@@ -164,18 +164,21 @@
 | Moody's | **AFINITTY FUNDO INVESTIMENTO COTAS FUNDO INVESTIMENTO DIREITOS CEDITORIOS** | 6ª Série de Cotas Seniores | **`A+.br (sf)`** | Estável | 16/11/2026 |
 | Moody's | **AFINITTY FUNDO INVESTIMENTO COTAS FUNDO INVESTIMENTO DIREITOS CEDITORIOS** | 7ª Série de Cotas Seniores | **`A+.br (sf)`** | Estável | 16/11/2026 |
 | Moody's | **IS GREEN SOLFACIL II FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | 1ª Série de Cotas Seniores | **`AAA.br (sf)`** | Estável | 16/11/2026 |
-| *...e mais 22 novos ratings.* | | | | | |
+| *...e mais 23 novos ratings.* | | | | | |
 
-### ⚪ Ratings Retirados / Liquidados (6)
+### ⚪ Ratings Retirados / Liquidados (9)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **COMPANHIA PARAIBANA GAS PBGAS** | National Long Term Rating | `A(bra)` | Negativa | 05/11/2026 |
+| Fitch | **OPEA SECURITIZADORA 2019** | notes ser 1 | `AAAsf(bra)` | Estável | 05/12/2019 |
 | Fitch | **CREDITO UNIVERSITARIO FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | notes | `AAsf(bra)` | Estável | 04/11/2026 |
 | Fitch | **TRUSTHUB SECURITIZADORA 2022** | commercial paper ser 4 | `BBBsf(bra)` | Em Observação | 25/11/2026 |
 | Fitch | **FIDC BB VOTORANTIM HIGHLAND INFRAESTRUTURA RL** | notes | `Csf(bra)` | Estável | 01/12/2026 |
 | Fitch | **BEFLY FIDC** | notes ser 2 | `AAAsf(bra)` | Em Observação | 18/11/2026 |
+| Fitch | **OPEA SECURITIZADORA 2026** | notes | `AAA(EXP)sf(bra)` | Estável | 02/12/2026 |
 | Fitch | **EMPREENDIMENTOS PAGUE MENOS** | BRL 100 mln / 6th debenture / tranche 1 / NOV.2026 | `AA-(bra)` | Estável | 05/11/2026 |
+| Fitch | **SMARTFIT ESCOLA GINASTICA DANCA** | BRL 600 mln Floating CDI (Brazil) 1.95% bond/note 20-Oct-2030 | `AA+(bra)` | Estável | 02/12/2026 |
 
 ---
-### ⚡ Movimentações da Última Captura Diária (01/12/2026 → 02/12/2026)
-*Total nas últimas 24h: 🟢 0 upgrades | 🔴 3 downgrades | 🔵 1 novos | 🟡 3 perspectivas | ⚪ 2 retirados.*
+### ⚡ Movimentações da Última Captura Diária (02/12/2026 → 03/12/2026)
+*Total nas últimas 24h: 🟢 2 upgrades | 🔴 2 downgrades | 🔵 1 novos | 🟡 1 perspectivas | ⚪ 3 retirados.*
