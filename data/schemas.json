@@ -178,12 +178,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Grupo Fartura de Hortifrut S.A."
+        "example": "Banco do Brasil S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/grupo-fartura-de-hortifrut-sa-97263297"
+        "example": "https://www.fitchratings.com/entity/banco-do-brasil-sa-80089721"
       }
     ]
   },
@@ -291,12 +291,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "ACR IV FIDC - SUBORDINADAS"
+        "example": "ACCESS FIDC - SUBORDINADAS JÚNIOR"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.austin.com.br/Historico-Rating/4665/ACR_IV_FIDC_-_Subordinadas_"
+        "example": "https://www.austin.com.br/Historico-Rating/2395/Access_FIDC_-_Subordinadas_Júnior_"
       },
       {
         "name": "no_tipo_rating",
@@ -306,7 +306,7 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "brAA-"
+        "example": "brCC"
       },
       {
         "name": "de_rating_cp",
@@ -316,12 +316,12 @@
       {
         "name": "de_rating_lp",
         "type": "str",
-        "example": "brAA-"
+        "example": "brCC"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2024-08-08"
+        "example": "2024-08-15"
       },
       {
         "name": "de_acao_rating",
@@ -336,7 +336,7 @@
       {
         "name": "link_relatorio",
         "type": "str",
-        "example": "https://www.austin.com.br/Relatorio/Rating/ACR_IV_FIDC/11045"
+        "example": "https://www.austin.com.br/Relatorio/Rating/Access_FIDC/11201"
       }
     ]
   },
@@ -348,27 +348,27 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Grupo Fartura de Hortifrut S.A."
+        "example": "Banco do Brasil S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/grupo-fartura-de-hortifrut-sa-97263297"
+        "example": "https://www.fitchratings.com/entity/banco-do-brasil-sa-80089721"
       },
       {
         "name": "no_tipo_rating",
         "type": "str",
-        "example": "National Long Term Rating"
+        "example": "Long Term Issuer Default Rating"
       },
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "A-(bra)"
+        "example": "BB"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-03"
+        "example": "2026-12-04"
       },
       {
         "name": "de_acao_rating",
