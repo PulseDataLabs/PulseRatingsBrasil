@@ -178,12 +178,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Banco do Brasil S.A."
+        "example": "Vibra Energia S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/banco-do-brasil-sa-80089721"
+        "example": "https://www.fitchratings.com/entity/vibra-energia-sa-96174729"
       }
     ]
   },
@@ -291,12 +291,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "ACRE BG FIDC - SUBORDINADAS JÚNIOR"
+        "example": "ACRE BG FIDC - SENIORES ÚNICA"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.austin.com.br/Historico-Rating/4680/Acre_BG_FIDC_-_Subordinadas_Júnior_"
+        "example": "https://www.austin.com.br/Historico-Rating/4679/Acre_BG_FIDC_-_Seniores_Única"
       },
       {
         "name": "no_tipo_rating",
@@ -306,7 +306,7 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "brB"
+        "example": "brBB+"
       },
       {
         "name": "de_rating_cp",
@@ -316,7 +316,7 @@
       {
         "name": "de_rating_lp",
         "type": "str",
-        "example": "brB"
+        "example": "brBB+"
       },
       {
         "name": "dt_acao_rating",
@@ -336,7 +336,7 @@
       {
         "name": "link_relatorio",
         "type": "str",
-        "example": "https://www.austin.com.br/Relatorio/Rating/Acre_BG_FIDC/11069"
+        "example": "https://www.austin.com.br/Relatorio/Rating/Acre_BG_FIDC/11068"
       }
     ]
   },
@@ -348,12 +348,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Banco do Brasil S.A."
+        "example": "Vibra Energia S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/banco-do-brasil-sa-80089721"
+        "example": "https://www.fitchratings.com/entity/vibra-energia-sa-96174729"
       },
       {
         "name": "no_tipo_rating",
@@ -363,17 +363,17 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "BB"
+        "example": "BBB-"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-04"
+        "example": "2026-12-07"
       },
       {
         "name": "de_acao_rating",
         "type": "str",
-        "example": "Affirmed"
+        "example": "New Rating"
       },
       {
         "name": "de_outlook",
