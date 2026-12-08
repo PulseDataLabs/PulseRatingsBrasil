@@ -24,7 +24,7 @@ window.PULSERATINGS_LAST_UPDATES = {
     "max": "2026-12-08"
   },
   "liberum_ratings.csv": {
-    "min": "2026-12-05",
+    "min": "2026-12-07",
     "max": "2026-12-08"
   },
   "austin_ratings.csv": {
