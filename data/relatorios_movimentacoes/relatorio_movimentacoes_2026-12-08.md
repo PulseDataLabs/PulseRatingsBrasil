@@ -7,13 +7,13 @@
 ### 📈 Resumo Geral do Período Monitorado
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
-| 🟢 **Upgrades (Elevações)** | 2 | 10 | **12** |
+| 🟢 **Upgrades (Elevações)** | 2 | 11 | **13** |
 | 🔴 **Downgrades (Rebaixamentos)** | 8 | 37 | **45** |
-| 🔵 **Novos Ratings** | 9 | 43 | **52** |
+| 🔵 **Novos Ratings** | 9 | 41 | **50** |
 | 🟡 **Mudanças de Perspectiva** | 9 | 6 | **15** |
 | ⚪ **Ratings Retirados / Liquidados** | 0 | 8 | **8** |
 
-### 🟢 Elevações de Rating (Upgrades) — 12
+### 🟢 Elevações de Rating (Upgrades) — 13
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Moody's | **IN** | Avaliações de Qualidade de Gestor de Investimentos | `MQ3.br` | **`MQ2.br`** | `+3` | Estável | 14/05/2026 |
@@ -23,6 +23,7 @@
 | Liberum | **ESTIMULO FUNDO INVESTIMENTO DIREITOS CREDITORIOS IS RESPONSABILIDADE LIMITADA** | Senior - Curto prazo | `CP4` | **`CP3`** | `+1` | Estável | 10/11/2026 |
 | Liberum | **ESTIMULO FUNDO INVESTIMENTO DIREITOS CREDITORIOS IS RESPONSABILIDADE LIMITADA** | Senior - Longo prazo | `BB+` | **`BBB`** | `+2` | Estável | 10/11/2026 |
 | Fitch | **FACTA INSS CB FIDC** | bonds ser 2022-1,2,3 | `CCsf(bra)` | **`AAAsf(bra)`** | `+19` | Em Observação | 04/12/2026 |
+| Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brB-` | **`brBB+`** | `+5` | Estável | 12/08/2024 |
 | Fitch | **CSCF CARTOES CONSIGNADOS II 2025** | notes ser 1,2,3 | `AAsf(bra)` | **`AAAsf(bra)`** | `+2` | Estável | 29/04/2026 |
 | Fitch | **VERT CSCF 2024** | bonds ser 2024-1,2,3 | `AA-sf(bra)` | **`AAAsf(bra)`** | `+3` | Estável | 29/04/2026 |
 | Fitch | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS CREDITAS AUTO XII** | notes ser 9 | `A-sf(bra)` | **`AAAsf(bra)`** | `+6` | Estável | 07/05/2026 |
@@ -34,17 +35,17 @@
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Moody's | **NEON FINANCEIRA** | Rating de Depósitos Bancários | `ML A-2.br` | **`A-.br`** | `-4` | Estável | 01/10/2025 |
 | Fitch | **BANCO** | Viability Rating | `bb` | **`bb-`** | `-1` | Estável | 04/12/2026 |
+| Fitch | **ENEL GREEN POWER VOLTA GRANDE** | National Long Term Rating | `AAA(bra)` | **`AA+(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **ELETROPAULO METROPOLITANA ELETRICIDADE SAO PAULO** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **COMPANHIA ENERGETICA CEARA** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **AMPLA ENERGIA SERVICOS** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **ENEL** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
-| Fitch | **ENEL GREEN POWER VOLTA GRANDE** | National Long Term Rating | `AAA(bra)` | **`AA+(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **NOVA TRANSPORTADORA SUDESTE** | National Long Term Rating | `AAA(bra)` | **`AA+(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Mezanino - Longo prazo | `B+` | **`CCC`** | `-4` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Longo prazo | `BB` | **`B-`** | `-4` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP4` | **`CP5`** | `-1` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Subordinada - Longo prazo | `CCC` | **`C`** | `-3` | Estável | 26/11/2026 |
-| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBBB` | **`brB+`** | `-5` | Negativa | 09/10/2025 |
+| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBBB` | **`brBB+`** | `-2` | Negativa | 09/10/2025 |
 | Fitch | **ECO SECURITIZADORA 2025** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **FIDC CREDITAS AUTO X** | notes ser 4 | `AAsf(bra)` | **`A+sf(bra)`** | `-2` | Estável | 05/10/2026 |
@@ -97,7 +98,7 @@
 | Fitch | **HABITASEC 2022** | notes ser 1 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **HABITASEC 2022** | notes ser 2 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (52)
+### 🔵 Novos Ratings Atribuídos (50)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Moody's | **SMARTFIT ESCOLA GINASTICA DANCA** | Rating de Emissor | **`AAA.br`** | Estável | 16/11/2026 |
@@ -116,7 +117,6 @@
 | Fitch | **VERDE TRANSMISSAO ENERGIA** | Debentures 2nd Issuance | **`AAA(bra)`** | Estável | 09/11/2026 |
 | Fitch | **BURITI TRANSMISSAO ENERGIA** | BRL 618 mln Floating IPCA (Brazil) 7.01% bond/note 15-Mar-2050 | **`AAA(bra)`** | Estável | 09/11/2026 |
 | Austin | **REAL INVESTOR CREDITO ESTRUTURADO 30 FIC FIDC** | ÚNICA | **`brAA-`** | Estável | 10/11/2026 |
-| Fitch | **IN** | BRL 210 mln Floating bond/note 15-Apr-2046 | **`AAA(bra)`** | Estável | 10/11/2026 |
 | Moody's | **UNIDAS LOCADORA** | 5ª Emissão de Debentures | **`AA+.br`** | Estável | 11/11/2026 |
 | Moody's | **UNIDAS LOCADORA** | 5ª Emissão de Debêntures - Série Única | **`AA+.br`** | Estável | 11/11/2026 |
 | Moody's | **BRK AMBIENTAL PARTICIPACOES** | 16ª Emissão de Debentures - Série Única | **`A+.br`** | Estável | 13/11/2026 |
@@ -129,8 +129,9 @@
 | Fitch | **AXIA ENERGIA** | 15th Debenture 2nd tranche | **`AAA(bra)`** | Estável | 18/11/2026 |
 | Fitch | **AXIA ENERGIA** | 15th Debenture 1st tranche | **`AAA(bra)`** | Estável | 18/11/2026 |
 | Fitch | **AMPLA ENERGIA SERVICOS** | 4th Commercial Notes Issue BRL 1800 mln Floating CDI (Brazil) 1.8% CDI bond/note 28-Apr-2027 | **`F1+(bra)`** | Estável | 19/11/2026 |
-| Fitch | **IN** | BRL 44 mln bond/note 10-Jan-2034 | **`AAA(bra)`** | Negativa | 19/11/2026 |
-| *...e mais 22 novos ratings.* | | | | | |
+| Fitch | **VLI MULTIMODAL** | 10a Debentures (Serie Unica) | **`AAA(bra)`** | Estável | 19/11/2026 |
+| Liberum | **AGUIA FUNDO INVESTIMENTO DIRETOS CREDITORIOS** | Mezanino - Curto prazo | **`CP5`** | Estável | 19/11/2026 |
+| *...e mais 20 novos ratings.* | | | | | |
 
 ### ⚪ Ratings Retirados / Liquidados (8)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
@@ -146,4 +147,4 @@
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (07/12/2026 → 08/12/2026)
-*Total nas últimas 24h: 🟢 1 upgrades | 🔴 2 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 1 retirados.*
+*Total nas últimas 24h: 🟢 2 upgrades | 🔴 0 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 1 retirados.*
