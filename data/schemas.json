@@ -178,12 +178,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Suzano S.A."
+        "example": "Companhia de Gas do Estado do Rio Grande do Sul"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/suzano-sa-80092054"
+        "example": "https://www.fitchratings.com/entity/companhia-de-gas-do-estado-do-rio-grande-do-sul-97787579"
       }
     ]
   },
@@ -217,7 +217,7 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "MAIS TODOS PF FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS FINANCEIRO RESPONSABILIDADE LIMITADA"
+        "example": "SIMPLIX CONSIGNADO PRIVADO II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESP LIMITADA"
       },
       {
         "name": "no_setor",
@@ -227,7 +227,7 @@
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29382"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29396"
       }
     ]
   },
@@ -239,12 +239,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "MAIS TODOS PF FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS FINANCEIRO RESPONSABILIDADE LIMITADA"
+        "example": "SIMPLIX CONSIGNADO PRIVADO II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESP LIMITADA"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29382"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29396"
       },
       {
         "name": "no_tipo_rating",
@@ -254,12 +254,12 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "CP4"
+        "example": "BB-"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-03"
+        "example": "2026-12-09"
       },
       {
         "name": "de_acao_rating",
@@ -269,17 +269,17 @@
       {
         "name": "de_outlook",
         "type": "str",
-        "example": "Estável"
+        "example": "Negativa"
       },
       {
         "name": "de_classe",
         "type": "str",
-        "example": "Senior"
+        "example": "Mezanino"
       },
       {
         "name": "de_escala",
         "type": "str",
-        "example": "Curto prazo"
+        "example": "Longo prazo"
       }
     ]
   },
@@ -291,12 +291,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "ACR IV FIDC - SUBORDINADAS"
+        "example": "ACCESS FIDC - SUBORDINADAS JÚNIOR"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.austin.com.br/Historico-Rating/4665/ACR_IV_FIDC_-_Subordinadas_"
+        "example": "https://www.austin.com.br/Historico-Rating/2395/Access_FIDC_-_Subordinadas_Júnior_"
       },
       {
         "name": "no_tipo_rating",
@@ -306,7 +306,7 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "brAA-"
+        "example": "brCC"
       },
       {
         "name": "de_rating_cp",
@@ -316,12 +316,12 @@
       {
         "name": "de_rating_lp",
         "type": "str",
-        "example": "brAA-"
+        "example": "brCC"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2024-08-08"
+        "example": "2024-08-15"
       },
       {
         "name": "de_acao_rating",
@@ -336,7 +336,7 @@
       {
         "name": "link_relatorio",
         "type": "str",
-        "example": "https://www.austin.com.br/Relatorio/Rating/ACR_IV_FIDC/11045"
+        "example": "https://www.austin.com.br/Relatorio/Rating/Access_FIDC/11201"
       }
     ]
   },
@@ -348,37 +348,37 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Suzano S.A."
+        "example": "Companhia de Gas do Estado do Rio Grande do Sul"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/suzano-sa-80092054"
+        "example": "https://www.fitchratings.com/entity/companhia-de-gas-do-estado-do-rio-grande-do-sul-97787579"
       },
       {
         "name": "no_tipo_rating",
         "type": "str",
-        "example": "Long Term Issuer Default Rating"
+        "example": "National Long Term Rating"
       },
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "BBB-"
+        "example": "WD(bra)"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-08"
+        "example": "2026-12-09"
       },
       {
         "name": "de_acao_rating",
         "type": "str",
-        "example": "Affirmed"
+        "example": "Withdrawn"
       },
       {
         "name": "de_outlook",
         "type": "str",
-        "example": "Rating Outlook Positive"
+        "example": ""
       },
       {
         "name": "de_instrumento",
