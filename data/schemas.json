@@ -178,12 +178,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Companhia de Gas do Estado do Rio Grande do Sul"
+        "example": "C&A Modas S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/companhia-de-gas-do-estado-do-rio-grande-do-sul-97787579"
+        "example": "https://www.fitchratings.com/entity/c-a-modas-sa-97131987"
       }
     ]
   },
@@ -217,7 +217,7 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "SIMPLIX CONSIGNADO PRIVADO II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESP LIMITADA"
+        "example": "B4 TRUST FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS"
       },
       {
         "name": "no_setor",
@@ -227,7 +227,7 @@
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29396"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29377"
       }
     ]
   },
@@ -239,12 +239,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "SIMPLIX CONSIGNADO PRIVADO II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESP LIMITADA"
+        "example": "B4 TRUST FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29396"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29377"
       },
       {
         "name": "no_tipo_rating",
@@ -254,12 +254,12 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "BB-"
+        "example": "B"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-09"
+        "example": "2026-12-10"
       },
       {
         "name": "de_acao_rating",
@@ -274,7 +274,7 @@
       {
         "name": "de_classe",
         "type": "str",
-        "example": "Mezanino"
+        "example": "Subordinada"
       },
       {
         "name": "de_escala",
@@ -291,12 +291,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "ADGM FIDC - SENIORES 3ª SÉRIE"
+        "example": "AÇO CEARENSE FIDC - SUBORDINADAS JÚNIOR"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.austin.com.br/Historico-Rating/4595/ADGM_FIDC_-_Seniores_3ª_série"
+        "example": "https://www.austin.com.br/Historico-Rating/5241/Aço_Cearense_FIDC_-_Subordinadas_Júnior_"
       },
       {
         "name": "no_tipo_rating",
@@ -306,7 +306,7 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "brBBB+"
+        "example": "brCCC"
       },
       {
         "name": "de_rating_cp",
@@ -316,12 +316,12 @@
       {
         "name": "de_rating_lp",
         "type": "str",
-        "example": "brBBB+"
+        "example": "brCCC"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2024-07-10"
+        "example": "2026-06-18"
       },
       {
         "name": "de_acao_rating",
@@ -336,7 +336,7 @@
       {
         "name": "link_relatorio",
         "type": "str",
-        "example": "https://www.austin.com.br/Relatorio/Rating/ADGM_FIDC/10935"
+        "example": "https://www.austin.com.br/Relatorio/Rating/Aço_Cearense_FIDC/11649"
       }
     ]
   },
@@ -348,12 +348,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Companhia de Gas do Estado do Rio Grande do Sul"
+        "example": "C&A Modas S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/companhia-de-gas-do-estado-do-rio-grande-do-sul-97787579"
+        "example": "https://www.fitchratings.com/entity/c-a-modas-sa-97131987"
       },
       {
         "name": "no_tipo_rating",
@@ -363,22 +363,22 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "WD(bra)"
+        "example": "AA(bra)"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-09"
+        "example": "2026-12-10"
       },
       {
         "name": "de_acao_rating",
         "type": "str",
-        "example": "Withdrawn"
+        "example": "Affirmed"
       },
       {
         "name": "de_outlook",
         "type": "str",
-        "example": ""
+        "example": "Rating Outlook Positive"
       },
       {
         "name": "de_instrumento",
