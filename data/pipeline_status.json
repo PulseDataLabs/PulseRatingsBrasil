@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-11T23:49:21.506441",
-  "elapsed_seconds": 1989.3939189910889,
+  "timestamp": "2026-12-12T04:57:43.414318",
+  "elapsed_seconds": 2162.489961385727,
   "status": "error",
   "summary": {
     "total": 10,
@@ -11,63 +11,63 @@
   "scrapers": {
     "fitch_emissores": {
       "status": "success",
-      "elapsed_seconds": 12.312319993972778,
+      "elapsed_seconds": 12.485411167144775,
       "error": null,
-      "timestamp": "2026-12-11T23:49:21.506567"
+      "timestamp": "2026-12-12T04:57:43.414490"
     },
     "standard_and_poors_emissores": {
       "status": "error",
-      "elapsed_seconds": 31.51905870437622,
+      "elapsed_seconds": 31.913344383239746,
       "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseRatingsBrasil/PulseRatingsBrasil/run_all.py\", line 87, in run_scraper\n    scraper.run()\n    ~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseRatingsBrasil/PulseRatingsBrasil/scrapers/utils/base.py\", line 118, in run\n    raise e\n  File \"/home/runner/work/PulseRatingsBrasil/PulseRatingsBrasil/scrapers/utils/base.py\", line 45, in run\n    raise RuntimeError(msg)\nRuntimeError: Nenhum dado retornado para salvar pelo scraper standard_and_poors_emissores.\n",
-      "timestamp": "2026-12-11T23:49:21.506573"
+      "timestamp": "2026-12-12T04:57:43.414499"
     },
     "moodys_emissores": {
       "status": "error",
-      "elapsed_seconds": 964.0910737514496,
+      "elapsed_seconds": 1140.589344739914,
       "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseRatingsBrasil/PulseRatingsBrasil/run_all.py\", line 87, in run_scraper\n    scraper.run()\n    ~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseRatingsBrasil/PulseRatingsBrasil/scrapers/utils/base.py\", line 118, in run\n    raise e\n  File \"/home/runner/work/PulseRatingsBrasil/PulseRatingsBrasil/scrapers/utils/base.py\", line 45, in run\n    raise RuntimeError(msg)\nRuntimeError: Nenhum dado retornado para salvar pelo scraper moodys_emissores.\n",
-      "timestamp": "2026-12-11T23:49:21.506578"
+      "timestamp": "2026-12-12T04:57:43.414508"
     },
     "fitch_ratings": {
       "status": "success",
-      "elapsed_seconds": 40.86472964286804,
+      "elapsed_seconds": 36.07346177101135,
       "error": null,
-      "timestamp": "2026-12-11T23:49:21.506582"
+      "timestamp": "2026-12-12T04:57:43.414515"
     },
     "moodys_ratings": {
       "status": "error",
-      "elapsed_seconds": 1025.299043893814,
+      "elapsed_seconds": 1021.8958530426025,
       "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseRatingsBrasil/PulseRatingsBrasil/run_all.py\", line 87, in run_scraper\n    scraper.run()\n    ~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseRatingsBrasil/PulseRatingsBrasil/scrapers/utils/base.py\", line 118, in run\n    raise e\n  File \"/home/runner/work/PulseRatingsBrasil/PulseRatingsBrasil/scrapers/utils/base.py\", line 45, in run\n    raise RuntimeError(msg)\nRuntimeError: Nenhum dado retornado para salvar pelo scraper moodys_ratings.\n",
-      "timestamp": "2026-12-11T23:49:21.506583"
+      "timestamp": "2026-12-12T04:57:43.414518"
     },
     "standard_and_poors_ratings": {
       "status": "error",
-      "elapsed_seconds": 21.463258504867554,
+      "elapsed_seconds": 24.54282021522522,
       "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseRatingsBrasil/PulseRatingsBrasil/run_all.py\", line 87, in run_scraper\n    scraper.run()\n    ~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseRatingsBrasil/PulseRatingsBrasil/scrapers/utils/base.py\", line 118, in run\n    raise e\n  File \"/home/runner/work/PulseRatingsBrasil/PulseRatingsBrasil/scrapers/utils/base.py\", line 45, in run\n    raise RuntimeError(msg)\nRuntimeError: Nenhum dado retornado para salvar pelo scraper standard_and_poors_ratings.\n",
-      "timestamp": "2026-12-11T23:49:21.506580"
+      "timestamp": "2026-12-12T04:57:43.414513"
     },
     "austin_emissores": {
       "status": "success",
-      "elapsed_seconds": 1.347599983215332,
+      "elapsed_seconds": 1.4598774909973145,
       "error": null,
-      "timestamp": "2026-12-11T23:49:21.506570"
+      "timestamp": "2026-12-12T04:57:43.414496"
     },
     "austin_ratings": {
       "status": "success",
-      "elapsed_seconds": 14.178689241409302,
+      "elapsed_seconds": 14.371518850326538,
       "error": null,
-      "timestamp": "2026-12-11T23:49:21.506579"
+      "timestamp": "2026-12-12T04:57:43.414511"
     },
     "liberum_emissores": {
       "status": "success",
-      "elapsed_seconds": 49.55975675582886,
+      "elapsed_seconds": 49.846863746643066,
       "error": null,
-      "timestamp": "2026-12-11T23:49:21.506575"
+      "timestamp": "2026-12-12T04:57:43.414503"
     },
     "liberum_ratings": {
       "status": "success",
-      "elapsed_seconds": 63.29478740692139,
+      "elapsed_seconds": 63.84343218803406,
       "error": null,
-      "timestamp": "2026-12-11T23:49:21.506576"
+      "timestamp": "2026-12-12T04:57:43.414505"
     }
   },
   "drifts": {}
