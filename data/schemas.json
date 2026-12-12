@@ -178,12 +178,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "C&A Modas S.A."
+        "example": "Transportadora Associada de Gas S.A. - TAG"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/c-a-modas-sa-97131987"
+        "example": "https://www.fitchratings.com/entity/transportadora-associada-de-gas-sa-tag-96625934"
       }
     ]
   },
@@ -217,7 +217,7 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "B4 TRUST FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS"
+        "example": "FRADINHO N FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA"
       },
       {
         "name": "no_setor",
@@ -227,7 +227,7 @@
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29377"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29378"
       }
     ]
   },
@@ -239,12 +239,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "B4 TRUST FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS"
+        "example": "FRADINHO N FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29377"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29378"
       },
       {
         "name": "no_tipo_rating",
@@ -254,12 +254,12 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "B"
+        "example": "BB"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-10"
+        "example": "2026-12-11"
       },
       {
         "name": "de_acao_rating",
@@ -269,12 +269,12 @@
       {
         "name": "de_outlook",
         "type": "str",
-        "example": "Negativa"
+        "example": "Estável"
       },
       {
         "name": "de_classe",
         "type": "str",
-        "example": "Subordinada"
+        "example": "Senior"
       },
       {
         "name": "de_escala",
@@ -291,12 +291,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "AÇO CEARENSE FIDC - SENIORES ÚNICA"
+        "example": "AÇO CEARENSE FIDC - SUBORDINADAS MEZANINO"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.austin.com.br/Historico-Rating/5237/Aço_Cearense_FIDC_-_Seniores_Única"
+        "example": "https://www.austin.com.br/Historico-Rating/5239/Aço_Cearense_FIDC_-_Subordinadas_Mezanino_"
       },
       {
         "name": "no_tipo_rating",
@@ -306,7 +306,7 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "brBBB-"
+        "example": "brB"
       },
       {
         "name": "de_rating_cp",
@@ -316,7 +316,7 @@
       {
         "name": "de_rating_lp",
         "type": "str",
-        "example": "brBBB-"
+        "example": "brB"
       },
       {
         "name": "dt_acao_rating",
@@ -336,7 +336,7 @@
       {
         "name": "link_relatorio",
         "type": "str",
-        "example": "https://www.austin.com.br/Relatorio/Rating/Aço_Cearense_FIDC/11646"
+        "example": "https://www.austin.com.br/Relatorio/Rating/Aço_Cearense_FIDC/11647"
       }
     ]
   },
@@ -348,27 +348,27 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "C&A Modas S.A."
+        "example": "Transportadora Associada de Gas S.A. - TAG"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/c-a-modas-sa-97131987"
+        "example": "https://www.fitchratings.com/entity/transportadora-associada-de-gas-sa-tag-96625934"
       },
       {
         "name": "no_tipo_rating",
         "type": "str",
-        "example": "National Long Term Rating"
+        "example": "Long Term Issuer Default Rating"
       },
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "AA(bra)"
+        "example": "BB+"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-10"
+        "example": "2026-12-11"
       },
       {
         "name": "de_acao_rating",
@@ -378,7 +378,7 @@
       {
         "name": "de_outlook",
         "type": "str",
-        "example": "Rating Outlook Positive"
+        "example": "Rating Outlook Negative"
       },
       {
         "name": "de_instrumento",
