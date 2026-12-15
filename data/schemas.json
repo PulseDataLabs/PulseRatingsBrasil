@@ -178,12 +178,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Transportadora Associada de Gas S.A. - TAG"
+        "example": "Tucano Holding III S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/transportadora-associada-de-gas-sa-tag-96625934"
+        "example": "https://www.fitchratings.com/entity/tucano-holdings-iii-sa-97282626"
       }
     ]
   },
@@ -291,12 +291,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "ACRE BG FIDC - SENIORES ÚNICA"
+        "example": "ADJUD I FIDC NP  - SENIORES ÚNICA"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.austin.com.br/Historico-Rating/4679/Acre_BG_FIDC_-_Seniores_Única"
+        "example": "https://www.austin.com.br/Historico-Rating/4790/Adjud_I_FIDC_NP__-_Seniores_Única"
       },
       {
         "name": "no_tipo_rating",
@@ -306,7 +306,7 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "brBB+"
+        "example": "brBBB-"
       },
       {
         "name": "de_rating_cp",
@@ -316,12 +316,12 @@
       {
         "name": "de_rating_lp",
         "type": "str",
-        "example": "brBB+"
+        "example": "brBBB-"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2024-08-14"
+        "example": "2024-08-13"
       },
       {
         "name": "de_acao_rating",
@@ -336,7 +336,7 @@
       {
         "name": "link_relatorio",
         "type": "str",
-        "example": "https://www.austin.com.br/Relatorio/Rating/Acre_BG_FIDC/11068"
+        "example": "https://www.austin.com.br/Relatorio/Rating/Adjud_I_FIDC_NP_/11203"
       }
     ]
   },
@@ -348,27 +348,27 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Transportadora Associada de Gas S.A. - TAG"
+        "example": "Tucano Holding III S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/transportadora-associada-de-gas-sa-tag-96625934"
+        "example": "https://www.fitchratings.com/entity/tucano-holdings-iii-sa-97282626"
       },
       {
         "name": "no_tipo_rating",
         "type": "str",
-        "example": "Long Term Issuer Default Rating"
+        "example": "National Long Term Rating"
       },
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "BB+"
+        "example": "AA+(bra)"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-11"
+        "example": "2026-12-14"
       },
       {
         "name": "de_acao_rating",
@@ -378,7 +378,7 @@
       {
         "name": "de_outlook",
         "type": "str",
-        "example": "Rating Outlook Negative"
+        "example": "Rating Outlook Stable"
       },
       {
         "name": "de_instrumento",
