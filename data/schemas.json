@@ -178,12 +178,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Multiplike Securitizadora S.A. 2024-15-1,2,3 (Debentures Multiplike)"
+        "example": "BancoSeguro S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/multiplike-securitizadora-sa-2024-15-1-2-3-97681046"
+        "example": "https://www.fitchratings.com/entity/bancoseguro-sa-97320721"
       }
     ]
   },
@@ -291,12 +291,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "AÇO CEARENSE FIDC - MEZANINO CLASSE A"
+        "example": "ACCESS FIDC - SENIORES ÚNICA"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.austin.com.br/Historico-Rating/5240/Aço_Cearense_FIDC_-_Mezanino_Classe_A_"
+        "example": "https://www.austin.com.br/Historico-Rating/3103/Access_FIDC_-_Seniores_Única"
       },
       {
         "name": "no_tipo_rating",
@@ -306,7 +306,7 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "brB-"
+        "example": "brBBB+"
       },
       {
         "name": "de_rating_cp",
@@ -316,17 +316,17 @@
       {
         "name": "de_rating_lp",
         "type": "str",
-        "example": "brB-"
+        "example": "brBBB+"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-06-18"
+        "example": "2024-08-15"
       },
       {
         "name": "de_acao_rating",
         "type": "str",
-        "example": "Rating Inicial"
+        "example": "Confirmação"
       },
       {
         "name": "de_outlook",
@@ -336,7 +336,7 @@
       {
         "name": "link_relatorio",
         "type": "str",
-        "example": "https://www.austin.com.br/Relatorio/Rating/Aço_Cearense_FIDC/11648"
+        "example": "https://www.austin.com.br/Relatorio/Rating/Access_FIDC/11202"
       }
     ]
   },
@@ -348,12 +348,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Tucano Holding III S.A."
+        "example": "BancoSeguro S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/tucano-holdings-iii-sa-97282626"
+        "example": "https://www.fitchratings.com/entity/bancoseguro-sa-97320721"
       },
       {
         "name": "no_tipo_rating",
@@ -363,12 +363,12 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "AA+(bra)"
+        "example": "AAA(bra)"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-14"
+        "example": "2026-12-15"
       },
       {
         "name": "de_acao_rating",

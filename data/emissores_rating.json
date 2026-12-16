@@ -2115,7 +2115,7 @@
   },
   {
     "emissor": "ALIANCA TRANSMISSORA ENERGIA",
-    "cnpj": "",
+    "cnpj": "27.831.352/0001-45",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
@@ -2301,20 +2301,6 @@
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AA+(bra)",
-    "outlook": "",
-    "dt_acao": "2026-04-30",
-    "setor": "",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Alsol - 1st deb issuance - BRL100 mln bond/note",
-    "link": "https://www.fitchratings.com/entity/alsol-energias-renovaveis-96810835#issues"
-  },
-  {
-    "emissor": "ALSOL ENERGIAS RENOVAVEIS",
-    "cnpj": "15.483.161/0001-50",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "AA+(bra)",
     "outlook": "Rating Outlook Stable",
     "dt_acao": "2026-04-30",
     "setor": "",
@@ -2322,6 +2308,20 @@
     "segmento": "",
     "instrumento": "",
     "link": "https://www.fitchratings.com/entity/alsol-energias-renovaveis-96810835"
+  },
+  {
+    "emissor": "ALSOL ENERGIAS RENOVAVEIS",
+    "cnpj": "15.483.161/0001-50",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "AA+(bra)",
+    "outlook": "",
+    "dt_acao": "2026-04-30",
+    "setor": "",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Alsol - 1st deb issuance - BRL100 mln bond/note",
+    "link": "https://www.fitchratings.com/entity/alsol-energias-renovaveis-96810835#issues"
   },
   {
     "emissor": "ALTHAIA INDUSTRIA FARMACEUTICA",
@@ -2428,21 +2428,7 @@
     "tipo_rating": "Long Term Issuer Default Rating",
     "rating": "BB+",
     "outlook": "Rating Outlook Stable",
-    "dt_acao": "2026-03-03",
-    "setor": "Utilidade Pública",
-    "subsetor": "Emp. Adm. Part. - Energia Elétrica",
-    "segmento": "",
-    "instrumento": "",
-    "link": "https://www.fitchratings.com/entity/alupar-investimento-sa-86661526"
-  },
-  {
-    "emissor": "ALUPAR INVESTIMENTO",
-    "cnpj": "08.364.948/0001-38",
-    "agencia": "Fitch",
-    "tipo_rating": "Local Currency Long Term Issuer Default Rating",
-    "rating": "BBB-",
-    "outlook": "Rating Outlook Stable",
-    "dt_acao": "2026-03-03",
+    "dt_acao": "2026-12-15",
     "setor": "Utilidade Pública",
     "subsetor": "Emp. Adm. Part. - Energia Elétrica",
     "segmento": "",
@@ -2456,7 +2442,21 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
     "outlook": "Rating Outlook Stable",
-    "dt_acao": "2025-12-23",
+    "dt_acao": "2026-12-15",
+    "setor": "Utilidade Pública",
+    "subsetor": "Emp. Adm. Part. - Energia Elétrica",
+    "segmento": "",
+    "instrumento": "",
+    "link": "https://www.fitchratings.com/entity/alupar-investimento-sa-86661526"
+  },
+  {
+    "emissor": "ALUPAR INVESTIMENTO",
+    "cnpj": "08.364.948/0001-38",
+    "agencia": "Fitch",
+    "tipo_rating": "Local Currency Long Term Issuer Default Rating",
+    "rating": "BBB-",
+    "outlook": "Rating Outlook Negative",
+    "dt_acao": "2026-12-15",
     "setor": "Utilidade Pública",
     "subsetor": "Emp. Adm. Part. - Energia Elétrica",
     "segmento": "",
@@ -2470,7 +2470,7 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
     "outlook": "",
-    "dt_acao": "2025-12-23",
+    "dt_acao": "2026-12-15",
     "setor": "Utilidade Pública",
     "subsetor": "Emp. Adm. Part. - Energia Elétrica",
     "segmento": "",
@@ -2546,20 +2546,6 @@
     "segmento": "",
     "instrumento": "",
     "link": "https://brazil.ratings.spglobal.com/ratings/pt/regulatory/org-details/sectorCode/CORP/entityId/1000591"
-  },
-  {
-    "emissor": "AMBIPAR LUX R.L.",
-    "cnpj": "",
-    "agencia": "Fitch",
-    "tipo_rating": "Long Term Rating",
-    "rating": "C",
-    "outlook": "",
-    "dt_acao": "2026-08-24",
-    "setor": "",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "USD 750 mln 9.875% bond/note 06-Feb-2031",
-    "link": "https://www.fitchratings.com/entity/ambipar-lux-sarl-97575992#issues"
   },
   {
     "emissor": "AMBIPAR PARTICIPACOES EMPREENDIMENTOS",
@@ -2922,7 +2908,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 370 mln 8.896% bond/note 15-Dec-2043",
+    "instrumento": "BRL 358 mln 8.896% bond/note 15-Dec-2043",
     "link": "https://www.fitchratings.com/entity/apiuna-participacoes-s-a-97828981#issues"
   },
   {
@@ -3025,7 +3011,7 @@
   },
   {
     "emissor": "AQUAPOLO AMBIENTAL",
-    "cnpj": "",
+    "cnpj": "11.399.666/0001-80",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "BB+(bra)",
@@ -3384,7 +3370,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 257 mln bond/note 15-Dec-2031",
+    "instrumento": "BRL 239 mln bond/note 15-Dec-2031",
     "link": "https://www.fitchratings.com/entity/argo-transmissao-de-energia-sa-96643713#issues"
   },
   {
@@ -3403,7 +3389,7 @@
   },
   {
     "emissor": "ARGO VI TRANSMISSAO ENERGIA",
-    "cnpj": "",
+    "cnpj": "20.514.555/0001-69",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
@@ -3888,7 +3874,7 @@
     "setor": "Utilidade Pública",
     "subsetor": "Emp. Adm. Part. - Energia Elétrica",
     "segmento": "",
-    "instrumento": "BRL 171 mln Floating bond/note 15-Jun-2035",
+    "instrumento": "BRL 167 mln Floating bond/note 15-Jun-2035",
     "link": "https://www.fitchratings.com/entity/assurua-5-energia-sa-97573719#issues"
   },
   {
@@ -3986,7 +3972,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 194 mln 7.897% bond/note 15-Jun-2040",
+    "instrumento": "BRL 186 mln 7.897% bond/note 15-Jun-2040",
     "link": "https://www.fitchratings.com/entity/athon-geracao-distribuida-vi-sa-97739854#issues"
   },
   {
@@ -5304,6 +5290,20 @@
     "segmento": "",
     "instrumento": "",
     "link": "https://www.fitchratings.com/entity/companhia-hidro-eletrica-do-sao-francisco-sa-95763491"
+  },
+  {
+    "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
+    "cnpj": "",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "AAA(bra)",
+    "outlook": "Rating Outlook Stable",
+    "dt_acao": "2026-12-07",
+    "setor": "",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "1a Emissao - 1a serie",
+    "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues"
   },
   {
     "emissor": "AXIS RENOVAVEIS FIDC",
@@ -13250,7 +13250,7 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
     "outlook": "Rating Outlook Stable",
-    "dt_acao": "2025-12-15",
+    "dt_acao": "2026-12-15",
     "setor": "",
     "subsetor": "",
     "segmento": "",
@@ -13264,7 +13264,7 @@
     "tipo_rating": "National Short Term Rating",
     "rating": "F1+(bra)",
     "outlook": "",
-    "dt_acao": "2025-12-15",
+    "dt_acao": "2026-12-15",
     "setor": "",
     "subsetor": "",
     "segmento": "",
@@ -13278,7 +13278,7 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
     "outlook": "",
-    "dt_acao": "2026-03-27",
+    "dt_acao": "2026-12-15",
     "setor": "",
     "subsetor": "",
     "segmento": "",
@@ -13959,7 +13959,7 @@
   },
   {
     "emissor": "BELO MONTE TRANSMISSORA ENERGIA SPE",
-    "cnpj": "",
+    "cnpj": "20.223.016/0001-70",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
@@ -13968,7 +13968,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 356 mln bond/note 15-Dec-2031",
+    "instrumento": "BRL 314 mln bond/note 15-Dec-2031",
     "link": "https://www.fitchratings.com/entity/belo-monte-transmissora-de-energia-spe-sa-96563152#issues"
   },
   {
@@ -15793,7 +15793,7 @@
   },
   {
     "emissor": "BRK AMBIENTAL MANSO",
-    "cnpj": "",
+    "cnpj": "19.246.473/0001-00",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
@@ -16395,7 +16395,7 @@
   },
   {
     "emissor": "BSB ENERGETICA",
-    "cnpj": "",
+    "cnpj": "03.820.456/0001-96",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "PIF(bra)",
@@ -17557,7 +17557,7 @@
   },
   {
     "emissor": "CANTAREIRA TRANSMISSORA ENERGIA",
-    "cnpj": "",
+    "cnpj": "20.732.109/0001-20",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
@@ -18028,7 +18028,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 22 mln 4.3% bond/note 10-Dec-2030",
+    "instrumento": "BRL 20 mln 4.3% bond/note 10-Dec-2030",
     "link": "https://www.fitchratings.com/entity/celesc-geracao-sa-96258686#issues"
   },
   {
@@ -18287,6 +18287,20 @@
     "emissor": "CEMIG GERACAO TRANSMISSAO",
     "cnpj": "06.981.176/0001-58",
     "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "AAA(bra)",
+    "outlook": "",
+    "dt_acao": "2026-08-25",
+    "setor": "Utilidade Pública",
+    "subsetor": "Energia Elétrica",
+    "segmento": "",
+    "instrumento": "Cemig GT_12a deb issuance_BRL 1.5 bln_2031",
+    "link": "https://www.fitchratings.com/entity/cemig-geracao-e-transmissao-sa-84963873#issues"
+  },
+  {
+    "emissor": "CEMIG GERACAO TRANSMISSAO",
+    "cnpj": "06.981.176/0001-58",
+    "agencia": "Fitch",
     "tipo_rating": "Long Term Issuer Default Rating",
     "rating": "BB",
     "outlook": "Rating Outlook Stable",
@@ -18324,20 +18338,6 @@
     "segmento": "",
     "instrumento": "",
     "link": "https://www.fitchratings.com/entity/cemig-geracao-e-transmissao-sa-84963873"
-  },
-  {
-    "emissor": "CEMIG GERACAO TRANSMISSAO",
-    "cnpj": "06.981.176/0001-58",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "AAA(bra)",
-    "outlook": "",
-    "dt_acao": "2026-08-25",
-    "setor": "Utilidade Pública",
-    "subsetor": "Energia Elétrica",
-    "segmento": "",
-    "instrumento": "Cemig GT_13a Deb Issuance_BRL1 bln_ 15-Aug-2031",
-    "link": "https://www.fitchratings.com/entity/cemig-geracao-e-transmissao-sa-84963873#issues"
   },
   {
     "emissor": "CEMIG GERACAO TRANSMISSAO",
@@ -18476,7 +18476,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 73 mln 4.4% bond/note 15-Dec-2034",
+    "instrumento": "BRL 70 mln 4.4% bond/note 15-Dec-2034",
     "link": "https://www.fitchratings.com/entity/central-fotovoltaica-sao-pedro-ii-ltda-96836823#issues"
   },
   {
@@ -18490,7 +18490,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 60 mln 4.4% bond/note 15-Dec-2034",
+    "instrumento": "BRL 57 mln 4.4% bond/note 15-Dec-2034",
     "link": "https://www.fitchratings.com/entity/central-fotovoltaica-sao-pedro-iv-ltda-96836831#issues"
   },
   {
@@ -20455,7 +20455,7 @@
   },
   {
     "emissor": "COMPANHIA ENERGETICA SINOP",
-    "cnpj": "",
+    "cnpj": "19.527.586/0001-75",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AA(bra)",
@@ -22088,7 +22088,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 28 mln 7.06% bond/note 15-Dec-2027",
+    "instrumento": "BRL 19 mln 7.06% bond/note 15-Dec-2027",
     "link": "https://www.fitchratings.com/entity/complexo-morrinhos-energias-renovaveis-sa-96183875#issues"
   },
   {
@@ -22118,6 +22118,20 @@
     "segmento": "",
     "instrumento": "BRL 2.8 bln 7.887% bond/note 15-Mar-2042",
     "link": "https://www.fitchratings.com/entity/concessao-metroviaria-do-rio-de-janeiro-sa-metrorio-91062690#issues"
+  },
+  {
+    "emissor": "CONCESSIONARIA AEROPORTO INTERNACIONAL GUARULHOS",
+    "cnpj": "",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "NR",
+    "outlook": "",
+    "dt_acao": "2026-10-15",
+    "setor": "",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "2a Emissão - Série Unica",
+    "link": "https://www.fitchratings.com/entity/concessionaria-do-aeroporto-internacional-de-guarulhos-sa-91824291#issues"
   },
   {
     "emissor": "CONCESSIONARIA AEROPORTO INTERNACIONAL NATAL",
@@ -22188,20 +22202,6 @@
     "segmento": "",
     "instrumento": "",
     "link": "https://brazil.ratings.spglobal.com/ratings/pt/regulatory/org-details/sectorCode/CORP/entityId/1000772"
-  },
-  {
-    "emissor": "CONCESSIONARIA BLOCO CENTRAL",
-    "cnpj": "",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "AAA(bra)",
-    "outlook": "Rating Outlook Stable",
-    "dt_acao": "2026-10-06",
-    "setor": "",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "BRL 798 mln bond/note 02-Oct-2047",
-    "link": "https://www.fitchratings.com/entity/concessionaria-do-bloco-central-sa-97545415#issues"
   },
   {
     "emissor": "CONCESSIONARIA BLOCO SUL",
@@ -22359,7 +22359,7 @@
   },
   {
     "emissor": "CONCESSIONARIA PONTE RIO",
-    "cnpj": "",
+    "cnpj": "22.163.297/0001-49",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AA(bra)",
@@ -22498,20 +22498,6 @@
     "link": "https://brazil.ratings.spglobal.com/ratings/pt/regulatory/org-details/sectorCode/UTIL/entityId/1001291"
   },
   {
-    "emissor": "CONCESSIONARIA RODOVIAS CAFE SPE",
-    "cnpj": "",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "AA(bra)",
-    "outlook": "Rating Outlook Stable",
-    "dt_acao": "2026-03-16",
-    "setor": "Bens Industriais",
-    "subsetor": "Serviços Transporte e Logística",
-    "segmento": "",
-    "instrumento": "BRL 800 mln bond/note 15-Mar-2041",
-    "link": "https://www.fitchratings.com/entity/concessionaria-rodovias-do-cafe-spe-sa-97680266#issues"
-  },
-  {
     "emissor": "CONCESSIONARIA RODOVIAS INTEGRADAS SUL",
     "cnpj": "32.161.500/0001-00",
     "agencia": "Moody's",
@@ -22552,20 +22538,6 @@
     "segmento": "",
     "instrumento": "",
     "link": "https://brazil.ratings.spglobal.com/ratings/pt/regulatory/org-details/sectorCode/UTIL/entityId/1000229"
-  },
-  {
-    "emissor": "CONCESSIONARIA RODOVIAS LESTE MS",
-    "cnpj": "48.851.242/0001-15",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "AA(bra)",
-    "outlook": "Rating Outlook Negative",
-    "dt_acao": "2026-07-17",
-    "setor": "Bens Industriais",
-    "subsetor": "Serviços Transporte e Logística",
-    "segmento": "",
-    "instrumento": "BRL 180 mln 8.57% Series 33 bond/note 15-Jul-2045- 3a serie",
-    "link": "https://www.fitchratings.com/entity/concessionaria-das-rodovias-do-leste-ms-sa-97540794#issues"
   },
   {
     "emissor": "CONCESSIONARIA RODOVIAS NOROESTE PAULISTA",
@@ -22620,7 +22592,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 152 mln Variable 7.17% bond/note 29-Dec-2036",
+    "instrumento": "BRL 149 mln Variable 7.17% bond/note 29-Dec-2036",
     "link": "https://www.fitchratings.com/entity/concessionaria-rota-do-atlantico-sa-97285847#issues"
   },
   {
@@ -23689,7 +23661,7 @@
   },
   {
     "emissor": "CONTATO FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL",
-    "cnpj": "",
+    "cnpj": "29.187.006/0001-00",
     "agencia": "Liberum",
     "tipo_rating": "FIDC",
     "rating": "A",
@@ -23703,7 +23675,7 @@
   },
   {
     "emissor": "CONTATO FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL",
-    "cnpj": "",
+    "cnpj": "29.187.006/0001-00",
     "agencia": "Liberum",
     "tipo_rating": "FIDC",
     "rating": "CP2",
@@ -24391,20 +24363,6 @@
     "emissor": "COOPERATIVA CREDITO SUL",
     "cnpj": "32.474.884/0001-02",
     "agencia": "Fitch",
-    "tipo_rating": "National Short Term Rating",
-    "rating": "F1+(bra)",
-    "outlook": "",
-    "dt_acao": "2026-08-25",
-    "setor": "",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "",
-    "link": "https://www.fitchratings.com/entity/cooperativa-de-credito-sul-serrana-do-espirito-santo-sicoob-sul-serrano-96722697"
-  },
-  {
-    "emissor": "COOPERATIVA CREDITO SUL",
-    "cnpj": "32.474.884/0001-02",
-    "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AA+(bra)",
     "outlook": "Rating Outlook Stable",
@@ -24413,7 +24371,21 @@
     "subsetor": "",
     "segmento": "",
     "instrumento": "",
-    "link": "https://www.fitchratings.com/entity/cooperativa-de-credito-sul-serrana-do-espirito-santo-sicoob-sul-serrano-96722697"
+    "link": "https://www.fitchratings.com/entity/cooperativa-de-credito-sul-litoranea-do-espirito-santo-sicoob-sul-litoraneo-96790669"
+  },
+  {
+    "emissor": "COOPERATIVA CREDITO SUL",
+    "cnpj": "32.474.884/0001-02",
+    "agencia": "Fitch",
+    "tipo_rating": "National Short Term Rating",
+    "rating": "F1+(bra)",
+    "outlook": "",
+    "dt_acao": "2026-08-25",
+    "setor": "",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "",
+    "link": "https://www.fitchratings.com/entity/cooperativa-de-credito-sul-litoranea-do-espirito-santo-sicoob-sul-litoraneo-96790669"
   },
   {
     "emissor": "COOPERATIVA CREDITO SUL ESPIRITO SANTO",
@@ -25724,12 +25696,12 @@
     "tipo_rating": "FIDC",
     "rating": "CC",
     "outlook": "Negativa",
-    "dt_acao": "2023-04-13",
+    "dt_acao": "2023-02-15",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Subordinada - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25668"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/25567"
   },
   {
     "emissor": "CREDIT FUNDO INVESTIMENTOS DIREITOS CREDITORIOS MULTISSETORIAL NAO",
@@ -25738,12 +25710,12 @@
     "tipo_rating": "FIDC",
     "rating": "B-",
     "outlook": "Negativa",
-    "dt_acao": "2023-04-13",
+    "dt_acao": "2023-02-15",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Mezanino - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25668"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/25567"
   },
   {
     "emissor": "CREDIT FUNDO INVESTIMENTOS DIREITOS CREDITORIOS MULTISSETORIAL NAO",
@@ -25752,12 +25724,12 @@
     "tipo_rating": "FIDC",
     "rating": "CP5",
     "outlook": "Negativa",
-    "dt_acao": "2023-04-13",
+    "dt_acao": "2023-02-15",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Mezanino - Curto prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25668"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/25567"
   },
   {
     "emissor": "CREDIT FUNDO INVESTIMENTOS DIREITOS CREDITORIOS MULTISSETORIAL NAO",
@@ -26442,7 +26414,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 203 mln Floating bond/note 15-Dec-2031 credit agreement dated as of 20-Mar-2019",
+    "instrumento": "BRL 185 mln Floating bond/note 15-Dec-2031 credit agreement dated as of 20-Mar-2019",
     "link": "https://www.fitchratings.com/entity/cutia-empreendimentos-eolicos-sa-96751593#issues"
   },
   {
@@ -27240,7 +27212,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 92 mln Floating bond/note 30-Sep-2029",
+    "instrumento": "BRL 79 mln Floating bond/note 30-Sep-2029",
     "link": "https://www.fitchratings.com/entity/omega-energia-e-implantacao-2-sa-96552474#issues"
   },
   {
@@ -28136,7 +28108,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "Echoenergia_2a deb issuance_BRL 140 mln bond/note 30-Nov-2030",
+    "instrumento": "BRL 42 mln 4.75% bond/note 30-Nov-2030",
     "link": "https://www.fitchratings.com/entity/echoenergia-participacoes-sa-96662850#issues"
   },
   {
@@ -28308,6 +28280,20 @@
     "link": "https://www.liberumratings.com.br/detalhes-ativo/27500"
   },
   {
+    "emissor": "ECO050",
+    "cnpj": "",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "AA(bra)",
+    "outlook": "Rating Outlook Stable",
+    "dt_acao": "2026-05-18",
+    "setor": "Bens Industriais",
+    "subsetor": "Serviços Transporte e Logística",
+    "segmento": "",
+    "instrumento": "BRL 58 mln 9.% bond/note 15-Dec-2029",
+    "link": "https://www.fitchratings.com/entity/eco050-concessionaria-de-rodovias-sa-96896274#issues"
+  },
+  {
     "emissor": "ECO050 CONCESSIONARIA RODOVIAS",
     "cnpj": "",
     "agencia": "S&P",
@@ -28333,21 +28319,7 @@
     "subsetor": "",
     "segmento": "",
     "instrumento": "",
-    "link": "https://www.austin.com.br/Historico-Rating/3385/Ecoagro_Insumos_FIDC_NP_-_Subordinadas_Mezanino_"
-  },
-  {
-    "emissor": "ECOAGRO INSUMOS FIDC NP",
-    "cnpj": "",
-    "agencia": "Austin",
-    "tipo_rating": "FIDCs",
-    "rating": "brB",
-    "outlook": "Estável",
-    "dt_acao": "2019-11-08",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "",
-    "link": "https://www.austin.com.br/Historico-Rating/3385/Ecoagro_Insumos_FIDC_NP_-_Subordinadas_Mezanino_"
+    "link": "https://www.austin.com.br/Historico-Rating/3567/Ecoagro_Insumos_FIDC_NP_-_Subordinadas_Mezanino_"
   },
   {
     "emissor": "ECOAGRO INSUMOS FIDC NP",
@@ -28362,6 +28334,20 @@
     "segmento": "",
     "instrumento": "",
     "link": "https://www.austin.com.br/Historico-Rating/3567/Ecoagro_Insumos_FIDC_NP_-_Subordinadas_Mezanino_"
+  },
+  {
+    "emissor": "ECOAGRO INSUMOS FIDC NP",
+    "cnpj": "",
+    "agencia": "Austin",
+    "tipo_rating": "FIDCs",
+    "rating": "brB",
+    "outlook": "Estável",
+    "dt_acao": "2019-11-08",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "",
+    "link": "https://www.austin.com.br/Historico-Rating/3385/Ecoagro_Insumos_FIDC_NP_-_Subordinadas_Mezanino_"
   },
   {
     "emissor": "ECORIOMINAS CONCESSIONARIA RODOVIAS",
@@ -28556,7 +28542,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 217 mln Floating bond/note 15-Dec-2028",
+    "instrumento": "BRL 204 mln Floating bond/note 15-Dec-2028",
     "link": "https://www.fitchratings.com/entity/edte-empresa-diamantina-de-transmissao-de-energia-sa-96723959#issues"
   },
   {
@@ -29438,7 +29424,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 56 mln Floating bond/note 15-Jun-2030",
+    "instrumento": "BRL 49 mln Floating bond/note 15-Jun-2030",
     "link": "https://www.fitchratings.com/entity/empresa-de-energia-cachoeira-caldeirao-sa-95535290#issues"
   },
   {
@@ -29452,7 +29438,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 169 mln bond/note 15-Jun-2033",
+    "instrumento": "BRL 162 mln bond/note 15-Jun-2033",
     "link": "https://www.fitchratings.com/entity/empresa-de-energia-sao-manoel-sa-96667132#issues"
   },
   {
@@ -29494,7 +29480,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 401 mln 4.5% bond/note 15-Dec-2044",
+    "instrumento": "BRL 396 mln 4.5% bond/note 15-Dec-2044",
     "link": "https://www.fitchratings.com/entity/empresa-sudeste-de-transmissao-de-energia-sa-96858544#issues"
   },
   {
@@ -29564,7 +29550,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 4 mln bond/note 15-Jun-2029",
+    "instrumento": "BRL 3 mln bond/note 15-Jun-2029",
     "link": "https://www.fitchratings.com/entity/enel-green-power-damascena-eolica-sa-96386789#issues"
   },
   {
@@ -29592,7 +29578,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 3 mln bond/note 15-Dec-2028",
+    "instrumento": "BRL 2 mln bond/note 15-Dec-2028",
     "link": "https://www.fitchratings.com/entity/enel-green-power-manicoba-eolica-sa-96386802#issues"
   },
   {
@@ -29774,7 +29760,7 @@
     "setor": "Utilidade Pública",
     "subsetor": "Energia Elétrica",
     "segmento": "",
-    "instrumento": "EMT_26th Deb Issuance_2nd Serie_BRL165mln_2040",
+    "instrumento": "EMT_20a Deb Issuance (2nd serie)_140mln_2031",
     "link": "https://www.fitchratings.com/entity/energisa-mato-grosso-distribuidora-de-energia-sa-96223279#issues"
   },
   {
@@ -29993,20 +29979,6 @@
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AA+(bra)",
-    "outlook": "",
-    "dt_acao": "2026-04-30",
-    "setor": "",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "BRL 280 mln bond/note 15-Apr-2031",
-    "link": "https://www.fitchratings.com/entity/energisa-rondonia-distribuidora-de-energia-sa-97096965#issues"
-  },
-  {
-    "emissor": "ENERGISA RONDONIA DISTRIBUIDORA ENERGIA",
-    "cnpj": "",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "AA+(bra)",
     "outlook": "Rating Outlook Stable",
     "dt_acao": "2026-04-30",
     "setor": "",
@@ -30014,6 +29986,20 @@
     "segmento": "",
     "instrumento": "",
     "link": "https://www.fitchratings.com/entity/energisa-rondonia-distribuidora-de-energia-sa-97096965"
+  },
+  {
+    "emissor": "ENERGISA RONDONIA DISTRIBUIDORA ENERGIA",
+    "cnpj": "",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "AA+(bra)",
+    "outlook": "",
+    "dt_acao": "2026-04-30",
+    "setor": "",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "BRL 280 mln bond/note 15-Apr-2031",
+    "link": "https://www.fitchratings.com/entity/energisa-rondonia-distribuidora-de-energia-sa-97096965#issues"
   },
   {
     "emissor": "ENERGISA SERGIPE",
@@ -30110,7 +30096,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "ESS_15th Deb Issuance_1st Serie_BRL120mln_2035",
+    "instrumento": "ESS_15th Deb Issuance_2nd Serie_BRL120mln_2040",
     "link": "https://www.fitchratings.com/entity/energisa-sul-sudeste-distribuidora-de-energia-s-a-96689833#issues"
   },
   {
@@ -30161,13 +30147,13 @@
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AA+(bra)",
-    "outlook": "Rating Outlook Stable",
+    "outlook": "",
     "dt_acao": "2026-04-30",
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "",
-    "link": "https://www.fitchratings.com/entity/energisa-tocantins-distribuidora-de-energia-s-a-96689844"
+    "instrumento": "ETO_12th Deb Issuance (1st Series)_BRL 160 mln_2030",
+    "link": "https://www.fitchratings.com/entity/energisa-tocantins-distribuidora-de-energia-s-a-96689844#issues"
   },
   {
     "emissor": "ENERGISA TOCANTINS",
@@ -30175,13 +30161,13 @@
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AA+(bra)",
-    "outlook": "",
+    "outlook": "Rating Outlook Stable",
     "dt_acao": "2026-04-30",
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "5th deb issuance BRL 400 mln 2029",
-    "link": "https://www.fitchratings.com/entity/energisa-tocantins-distribuidora-de-energia-s-a-96689844#issues"
+    "instrumento": "",
+    "link": "https://www.fitchratings.com/entity/energisa-tocantins-distribuidora-de-energia-s-a-96689844"
   },
   {
     "emissor": "ENERGISA TRANSMISSAO ENERGIA",
@@ -30353,7 +30339,7 @@
   },
   {
     "emissor": "ENTREVIAS CONCESSIONARIA RODOVIAS",
-    "cnpj": "",
+    "cnpj": "26.664.057/0001-89",
     "agencia": "Fitch",
     "tipo_rating": "Long Term Rating",
     "rating": "BB",
@@ -30362,12 +30348,12 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 1 bln bond/note 15-Dec-2030",
+    "instrumento": "BRL 780 mln bond/note 15-Dec-2030",
     "link": "https://www.fitchratings.com/entity/entrevias-concessionaria-de-rodovias-sa-96579400#issues"
   },
   {
     "emissor": "ENTREVIAS CONCESSIONARIA RODOVIAS",
-    "cnpj": "",
+    "cnpj": "26.664.057/0001-89",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AA+(bra)",
@@ -30376,7 +30362,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 1 bln bond/note 15-Dec-2030",
+    "instrumento": "BRL 780 mln bond/note 15-Dec-2030",
     "link": "https://www.fitchratings.com/entity/entrevias-concessionaria-de-rodovias-sa-96579400#issues"
   },
   {
@@ -30418,7 +30404,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 7 mln bond/note 01-Jun-2028",
+    "instrumento": "BRL 33 mln bond/note 01-Jun-2030",
     "link": "https://www.fitchratings.com/entity/eolica-serra-das-vacas-holding-sa-96337693#issues"
   },
   {
@@ -30446,7 +30432,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 30 mln bond/note 15-Jun-2031",
+    "instrumento": "BRL 28 mln bond/note 15-Jun-2031",
     "link": "https://www.fitchratings.com/entity/eolica-serra-das-vacas-holding-ii-sa-96558619#issues"
   },
   {
@@ -30602,20 +30588,6 @@
     "segmento": "",
     "instrumento": "2ª Emissão de Debêntures - Série Única",
     "link": ""
-  },
-  {
-    "emissor": "EPR SUL MINAS",
-    "cnpj": "48.127.008/0001-40",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "A+(bra)",
-    "outlook": "Rating Outlook Negative",
-    "dt_acao": "2026-10-21",
-    "setor": "",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "BRL 500 mln bond/note 11-Oct-2044",
-    "link": "https://www.fitchratings.com/entity/concessionaria-rodovias-do-sul-de-minas-spe-sa-97597234#issues"
   },
   {
     "emissor": "EQUATORIAL",
@@ -31210,28 +31182,14 @@
     "cnpj": "",
     "agencia": "Liberum",
     "tipo_rating": "FIDC",
-    "rating": "CP4",
-    "outlook": "Estável",
-    "dt_acao": "2023-05-02",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Senior - Curto prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25717"
-  },
-  {
-    "emissor": "ESTIMULO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-    "cnpj": "",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
     "rating": "BB+",
     "outlook": "Estável",
-    "dt_acao": "2023-05-02",
+    "dt_acao": "",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Senior - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25717"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/27568"
   },
   {
     "emissor": "ESTIMULO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
@@ -31240,12 +31198,26 @@
     "tipo_rating": "FIDC",
     "rating": "B",
     "outlook": "Estável",
-    "dt_acao": "2023-05-02",
+    "dt_acao": "",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Subordinada - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25717"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/27568"
+  },
+  {
+    "emissor": "ESTIMULO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
+    "cnpj": "",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "CP4",
+    "outlook": "Estável",
+    "dt_acao": "",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Senior - Curto prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/27568"
   },
   {
     "emissor": "ESTIMULO FUNDO INVESTIMENTO DIREITOS CREDITORIOS IS RESPONSABILIDADE LIMITADA",
@@ -31380,7 +31352,7 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
     "outlook": "",
-    "dt_acao": "2025-12-23",
+    "dt_acao": "2026-12-15",
     "setor": "",
     "subsetor": "",
     "segmento": "",
@@ -31724,20 +31696,6 @@
     "link": "https://www.fitchratings.com/entity/farmacia-e-drogaria-nissei-sa-97127704"
   },
   {
-    "emissor": "FARO ENERGY PROJETOS SOLARES HOLDING IV",
-    "cnpj": "",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "AA+(bra)",
-    "outlook": "Rating Outlook Negative",
-    "dt_acao": "2026-01-28",
-    "setor": "",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
-    "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues"
-  },
-  {
     "emissor": "FATOR SEGURADORA",
     "cnpj": "33.061.862/0001-83",
     "agencia": "Moody's",
@@ -31764,6 +31722,34 @@
     "segmento": "",
     "instrumento": "",
     "link": "https://www.austin.com.br/Historico-Rating/4061/Fator_UCB_FIDC_-_Seniores_1ª_série"
+  },
+  {
+    "emissor": "FATORI FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL",
+    "cnpj": "26.690.344/0001-63",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "A",
+    "outlook": "Estável",
+    "dt_acao": "2023-05-09",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Senior - Longo prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/25766"
+  },
+  {
+    "emissor": "FATORI FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL",
+    "cnpj": "26.690.344/0001-63",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "CP2",
+    "outlook": "Estável",
+    "dt_acao": "2023-05-09",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Senior - Curto prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/25766"
   },
   {
     "emissor": "FATORI FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL",
@@ -31806,34 +31792,6 @@
     "segmento": "",
     "instrumento": "Senior - Longo prazo",
     "link": "https://www.liberumratings.com.br/detalhes-ativo/26570"
-  },
-  {
-    "emissor": "FATORI FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL",
-    "cnpj": "26.690.344/0001-63",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
-    "rating": "A",
-    "outlook": "Estável",
-    "dt_acao": "2023-05-09",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Senior - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25766"
-  },
-  {
-    "emissor": "FATORI FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL",
-    "cnpj": "26.690.344/0001-63",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
-    "rating": "CP2",
-    "outlook": "Estável",
-    "dt_acao": "2023-05-09",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Senior - Curto prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25766"
   },
   {
     "emissor": "FATORI FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL",
@@ -31935,7 +31893,7 @@
   },
   {
     "emissor": "FERREIRA GOMES ENERGIA",
-    "cnpj": "",
+    "cnpj": "12.489.315/0001-23",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AA(bra)",
@@ -31944,7 +31902,7 @@
     "setor": "Utilidade Pública",
     "subsetor": "Energia Elétrica",
     "segmento": "",
-    "instrumento": "BRL 50 mln Floating bond/note 15-Dec-2027",
+    "instrumento": "BRL 34 mln Floating bond/note 15-Dec-2027",
     "link": "https://www.fitchratings.com/entity/ferreira-gomes-energia-sa-91842691#issues"
   },
   {
@@ -32190,20 +32148,6 @@
     "cnpj": "12.536.691/0001-21",
     "agencia": "Austin",
     "tipo_rating": "FIDCs",
-    "rating": "brBB+",
-    "outlook": "Negativa",
-    "dt_acao": "2025-10-09",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "",
-    "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_"
-  },
-  {
-    "emissor": "FICTOR INVEST FIDC",
-    "cnpj": "12.536.691/0001-21",
-    "agencia": "Austin",
-    "tipo_rating": "FIDCs",
     "rating": "brB+",
     "outlook": "Negativa",
     "dt_acao": "2025-10-09",
@@ -32254,6 +32198,20 @@
     "segmento": "",
     "instrumento": "",
     "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_"
+  },
+  {
+    "emissor": "FICTOR INVEST FIDC",
+    "cnpj": "12.536.691/0001-21",
+    "agencia": "Austin",
+    "tipo_rating": "FIDCs",
+    "rating": "brBB+",
+    "outlook": "Negativa",
+    "dt_acao": "2025-10-09",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "",
+    "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_"
   },
   {
     "emissor": "FIDC",
@@ -32407,7 +32365,7 @@
     "subsetor": "",
     "segmento": "",
     "instrumento": "",
-    "link": "https://www.austin.com.br/Historico-Rating/4018/FIDC_Angá_Creditas_Consignado_Privado_-_Subordinadas_Preferenciais_"
+    "link": "https://www.austin.com.br/Historico-Rating/4020/FIDC_Angá_Creditas_Consignado_Privado_-_Subordinadas_Preferenciais_"
   },
   {
     "emissor": "FIDC ANGA FGTS",
@@ -33464,20 +33422,6 @@
     "cnpj": "",
     "agencia": "Austin",
     "tipo_rating": "FIDCs",
-    "rating": "brB-",
-    "outlook": "Estável",
-    "dt_acao": "2024-08-12",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "",
-    "link": "https://www.austin.com.br/Historico-Rating/4694/FIDC_IC_Somapay_-_Subordinadas_Mezanino_"
-  },
-  {
-    "emissor": "FIDC IC SOMAPAY",
-    "cnpj": "",
-    "agencia": "Austin",
-    "tipo_rating": "FIDCs",
     "rating": "brBB+",
     "outlook": "Estável",
     "dt_acao": "2024-08-12",
@@ -33486,6 +33430,20 @@
     "segmento": "",
     "instrumento": "",
     "link": "https://www.austin.com.br/Historico-Rating/4693/FIDC_IC_Somapay_-_Subordinadas_Mezanino_"
+  },
+  {
+    "emissor": "FIDC IC SOMAPAY",
+    "cnpj": "",
+    "agencia": "Austin",
+    "tipo_rating": "FIDCs",
+    "rating": "brB-",
+    "outlook": "Estável",
+    "dt_acao": "2024-08-12",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "",
+    "link": "https://www.austin.com.br/Historico-Rating/4694/FIDC_IC_Somapay_-_Subordinadas_Mezanino_"
   },
   {
     "emissor": "FIDC INCLUSAO FINANCEIRA",
@@ -35664,26 +35622,12 @@
     "tipo_rating": "FIDC",
     "rating": "C",
     "outlook": "Estável",
-    "dt_acao": "2023-05-02",
+    "dt_acao": "",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Subordinada - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25710"
-  },
-  {
-    "emissor": "FOUR EVEN FUNDO INVESTIMENTO DIREITOS CREDITORIOS NAO PADRONIZADOS",
-    "cnpj": "41.391.208/0001-66",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
-    "rating": "CCC",
-    "outlook": "Estável",
-    "dt_acao": "2023-05-02",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Senior - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25710"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/26822"
   },
   {
     "emissor": "FOUR EVEN FUNDO INVESTIMENTO DIREITOS CREDITORIOS NAO PADRONIZADOS",
@@ -35692,12 +35636,12 @@
     "tipo_rating": "FIDC",
     "rating": "CP5",
     "outlook": "Estável",
-    "dt_acao": "2023-05-02",
+    "dt_acao": "",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "Senior - Curto prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25710"
+    "instrumento": "Mezanino - Curto prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/26822"
   },
   {
     "emissor": "FOUR EVEN FUNDO INVESTIMENTO DIREITOS CREDITORIOS NAO PADRONIZADOS",
@@ -35706,12 +35650,12 @@
     "tipo_rating": "FIDC",
     "rating": "CC",
     "outlook": "Estável",
-    "dt_acao": "2023-05-02",
+    "dt_acao": "",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Mezanino - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25710"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/26822"
   },
   {
     "emissor": "FOUR EVEN FUNDO INVESTIMENTO DIREITOS CREDITORIOS NAO PADRONIZADOS",
@@ -35720,12 +35664,26 @@
     "tipo_rating": "FIDC",
     "rating": "CP5",
     "outlook": "Estável",
-    "dt_acao": "2023-05-02",
+    "dt_acao": "",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "Mezanino - Curto prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25710"
+    "instrumento": "Senior - Curto prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/26822"
+  },
+  {
+    "emissor": "FOUR EVEN FUNDO INVESTIMENTO DIREITOS CREDITORIOS NAO PADRONIZADOS",
+    "cnpj": "41.391.208/0001-66",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "CCC",
+    "outlook": "Estável",
+    "dt_acao": "",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Senior - Longo prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/26822"
   },
   {
     "emissor": "FOZ RIO CLARO ENERGIA",
@@ -43718,7 +43676,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "2nd Debenture- BRL 415 mln bond/note 15-Dec-2039",
+    "instrumento": "BRL 377 mln bond/note 15-Dec-2039",
     "link": "https://www.fitchratings.com/entity/gdpar-sn-participacoes-em-projetos-solares-sa-97632989#issues"
   },
   {
@@ -45510,7 +45468,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 65 mln Floating bond/note 15-Dec-2030",
+    "instrumento": "BRL 59 mln Floating bond/note 15-Dec-2030",
     "link": "https://www.fitchratings.com/entity/guaraciaba-transmissora-de-energia-tp-sul-sa-96573863#issues"
   },
   {
@@ -46218,48 +46176,6 @@
     "cnpj": "",
     "agencia": "Liberum",
     "tipo_rating": "FIDC",
-    "rating": "A+",
-    "outlook": "Estável",
-    "dt_acao": "",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Senior - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/28959"
-  },
-  {
-    "emissor": "HARPIA FUNDO INVESTIMENTOS DIREITOS CREDITORIOS",
-    "cnpj": "",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
-    "rating": "BBB+",
-    "outlook": "Estável",
-    "dt_acao": "",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Mezanino - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/28959"
-  },
-  {
-    "emissor": "HARPIA FUNDO INVESTIMENTOS DIREITOS CREDITORIOS",
-    "cnpj": "",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
-    "rating": "CP2",
-    "outlook": "Estável",
-    "dt_acao": "",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Senior - Curto prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/28959"
-  },
-  {
-    "emissor": "HARPIA FUNDO INVESTIMENTOS DIREITOS CREDITORIOS",
-    "cnpj": "",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
     "rating": "CP3",
     "outlook": "Estável",
     "dt_acao": "",
@@ -46296,6 +46212,48 @@
     "segmento": "",
     "instrumento": "Senior - Longo prazo",
     "link": "https://www.liberumratings.com.br/detalhes-ativo/27936"
+  },
+  {
+    "emissor": "HARPIA FUNDO INVESTIMENTOS DIREITOS CREDITORIOS",
+    "cnpj": "",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "CP2",
+    "outlook": "Estável",
+    "dt_acao": "",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Senior - Curto prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/28959"
+  },
+  {
+    "emissor": "HARPIA FUNDO INVESTIMENTOS DIREITOS CREDITORIOS",
+    "cnpj": "",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "A+",
+    "outlook": "Estável",
+    "dt_acao": "",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Senior - Longo prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/28959"
+  },
+  {
+    "emissor": "HARPIA FUNDO INVESTIMENTOS DIREITOS CREDITORIOS",
+    "cnpj": "",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "BBB+",
+    "outlook": "Estável",
+    "dt_acao": "",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Mezanino - Longo prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/28959"
   },
   {
     "emissor": "HAVAN",
@@ -46910,7 +46868,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 352 mln 7.9% bond/note 15-Dec-2035 credit agreement dated as of 15-Dec-2023",
+    "instrumento": "BRL 343 mln 7.9% bond/note 15-Dec-2035 credit agreement dated as of 15-Dec-2023",
     "link": "https://www.fitchratings.com/entity/hrz-transmissao-e-participacoes-sa-97591973#issues"
   },
   {
@@ -49234,7 +49192,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 61.33 mln Floating IPCA (Brazil) 7.266% bond/note 15-Dec-2035",
+    "instrumento": "BRL 58 mln Floating IPCA (Brazil) 7.267% bond/note 15-Dec-2035",
     "link": "https://www.fitchratings.com/entity/ip-sul-concessionaria-de-iluminacao-publica-sa-97101669#issues"
   },
   {
@@ -49864,7 +49822,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 46 mln Variable 7.807% bond/note 15-Dec-2028",
+    "instrumento": "BRL 36 mln Variable 7.807% bond/note 15-Dec-2028",
     "link": "https://www.fitchratings.com/entity/itarema-geracao-de-energia-sa-96274678#issues"
   },
   {
@@ -51454,14 +51412,14 @@
     "cnpj": "23.216.640/0001-39",
     "agencia": "Liberum",
     "tipo_rating": "FIDC",
-    "rating": "C",
+    "rating": "CC",
     "outlook": "Estável",
-    "dt_acao": "2023-01-11",
+    "dt_acao": "",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "Subordinada - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25398"
+    "instrumento": "Mezanino - Longo prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/28968"
   },
   {
     "emissor": "JC SILOS FUNDO INVESTIMENTO DIREITOS CREDITORIOS NAO",
@@ -51470,26 +51428,26 @@
     "tipo_rating": "FIDC",
     "rating": "CCC",
     "outlook": "Estável",
-    "dt_acao": "2023-01-11",
+    "dt_acao": "",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Senior - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25398"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/28809"
   },
   {
     "emissor": "JC SILOS FUNDO INVESTIMENTO DIREITOS CREDITORIOS NAO",
     "cnpj": "23.216.640/0001-39",
     "agencia": "Liberum",
     "tipo_rating": "FIDC",
-    "rating": "CC",
+    "rating": "C",
     "outlook": "Estável",
-    "dt_acao": "2023-01-11",
+    "dt_acao": "",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "Mezanino - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25398"
+    "instrumento": "Subordinada - Longo prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/28809"
   },
   {
     "emissor": "JGM LP FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISSETORIAL",
@@ -56636,12 +56594,12 @@
     "tipo_rating": "FIDC",
     "rating": "B",
     "outlook": "Estável",
-    "dt_acao": "2023-05-02",
+    "dt_acao": "",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Subordinada - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25706"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/26918"
   },
   {
     "emissor": "MACCA CONSIGNADO PUBLICO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
@@ -57396,7 +57354,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 128 mln 4.934% bond/note 15-Dec-2038",
+    "instrumento": "BRL 126 mln 4.934% bond/note 15-Dec-2038",
     "link": "https://www.fitchratings.com/entity/matrincha-transmissora-de-energia-tp-norte-sa-96276320#issues"
   },
   {
@@ -58406,20 +58364,6 @@
     "segmento": "",
     "instrumento": "2ª Emissão de Debêntures - Série Única",
     "link": ""
-  },
-  {
-    "emissor": "MIRANTE ENERGETICA",
-    "cnpj": "",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "A(bra)",
-    "outlook": "Rating Outlook Negative",
-    "dt_acao": "2026-11-23",
-    "setor": "",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "BRL 320 mln bond/note 15-Feb-2044",
-    "link": "https://www.fitchratings.com/entity/mirante-energetica-sa-97631890#issues"
   },
   {
     "emissor": "MITTU FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
@@ -60920,40 +60864,12 @@
     "tipo_rating": "FIDC",
     "rating": "CP3",
     "outlook": "Estável",
-    "dt_acao": "2023-02-01",
+    "dt_acao": "2026-08-12",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Mezanino - Curto prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25476"
-  },
-  {
-    "emissor": "MULTI RECEBIVEIS III FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-    "cnpj": "29.492.868/0001-38",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
-    "rating": "BBB-",
-    "outlook": "Estável",
-    "dt_acao": "2023-02-01",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Mezanino - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25476"
-  },
-  {
-    "emissor": "MULTI RECEBIVEIS III FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-    "cnpj": "29.492.868/0001-38",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
-    "rating": "A",
-    "outlook": "Estável",
-    "dt_acao": "2023-02-01",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Senior - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25476"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/29159"
   },
   {
     "emissor": "MULTI RECEBIVEIS III FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
@@ -60962,12 +60878,40 @@
     "tipo_rating": "FIDC",
     "rating": "CP2",
     "outlook": "Estável",
-    "dt_acao": "2023-02-01",
+    "dt_acao": "2026-08-12",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Senior - Curto prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25476"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/29159"
+  },
+  {
+    "emissor": "MULTI RECEBIVEIS III FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
+    "cnpj": "29.492.868/0001-38",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "A",
+    "outlook": "Estável",
+    "dt_acao": "2026-08-12",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Senior - Longo prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/29159"
+  },
+  {
+    "emissor": "MULTI RECEBIVEIS III FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
+    "cnpj": "29.492.868/0001-38",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "BBB-",
+    "outlook": "Estável",
+    "dt_acao": "2026-08-12",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Mezanino - Longo prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/29159"
   },
   {
     "emissor": "MULTIFRIGO FUNDO INVESTIMENTO DIREITOS CREDITORIOS NAO PADRONIZADOS",
@@ -64362,28 +64306,14 @@
     "cnpj": "02.773.542/0001-22",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
-    "rating": "AAAsf(bra)",
-    "outlook": "Rating Outlook Stable",
-    "dt_acao": "2026-12-02",
-    "setor": "Financeiro",
-    "subsetor": "Securitização de Recebíveis",
-    "segmento": "",
-    "instrumento": "notes",
-    "link": "https://www.fitchratings.com/entity/opea-securitizadora-sa-2026-636-1-2-iguatemi-97975236#issues"
-  },
-  {
-    "emissor": "OPEA SECURITIZADORA 2026",
-    "cnpj": "02.773.542/0001-22",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "WDsf(bra)",
+    "rating": "RDsf(bra)",
     "outlook": "",
-    "dt_acao": "2026-12-02",
+    "dt_acao": "2026-12-15",
     "setor": "Financeiro",
     "subsetor": "Securitização de Recebíveis",
     "segmento": "",
-    "instrumento": "notes",
-    "link": "https://www.fitchratings.com/entity/opea-securitizadora-sa-2026-636-1-2-iguatemi-97975236#issues"
+    "instrumento": "notes ser Série 236",
+    "link": "https://www.fitchratings.com/entity/opea-securitizadora-sa-2026-236-1-raizen-98020412#issues"
   },
   {
     "emissor": "OPERA FUNDO INVESTIMENTO DIREITOS CREDITORIOS MULTISETORIAL",
@@ -66874,7 +66804,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 82 mln Floating bond/note 15-Dec-2031",
+    "instrumento": "BRL 77 mln Floating bond/note 15-Dec-2031",
     "link": "https://www.fitchratings.com/entity/pirapora-ii-solar-holding-sa-96808655#issues"
   },
   {
@@ -67462,7 +67392,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 171 mln Floating IPCA (Brazil) 5.9% bond/note",
+    "instrumento": "BRL 164 mln Floating IPCA (Brazil) 5.9% bond/note",
     "link": "https://www.fitchratings.com/entity/potengi-holdings-sa-97542650#issues"
   },
   {
@@ -67598,7 +67528,7 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AA+sf(bra)",
     "outlook": "Rating Outlook Stable",
-    "dt_acao": "2026-06-18",
+    "dt_acao": "2026-12-15",
     "setor": "",
     "subsetor": "",
     "segmento": "",
@@ -67612,7 +67542,35 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AAAsf(bra)",
     "outlook": "Rating Outlook Stable",
-    "dt_acao": "2026-06-18",
+    "dt_acao": "2026-12-15",
+    "setor": "",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "notes ser 3",
+    "link": "https://www.fitchratings.com/entity/credito-universitario-iii-fidc-97848777#issues"
+  },
+  {
+    "emissor": "PRAVALER CREDITO UNIVERSITARIO III FIDC",
+    "cnpj": "34.408.539/0001-04",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "AA+(EXP)sf(bra)",
+    "outlook": "Rating Outlook Stable",
+    "dt_acao": "2026-12-15",
+    "setor": "",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "notes ser 3",
+    "link": "https://www.fitchratings.com/entity/credito-universitario-iii-fidc-97848777#issues"
+  },
+  {
+    "emissor": "PRAVALER CREDITO UNIVERSITARIO III FIDC",
+    "cnpj": "34.408.539/0001-04",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "AAA(EXP)sf(bra)",
+    "outlook": "Rating Outlook Stable",
+    "dt_acao": "2026-12-15",
     "setor": "",
     "subsetor": "",
     "segmento": "",
@@ -68358,7 +68316,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 68 mln 4.525% bond/note 15-Dec-2037 credit agreement dated as of 15-Dec-2019",
+    "instrumento": "BRL 66 mln 4.525% bond/note 15-Dec-2037 credit agreement dated as of 15-Dec-2019",
     "link": "https://www.fitchratings.com/entity/quevedos-energetica-sa-97007608#issues"
   },
   {
@@ -70262,7 +70220,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 61 mln Floating bond/note 15-Jun-2037",
+    "instrumento": "BRL 59 mln Floating bond/note 15-Jun-2037",
     "link": "https://www.fitchratings.com/entity/rincao-dos-albinos-energetica-sa-97007196#issues"
   },
   {
@@ -70290,7 +70248,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 38 mln Floating bond/note 15-Jun-2037 credit agreement dated as of 15-Dec-2019",
+    "instrumento": "BRL 36 mln Floating bond/note 15-Jun-2037 credit agreement dated as of 15-Dec-2019",
     "link": "https://www.fitchratings.com/entity/rincao-sao-miguel-energetica-sa-97007595#issues"
   },
   {
@@ -70934,8 +70892,8 @@
     "setor": "Financeiro",
     "subsetor": "Securitização de Recebíveis",
     "segmento": "",
-    "instrumento": "notes ser 2022-2",
-    "link": "https://www.fitchratings.com/entity/virgo-companhia-de-securitizacao-2022-2-bcbf-97435470#issues"
+    "instrumento": "notes ser 2022-1",
+    "link": "https://www.fitchratings.com/entity/virgo-companhia-de-securitizacao-2022-1-bcbf-97435461#issues"
   },
   {
     "emissor": "RIZA SECURITIZADORA 2023",
@@ -70945,6 +70903,20 @@
     "rating": "PIFsf(bra)",
     "outlook": "",
     "dt_acao": "2026-11-04",
+    "setor": "Financeiro",
+    "subsetor": "Securitização de Recebíveis",
+    "segmento": "",
+    "instrumento": "certificates ser 3",
+    "link": "https://www.fitchratings.com/entity/virgo-cia-de-securitizacao-2023-1-2-3-4-norsa-97545488#issues"
+  },
+  {
+    "emissor": "RIZA SECURITIZADORA 2023",
+    "cnpj": "08.769.451/0001-08",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "AAAsf(bra)",
+    "outlook": "Rating Outlook Stable",
+    "dt_acao": "2026-06-24",
     "setor": "Financeiro",
     "subsetor": "Securitização de Recebíveis",
     "segmento": "",
@@ -71190,20 +71162,6 @@
     "link": ""
   },
   {
-    "emissor": "ROTA PARA",
-    "cnpj": "",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "CC(bra)",
-    "outlook": "",
-    "dt_acao": "2026-12-02",
-    "setor": "",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "BRL 400 mln Hybrid 8.723% Series 11 bond/note 15-Dec-2034",
-    "link": "https://www.fitchratings.com/entity/rota-do-para-sa-97616894#issues"
-  },
-  {
     "emissor": "ROYAL OAK FUNDO INVESTIMENTO COTAS FUNDOS INVESTIMENTO DIREITOS CREDITORIOS NAO PADRONIZADOS",
     "cnpj": "",
     "agencia": "Liberum",
@@ -71442,34 +71400,6 @@
     "link": "https://www.fitchratings.com/entity/rumo-malha-norte-sa-80614513"
   },
   {
-    "emissor": "RUMO MALHA PAULISTA",
-    "cnpj": "02.502.844/0001-66",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "AAA(bra)",
-    "outlook": "Rating Outlook Negative",
-    "dt_acao": "2026-08-26",
-    "setor": "Bens Industriais",
-    "subsetor": "Serviços Transporte e Logística",
-    "segmento": "",
-    "instrumento": "",
-    "link": "https://www.fitchratings.com/entity/rumo-malha-paulista-sa-87217976"
-  },
-  {
-    "emissor": "RUMO MALHA PAULISTA",
-    "cnpj": "02.502.844/0001-66",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "AAA(bra)",
-    "outlook": "Rating Watch Off",
-    "dt_acao": "2026-08-26",
-    "setor": "Bens Industriais",
-    "subsetor": "Serviços Transporte e Logística",
-    "segmento": "",
-    "instrumento": "6ª Debentures (Serie 2)",
-    "link": "https://www.fitchratings.com/entity/rumo-malha-paulista-sa-87217976#issues"
-  },
-  {
     "emissor": "RUMO MALHA SUL",
     "cnpj": "01.258.944/0001-26",
     "agencia": "Fitch",
@@ -71566,6 +71496,20 @@
     "segmento": "",
     "instrumento": "Única - Curto prazo",
     "link": "https://www.liberumratings.com.br/detalhes-ativo/27538"
+  },
+  {
+    "emissor": "SALTO GUASSUPI ENERGETICA",
+    "cnpj": "",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "CCC(bra)",
+    "outlook": "",
+    "dt_acao": "2026-04-15",
+    "setor": "",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "BRL 37 mln Floating bond/note 15-Dec-2037",
+    "link": "https://www.fitchratings.com/entity/salto-do-guassupi-energetica-sa-97007185#issues"
   },
   {
     "emissor": "SAMARCO MINERACAO",
@@ -72250,7 +72194,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 145 mln 8.255% bond/note 15-Dec-2036",
+    "instrumento": "BRL 135 mln 8.255% bond/note 15-Dec-2036",
     "link": "https://www.fitchratings.com/entity/sao-roque-energetica-sa-97433578#issues"
   },
   {
@@ -73071,20 +73015,6 @@
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AA(bra)",
-    "outlook": "Rating Outlook Stable",
-    "dt_acao": "2026-11-16",
-    "setor": "Consumo Cíclico",
-    "subsetor": "Educação",
-    "segmento": "",
-    "instrumento": "",
-    "link": "https://www.fitchratings.com/entity/ser-educacional-sa-96163650"
-  },
-  {
-    "emissor": "SER EDUCACIONAL",
-    "cnpj": "04.986.320/0001-13",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "AA(bra)",
     "outlook": "",
     "dt_acao": "2026-11-16",
     "setor": "Consumo Cíclico",
@@ -73092,6 +73022,20 @@
     "segmento": "",
     "instrumento": "6th debentures  Series 26 BRL60mln due 17-Dec-2029",
     "link": "https://www.fitchratings.com/entity/ser-educacional-sa-96163650#issues"
+  },
+  {
+    "emissor": "SER EDUCACIONAL",
+    "cnpj": "04.986.320/0001-13",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "AA(bra)",
+    "outlook": "Rating Outlook Stable",
+    "dt_acao": "2026-11-16",
+    "setor": "Consumo Cíclico",
+    "subsetor": "Educação",
+    "segmento": "",
+    "instrumento": "",
+    "link": "https://www.fitchratings.com/entity/ser-educacional-sa-96163650"
   },
   {
     "emissor": "SER EDUCACIONAL",
@@ -73356,7 +73300,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 65 mln bond/note 15-Dec-2032",
+    "instrumento": "BRL 60 mln bond/note 15-Dec-2032",
     "link": "https://www.fitchratings.com/entity/sertao-i-solar-energia-spe-sa-96682692#issues"
   },
   {
@@ -73560,28 +73504,28 @@
     "cnpj": "12.036.247/0001-47",
     "agencia": "Liberum",
     "tipo_rating": "FIDC",
-    "rating": "CCC",
+    "rating": "CP5",
     "outlook": "Estável",
-    "dt_acao": "2023-01-16",
+    "dt_acao": "",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "Senior - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25412"
+    "instrumento": "Senior - Curto prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/28465"
   },
   {
     "emissor": "SG III FUNDO INVESTIMENTO COTAS FUNDO INVESTIMENTO DIREITOS CREDITORIO",
     "cnpj": "12.036.247/0001-47",
     "agencia": "Liberum",
     "tipo_rating": "FIDC",
-    "rating": "CP5",
+    "rating": "CCC",
     "outlook": "Estável",
-    "dt_acao": "2023-01-16",
+    "dt_acao": "",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "Senior - Curto prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25412"
+    "instrumento": "Senior - Longo prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/28465"
   },
   {
     "emissor": "SG IV LOCAL ATIVOS JUDICIAIS FUNDO INVESTIMENTO COTAS FUNDOS INVESTIMENTO DIREITOS CREDITORIOS",
@@ -74148,62 +74092,6 @@
     "cnpj": "",
     "agencia": "Liberum",
     "tipo_rating": "FIDC",
-    "rating": "CP3",
-    "outlook": "Estável",
-    "dt_acao": "2023-01-11",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Mezanino - Curto prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25400"
-  },
-  {
-    "emissor": "SIFRA PLUS MULTISSEGMENTO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-    "cnpj": "",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
-    "rating": "BBB",
-    "outlook": "Estável",
-    "dt_acao": "2023-01-11",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Mezanino - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25400"
-  },
-  {
-    "emissor": "SIFRA PLUS MULTISSEGMENTO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-    "cnpj": "",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
-    "rating": "CP2",
-    "outlook": "Estável",
-    "dt_acao": "2023-01-11",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Senior - Curto prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25400"
-  },
-  {
-    "emissor": "SIFRA PLUS MULTISSEGMENTO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-    "cnpj": "",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
-    "rating": "A+",
-    "outlook": "Estável",
-    "dt_acao": "2023-01-11",
-    "setor": "Finanças Estruturadas",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "Senior - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25400"
-  },
-  {
-    "emissor": "SIFRA PLUS MULTISSEGMENTO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-    "cnpj": "",
-    "agencia": "Liberum",
-    "tipo_rating": "FIDC",
     "rating": "CP2",
     "outlook": "Estável",
     "dt_acao": "2026-11-05",
@@ -74254,6 +74142,62 @@
     "segmento": "",
     "instrumento": "Senior - Curto prazo",
     "link": "https://www.liberumratings.com.br/detalhes-ativo/29323"
+  },
+  {
+    "emissor": "SIFRA PLUS MULTISSEGMENTO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
+    "cnpj": "",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "A+",
+    "outlook": "Estável",
+    "dt_acao": "",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Senior - Longo prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/27111"
+  },
+  {
+    "emissor": "SIFRA PLUS MULTISSEGMENTO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
+    "cnpj": "",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "CP3",
+    "outlook": "Estável",
+    "dt_acao": "",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Mezanino - Curto prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/26815"
+  },
+  {
+    "emissor": "SIFRA PLUS MULTISSEGMENTO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
+    "cnpj": "",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "BBB",
+    "outlook": "Estável",
+    "dt_acao": "",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Mezanino - Longo prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/26815"
+  },
+  {
+    "emissor": "SIFRA PLUS MULTISSEGMENTO FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
+    "cnpj": "",
+    "agencia": "Liberum",
+    "tipo_rating": "FIDC",
+    "rating": "CP2",
+    "outlook": "Estável",
+    "dt_acao": "",
+    "setor": "Finanças Estruturadas",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "Senior - Curto prazo",
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/26815"
   },
   {
     "emissor": "SIGMA CREDIT FEEDER FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
@@ -75036,7 +74980,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 72 mln bond/note 15-Dec-2033",
+    "instrumento": "BRL 67 mln bond/note 15-Dec-2033",
     "link": "https://www.fitchratings.com/entity/sobral-i-solar-energia-spe-sa-96682699#issues"
   },
   {
@@ -76902,6 +76846,20 @@
     "link": "https://www.liberumratings.com.br/detalhes-ativo/25610"
   },
   {
+    "emissor": "SUL AMERICA COMPANHIA SEGURO SAUDE",
+    "cnpj": "",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "AAA(bra)",
+    "outlook": "",
+    "dt_acao": "2026-04-20",
+    "setor": "",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "1st Local Debentures of BRL1.0 bln maturing in 2033",
+    "link": "https://www.fitchratings.com/entity/sul-america-companhia-de-seguro-saude-97288459#issues"
+  },
+  {
     "emissor": "SUL AMERICA INVESTIMENTOS DTVM",
     "cnpj": "32.206.435/0001-83",
     "agencia": "S&P",
@@ -76954,7 +76912,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 90 mln Floating bond/note 15-Dec-2040",
+    "instrumento": "BRL 134 mln Floating bond/note 15-Dec-2040",
     "link": "https://www.fitchratings.com/entity/suno-energias-limpas-projetos-maduros-sa-97853010#issues"
   },
   {
@@ -77216,7 +77174,7 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
     "outlook": "",
-    "dt_acao": "2025-12-23",
+    "dt_acao": "2026-12-15",
     "setor": "",
     "subsetor": "",
     "segmento": "",
@@ -77286,7 +77244,7 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
     "outlook": "Rating Outlook Stable",
-    "dt_acao": "2026-01-09",
+    "dt_acao": "2026-12-15",
     "setor": "",
     "subsetor": "",
     "segmento": "",
@@ -77300,7 +77258,7 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
     "outlook": "",
-    "dt_acao": "2026-01-09",
+    "dt_acao": "2026-12-15",
     "setor": "",
     "subsetor": "",
     "segmento": "",
@@ -77556,7 +77514,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 316 mln bond/note 01-Dec-2035",
+    "instrumento": "BRL 303 mln bond/note 01-Dec-2035",
     "link": "https://www.fitchratings.com/entity/tesc-terminal-santa-catarina-sa-97201281#issues"
   },
   {
@@ -77763,6 +77721,20 @@
     "rating": "D(bra)",
     "outlook": "",
     "dt_acao": "2026-08-24",
+    "setor": "Projetos de Infraestrutura",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "BRL 90 mln 10.775% bond/note 15-Oct-2040",
+    "link": "https://www.fitchratings.com/entity/thopen-solar-07-sa-97699063#issues"
+  },
+  {
+    "emissor": "THOPEN SOLAR 07",
+    "cnpj": "",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "WD(bra)",
+    "outlook": "",
+    "dt_acao": "2026-12-15",
     "setor": "Projetos de Infraestrutura",
     "subsetor": "",
     "segmento": "",
@@ -78560,7 +78532,7 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
     "outlook": "",
-    "dt_acao": "2025-12-23",
+    "dt_acao": "2026-12-15",
     "setor": "",
     "subsetor": "",
     "segmento": "",
@@ -79045,7 +79017,7 @@
   },
   {
     "emissor": "TRANSMISSORA JOSE MARIA MACEDO ELETRICIDADE",
-    "cnpj": "",
+    "cnpj": "21.728.083/0001-00",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
@@ -79726,7 +79698,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 490 mln Variable 4.5% bond/note 15-Dec-2044",
+    "instrumento": "BRL 477 mln Variable 4.5% bond/note 15-Dec-2044",
     "link": "https://www.fitchratings.com/entity/tsm-transmissora-serra-da-mantiqueira-sa-96829712#issues"
   },
   {
@@ -81378,7 +81350,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "1a serie - 2nd Debenture  BRL 375 mln bond/note 15-Dec-2045",
+    "instrumento": "BRL 356 mln bond/note 15-Dec-2045",
     "link": "https://www.fitchratings.com/entity/ute-gna-ii-geracao-de-energia-sa-97588044#issues"
   },
   {
@@ -82610,7 +82582,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 94 mln 8.% bond/note 15-Oct-2030",
+    "instrumento": "BRL 9 mln 7.059% bond/note 15-Dec-2029",
     "link": "https://www.fitchratings.com/entity/ventos-de-sao-clemente-holding-sa-96215360#issues"
   },
   {
@@ -82666,8 +82638,22 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 33 mln Floating bond/note 15-Jun-2028",
+    "instrumento": "BRL 25 mln Floating bond/note 15-Jun-2028",
     "link": "https://www.fitchratings.com/entity/ventos-de-sao-tito-holding-sa-96203309#issues"
+  },
+  {
+    "emissor": "VENTOS SAO TOME HOLDING",
+    "cnpj": "",
+    "agencia": "Fitch",
+    "tipo_rating": "National Long Term Rating",
+    "rating": "AA+(bra)",
+    "outlook": "Rating Outlook Stable",
+    "dt_acao": "2026-02-13",
+    "setor": "",
+    "subsetor": "",
+    "segmento": "",
+    "instrumento": "BRL 18 mln Floating bond/note 15-Dec-2027",
+    "link": "https://www.fitchratings.com/entity/ventos-de-sao-tome-holding-sa-95253890#issues"
   },
   {
     "emissor": "VENTOS SUL ENERGIA",
@@ -83227,7 +83213,7 @@
     "subsetor": "",
     "segmento": "",
     "instrumento": "notes ser 1",
-    "link": "https://www.fitchratings.com/entity/vert-companhia-securitizadora-2020-1-brf-97009515#issues"
+    "link": "https://www.fitchratings.com/entity/vert-companhia-securitizadora-2020-2-brf-97013158#issues"
   },
   {
     "emissor": "VERT CIA SECURITIZADORA 2021",
@@ -83248,14 +83234,14 @@
     "cnpj": "",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
-    "rating": "AAAsf(bra)",
+    "rating": "AAsf(bra)",
     "outlook": "Rating Outlook Stable",
     "dt_acao": "2026-06-24",
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "notes ser 2022-1",
-    "link": "https://www.fitchratings.com/entity/vert-companhia-securitizadora-2022-1-mercado-livre-97410809#issues"
+    "instrumento": "notes ser 3",
+    "link": "https://www.fitchratings.com/entity/vert-companhia-securitizadora-2022-1-2-dasa-97421532#issues"
   },
   {
     "emissor": "VERT CIA SECURITIZADORA 2023",
@@ -83959,7 +83945,7 @@
   },
   {
     "emissor": "VIARONDON CONCESSIONARIA RODOVIA",
-    "cnpj": "",
+    "cnpj": "10.635.691/0001-53",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AA-(bra)",
@@ -83973,7 +83959,7 @@
   },
   {
     "emissor": "VIARONDON CONCESSIONARIA RODOVIA",
-    "cnpj": "",
+    "cnpj": "10.635.691/0001-53",
     "agencia": "Fitch",
     "tipo_rating": "National Long Term Rating",
     "rating": "AA-(bra)",
@@ -83982,7 +83968,7 @@
     "setor": "Bens Industriais",
     "subsetor": "Serviços Transporte e Logística",
     "segmento": "",
-    "instrumento": "BRL 635 mln Floating bond/note 15-Dec-2034 credit agreement dated as of 15-Feb-2020",
+    "instrumento": "BRL 614 mln Floating bond/note 15-Dec-2034 credit agreement dated as of 15-Feb-2020",
     "link": "https://www.fitchratings.com/entity/viarondon-concessionaria-de-rodovia-sa-96366671#issues"
   },
   {
@@ -84458,7 +84444,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 24 mln 5.95% bond/note 15-Jun-2035 credit agreement dated as of 15-Jul-2020",
+    "instrumento": "BRL 22 mln 5.95% bond/note 15-Jun-2035 credit agreement dated as of 15-Jul-2020",
     "link": "https://www.fitchratings.com/entity/vila-piaui-1-empreendimentos-e-participacoes-sa-97005316#issues"
   },
   {
@@ -84472,7 +84458,7 @@
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 25 mln 5.95% bond/note 15-Jun-2035 credit agreement dated as of 15-Jul-2020",
+    "instrumento": "BRL 23 mln 5.95% bond/note 15-Jun-2035 credit agreement dated as of 15-Jul-2020",
     "link": "https://www.fitchratings.com/entity/vila-piaui-2-empreendimentos-e-participacoes-sa-97005324#issues"
   },
   {
@@ -84580,12 +84566,12 @@
     "tipo_rating": "FIDC",
     "rating": "CCC",
     "outlook": "Estável",
-    "dt_acao": "2023-04-13",
+    "dt_acao": "2026-10-15",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Senior - Longo prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25662"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/29241"
   },
   {
     "emissor": "VIOLIN 8432 CREDITOS JUDICIAIS FUNDO INVESTIMENTO DIREITOS CREDITORIOS NAO",
@@ -84594,12 +84580,12 @@
     "tipo_rating": "FIDC",
     "rating": "CP5",
     "outlook": "Estável",
-    "dt_acao": "2023-04-13",
+    "dt_acao": "2026-10-15",
     "setor": "Finanças Estruturadas",
     "subsetor": "",
     "segmento": "",
     "instrumento": "Senior - Curto prazo",
-    "link": "https://www.liberumratings.com.br/detalhes-ativo/25662"
+    "link": "https://www.liberumratings.com.br/detalhes-ativo/29241"
   },
   {
     "emissor": "VIRGINIA FIC FIDC",
@@ -85658,26 +85644,12 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AAA(bra)",
     "outlook": "",
-    "dt_acao": "2025-12-23",
+    "dt_acao": "2026-12-15",
     "setor": "",
     "subsetor": "",
     "segmento": "",
-    "instrumento": "BRL 29 mln Floating bond/note 15-Dec-2028",
+    "instrumento": "BRL 24 mln Floating bond/note 15-Dec-2028",
     "link": "https://www.fitchratings.com/entity/windepar-holding-sa-96416378#issues"
-  },
-  {
-    "emissor": "WINITY",
-    "cnpj": "",
-    "agencia": "Fitch",
-    "tipo_rating": "National Long Term Rating",
-    "rating": "AA+(EXP)(bra)",
-    "outlook": "Rating Outlook Stable",
-    "dt_acao": "2026-12-07",
-    "setor": "",
-    "subsetor": "",
-    "segmento": "",
-    "instrumento": "BRL 160 mln bond/note",
-    "link": "https://www.fitchratings.com/entity/winity-sa-97772836#issues"
   },
   {
     "emissor": "WINITY",
@@ -85686,7 +85658,7 @@
     "tipo_rating": "National Long Term Rating",
     "rating": "AA+(bra)",
     "outlook": "Rating Outlook Stable",
-    "dt_acao": "2026-07-03",
+    "dt_acao": "2026-12-15",
     "setor": "",
     "subsetor": "",
     "segmento": "",
