@@ -7,20 +7,18 @@
 ### 📈 Resumo Geral do Período Monitorado
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
-| 🟢 **Upgrades (Elevações)** | 2 | 5 | **7** |
+| 🟢 **Upgrades (Elevações)** | 2 | 3 | **5** |
 | 🔴 **Downgrades (Rebaixamentos)** | 9 | 42 | **51** |
-| 🔵 **Novos Ratings** | 9 | 54 | **63** |
-| 🟡 **Mudanças de Perspectiva** | 13 | 37 | **50** |
+| 🔵 **Novos Ratings** | 10 | 56 | **66** |
+| 🟡 **Mudanças de Perspectiva** | 14 | 38 | **52** |
 | ⚪ **Ratings Retirados / Liquidados** | 1 | 15 | **16** |
 
-### 🟢 Elevações de Rating (Upgrades) — 7
+### 🟢 Elevações de Rating (Upgrades) — 5
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **VERTERA HOLDING** | National Long Term Rating | `A+(bra)` | **`AA-(bra)`** | `+1` | Estável | 19/11/2026 |
 | Fitch | **ESTADO ALAGOAS** | Standalone Credit Profile | `b+` | **`bb-`** | `+1` | Estável | 11/12/2026 |
-| Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA-` | **`brAA`** | `+1` | Estável | 27/09/2019 |
 | Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB-` | **`brBBB+`** | `+2` | Estável | 06/03/2024 |
-| Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brB-` | **`brBB+`** | `+5` | Estável | 12/08/2024 |
 | Fitch | **OPEA SECURITIZADORA 2024** | notes ser 3 | `AA-sf(bra)` | **`AAAsf(bra)`** | `+3` | Estável | 24/06/2026 |
 | Fitch | **FIDC CREDITAS AUTO X** | notes ser 4 | `A+sf(bra)` | **`AAsf(bra)`** | `+2` | Estável | 05/10/2026 |
 
@@ -29,10 +27,10 @@
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **BANCO** | Viability Rating | `bb` | **`bb-`** | `-1` | Estável | 04/12/2026 |
 | Fitch | **ENEL GREEN POWER VOLTA GRANDE** | National Long Term Rating | `AAA(bra)` | **`AA+(bra)`** | `-1` | Negativa | 19/11/2026 |
-| Fitch | **ENEL** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
-| Fitch | **COMPANHIA ENERGETICA CEARA** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **ELETROPAULO METROPOLITANA ELETRICIDADE SAO PAULO** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **AMPLA ENERGIA SERVICOS** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
+| Fitch | **COMPANHIA ENERGETICA CEARA** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
+| Fitch | **ENEL** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **NOVA TRANSPORTADORA SUDESTE** | National Long Term Rating | `AAA(bra)` | **`AA+(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **HIGHLINE II INFRAESTRUTURA TELECOMUNICACOES** | National Long Term Rating | `A-(bra)` | **`BBB(bra)`** | `-2` | Estável | 10/12/2026 |
 | Fitch | **TRANSPORTADORA ASSOCIADA GAS** | Local Currency Long Term Issuer Default Rating | `BBB-` | **`BB+`** | `-1` | Negativa | 11/12/2026 |
@@ -40,7 +38,7 @@
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Longo prazo | `BB` | **`B-`** | `-4` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP4` | **`CP5`** | `-1` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Subordinada - Longo prazo | `CCC` | **`C`** | `-3` | Estável | 26/11/2026 |
-| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBBB` | **`brBB+`** | `-2` | Negativa | 09/10/2025 |
+| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBBB` | **`brBB`** | `-3` | Negativa | 09/10/2025 |
 | Fitch | **ECO SECURITIZADORA 2025** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ENEL GREEN POWER DAMASCENA EOLICA** | BRL 4 mln bond/note 15-Jun-2029 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
@@ -79,7 +77,7 @@
 | Fitch | **RINCAO ALBINOS ENERGETICA** | BRL 61 mln Floating bond/note 15-Jun-2037 | `BBB+(bra)` | **`BB-(bra)`** | `-5` | Negativa | 14/12/2026 |
 | Fitch | **RINCAO SAO MIGUEL ENERGETICA** | BRL 38 mln Floating bond/note 15-Jun-2037 credit agreement dated as of 15-Dec-2019 | `BB+(bra)` | **`CC(bra)`** | `-9` | Estável | 14/12/2026 |
 
-### 🟡 Mudanças de Perspectiva (Outlook) — 50
+### 🟡 Mudanças de Perspectiva (Outlook) — 52
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva Anterior | Nova Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | Fitch | **ORIGEM ENERGIA** | National Long Term Rating | `A(bra)` | Estável | **Positiva** | 17/11/2026 |
@@ -95,6 +93,7 @@
 | Fitch | **TRANSPORTADORA ASSOCIADA GAS** | National Long Term Rating | `AAA(bra)` | Estável | **Negativa** | 11/12/2026 |
 | Fitch | **TUCANO HOLDING III** | National Long Term Rating | `AA+(bra)` | Positiva | **Estável** | 14/12/2026 |
 | Fitch | **ALUPAR INVESTIMENTO** | Local Currency Long Term Issuer Default Rating | `BBB-` | Estável | **Negativa** | 15/12/2026 |
+| Fitch | **PLACARPAY** | National Long Term Rating | `BB+(bra)` | Em Observação | **Negativa** | 16/12/2026 |
 | Liberum | **C+ VALORA FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Subordinada - Longo prazo | `B+` | Estável | **Negativa** | 10/12/2026 |
 | Liberum | **KEYCASH HOME EQUITY FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP3` | Estável | **Negativa** | 09/12/2026 |
 | Liberum | **KEYCASH HOME EQUITY FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Longo prazo | `BBB` | Estável | **Negativa** | 09/12/2026 |
@@ -132,8 +131,9 @@
 | Fitch | **HABITASEC 2022** | notes ser 2 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **HABITASEC 2022** | notes ser 1 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2024** | certificates ser 3 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
+| Fitch | **RDVE SUBHOLDING** | BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022 | `AA(bra)` | Estável | **Negativa** | 16/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (63)
+### 🔵 Novos Ratings Atribuídos (66)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Moody's | **SMARTFIT ESCOLA GINASTICA DANCA** | Rating de Emissor | **`AAA.br`** | Estável | 16/11/2026 |
@@ -145,6 +145,7 @@
 | Fitch | **VIBRA ENERGIA** | Long Term Issuer Default Rating | **`BBB-`** | Estável | 07/12/2026 |
 | Fitch | **VIBRA ENERGIA** | National Long Term Rating | **`AAA(bra)`** | Estável | 07/12/2026 |
 | Fitch | **VIBRA ENERGIA** | Local Currency Long Term Issuer Default Rating | **`BBB-`** | Estável | 07/12/2026 |
+| Fitch | **COX TRANSMISSORA 1** | National Long Term Rating | **`AAA(EXP)(bra)`** | Estável | 16/12/2026 |
 | Fitch | **ER 2030 FIDC** | notes ser 4 | **`AAAsf(bra)`** | Estável | 18/11/2026 |
 | Fitch | **PRAVALER CREDITO UNIVERSITARIO III FIDC** | notes ser 3 | **`AAA(EXP)sf(bra)`** | Estável | 15/12/2026 |
 | Moody's | **AFINITTY FUNDO INVESTIMENTO COTAS FUNDO INVESTIMENTO DIREITOS CEDITORIOS** | 6ª Série de Cotas Seniores | **`A+.br (sf)`** | Estável | 16/11/2026 |
@@ -165,8 +166,7 @@
 | Liberum | **AGUIA FUNDO INVESTIMENTO DIRETOS CREDITORIOS** | Subordinada - Longo prazo | **`CCC`** | Estável | 19/11/2026 |
 | Fitch | **COMPANHIA GAS MINAS GERAIS** | 11th Debentures - BRL 350 mln bond/note | **`AA+(bra)`** | Estável | 23/11/2026 |
 | Moody's | **47a EMISSAO DEBENTURES SECURITIZADAS VERT COMPANHIA SECURITIZADORA** | 1a Série da 47a Emissão | **`AAA.br (sf)`** | Estável | 25/11/2026 |
-| Fitch | **APIUNA PARTICIPACOES** | BRL 358 mln 8.896% bond/note 15-Dec-2043 | **`A+(bra)`** | Negativa | 25/11/2026 |
-| *...e mais 33 novos ratings.* | | | | | |
+| *...e mais 36 novos ratings.* | | | | | |
 
 ### ⚪ Ratings Retirados / Liquidados (16)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
@@ -190,4 +190,4 @@
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (15/12/2026 → 16/12/2026)
-*Total nas últimas 24h: 🟢 0 upgrades | 🔴 1 downgrades | 🔵 5 novos | 🟡 1 perspectivas | ⚪ 2 retirados.*
+*Total nas últimas 24h: 🟢 0 upgrades | 🔴 3 downgrades | 🔵 6 novos | 🟡 3 perspectivas | ⚪ 2 retirados.*
