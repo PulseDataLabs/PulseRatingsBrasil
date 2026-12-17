@@ -217,7 +217,7 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "SIMPLIX CONSIGNADO PRIVADO II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESP LIMITADA"
+        "example": "DAYCOVAL CONCRÉDITO CLT FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA"
       },
       {
         "name": "no_setor",
@@ -227,7 +227,7 @@
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29383"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29380"
       }
     ]
   },
@@ -239,12 +239,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "SIMPLIX CONSIGNADO PRIVADO II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESP LIMITADA"
+        "example": "DAYCOVAL CONCRÉDITO CLT FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29383"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29380"
       },
       {
         "name": "no_tipo_rating",
@@ -254,12 +254,12 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "BB-"
+        "example": "CP2"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-15"
+        "example": "2026-12-17"
       },
       {
         "name": "de_acao_rating",
@@ -274,12 +274,12 @@
       {
         "name": "de_classe",
         "type": "str",
-        "example": "Mezanino"
+        "example": "Senior"
       },
       {
         "name": "de_escala",
         "type": "str",
-        "example": "Longo prazo"
+        "example": "Curto prazo"
       }
     ]
   },
@@ -291,12 +291,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "AÇO CEARENSE FIDC - SENIORES ÚNICA"
+        "example": "AÇO CEARENSE FIDC - SUBORDINADAS JÚNIOR"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.austin.com.br/Historico-Rating/5237/Aço_Cearense_FIDC_-_Seniores_Única"
+        "example": "https://www.austin.com.br/Historico-Rating/5241/Aço_Cearense_FIDC_-_Subordinadas_Júnior_"
       },
       {
         "name": "no_tipo_rating",
@@ -306,7 +306,7 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "brBBB-"
+        "example": "brCCC"
       },
       {
         "name": "de_rating_cp",
@@ -316,7 +316,7 @@
       {
         "name": "de_rating_lp",
         "type": "str",
-        "example": "brBBB-"
+        "example": "brCCC"
       },
       {
         "name": "dt_acao_rating",
@@ -336,7 +336,7 @@
       {
         "name": "link_relatorio",
         "type": "str",
-        "example": "https://www.austin.com.br/Relatorio/Rating/Aço_Cearense_FIDC/11646"
+        "example": "https://www.austin.com.br/Relatorio/Rating/Aço_Cearense_FIDC/11649"
       }
     ]
   },
