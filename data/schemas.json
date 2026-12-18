@@ -178,12 +178,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "COX TRANSMISSORA 1 S.A."
+        "example": "Companhia de Gas da Bahia - Bahiagas"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/cox-transmissora-1-sa-97918602"
+        "example": "https://www.fitchratings.com/entity/companhia-de-gas-da-bahia-bahiagas-96617901"
       }
     ]
   },
@@ -291,12 +291,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "AÇO CEARENSE FIDC - SUBORDINADAS JÚNIOR"
+        "example": "ACRE BG FIDC - SUBORDINADAS JÚNIOR"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.austin.com.br/Historico-Rating/5241/Aço_Cearense_FIDC_-_Subordinadas_Júnior_"
+        "example": "https://www.austin.com.br/Historico-Rating/4680/Acre_BG_FIDC_-_Subordinadas_Júnior_"
       },
       {
         "name": "no_tipo_rating",
@@ -306,7 +306,7 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "brCCC"
+        "example": "brB"
       },
       {
         "name": "de_rating_cp",
@@ -316,17 +316,17 @@
       {
         "name": "de_rating_lp",
         "type": "str",
-        "example": "brCCC"
+        "example": "brB"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-06-18"
+        "example": "2024-08-14"
       },
       {
         "name": "de_acao_rating",
         "type": "str",
-        "example": "Rating Inicial"
+        "example": "Confirmação"
       },
       {
         "name": "de_outlook",
@@ -336,7 +336,7 @@
       {
         "name": "link_relatorio",
         "type": "str",
-        "example": "https://www.austin.com.br/Relatorio/Rating/Aço_Cearense_FIDC/11649"
+        "example": "https://www.austin.com.br/Relatorio/Rating/Acre_BG_FIDC/11069"
       }
     ]
   },
@@ -348,12 +348,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "COX TRANSMISSORA 1 S.A."
+        "example": "Companhia de Gas da Bahia - Bahiagas"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/cox-transmissora-1-sa-97918602"
+        "example": "https://www.fitchratings.com/entity/companhia-de-gas-da-bahia-bahiagas-96617901"
       },
       {
         "name": "no_tipo_rating",
@@ -363,17 +363,17 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "AAA(EXP)(bra)"
+        "example": "AA+(bra)"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "de_acao_rating",
         "type": "str",
-        "example": "Expected Rating"
+        "example": "Affirmed"
       },
       {
         "name": "de_outlook",
