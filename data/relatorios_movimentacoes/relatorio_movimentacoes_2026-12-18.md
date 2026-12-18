@@ -8,8 +8,8 @@
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
 | 🟢 **Upgrades (Elevações)** | 2 | 4 | **6** |
-| 🔴 **Downgrades (Rebaixamentos)** | 10 | 42 | **52** |
-| 🔵 **Novos Ratings** | 6 | 48 | **54** |
+| 🔴 **Downgrades (Rebaixamentos)** | 10 | 43 | **53** |
+| 🔵 **Novos Ratings** | 6 | 49 | **55** |
 | 🟡 **Mudanças de Perspectiva** | 13 | 38 | **51** |
 | ⚪ **Ratings Retirados / Liquidados** | 3 | 17 | **20** |
 
@@ -18,20 +18,20 @@
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **VERTERA HOLDING** | National Long Term Rating | `A+(bra)` | **`AA-(bra)`** | `+1` | Estável | 19/11/2026 |
 | Fitch | **ESTADO ALAGOAS** | Standalone Credit Profile | `b+` | **`bb-`** | `+1` | Estável | 11/12/2026 |
-| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB+` | **`brBBB`** | `+2` | Negativa | 09/10/2025 |
+| Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brB-` | **`brBB+`** | `+5` | Estável | 12/08/2024 |
 | Fitch | **OPEA SECURITIZADORA 2024** | notes ser 3 | `AA-sf(bra)` | **`AAAsf(bra)`** | `+3` | Estável | 24/06/2026 |
 | Fitch | **ECO SECURITIZADORA 2022** | notes ser 2 | `AA-sf(bra)` | **`AAAsf(bra)`** | `+3` | Estável | 24/06/2026 |
 | Fitch | **FIDC CREDITAS AUTO X** | notes ser 4 | `A+sf(bra)` | **`AAsf(bra)`** | `+2` | Estável | 05/10/2026 |
 
-### 🔴 Rebaixamentos de Rating (Downgrades) — 52
+### 🔴 Rebaixamentos de Rating (Downgrades) — 53
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **BANCO** | Viability Rating | `bb` | **`bb-`** | `-1` | Estável | 04/12/2026 |
 | Fitch | **ENEL GREEN POWER VOLTA GRANDE** | National Long Term Rating | `AAA(bra)` | **`AA+(bra)`** | `-1` | Negativa | 19/11/2026 |
+| Fitch | **ENEL** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
+| Fitch | **COMPANHIA ENERGETICA CEARA** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **ELETROPAULO METROPOLITANA ELETRICIDADE SAO PAULO** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **AMPLA ENERGIA SERVICOS** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
-| Fitch | **COMPANHIA ENERGETICA CEARA** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
-| Fitch | **ENEL** | National Long Term Rating | `AA+(bra)` | **`AA(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **NOVA TRANSPORTADORA SUDESTE** | National Long Term Rating | `AAA(bra)` | **`AA+(bra)`** | `-1` | Negativa | 19/11/2026 |
 | Fitch | **HIGHLINE II INFRAESTRUTURA TELECOMUNICACOES** | National Long Term Rating | `A-(bra)` | **`BBB(bra)`** | `-2` | Estável | 10/12/2026 |
 | Fitch | **TRANSPORTADORA ASSOCIADA GAS** | Local Currency Long Term Issuer Default Rating | `BBB-` | **`BB+`** | `-1` | Negativa | 11/12/2026 |
@@ -41,18 +41,19 @@
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP4` | **`CP5`** | `-1` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Subordinada - Longo prazo | `CCC` | **`C`** | `-3` | Estável | 26/11/2026 |
 | Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA` | **`brAA-`** | `-1` | Estável | 27/09/2019 |
+| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB+` | **`brBB-`** | `-2` | Negativa | 09/10/2025 |
 | Fitch | **ECO SECURITIZADORA 2025** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ENEL GREEN POWER DAMASCENA EOLICA** | BRL 4 mln bond/note 15-Jun-2029 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **ENEL GREEN POWER MANICOBA EOLICA** | BRL 3 mln bond/note 15-Dec-2028 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **ENEL GREEN POWER VOLTA GRANDE** | BRL 156 mln bond/note 15-Oct-2029 | `AAA(bra)` | **`AA+(bra)`** | `-1` | Estável | 19/11/2026 |
-| Fitch | **COMPANHIA ENERGETICA CEARA** | Enel CE 12th 2nd Tranche BRL 500 mln Floating IPCA (Brazil) 8.3% bond/note 15-May-2030 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
-| Fitch | **COMPANHIA ENERGETICA CEARA** | Enel CE 12th 1st Tranche BRL 500 mln Floating CDI (Brazil) 1.1% bond/note 15-May-2029 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
-| Fitch | **COMPANHIA ENERGETICA CEARA** | 8th debenture issuance BRL 600 mln Floating IPCA (Brazil) 6.214% bond/note 15-May-2032 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **ELETROPAULO METROPOLITANA ELETRICIDADE SAO PAULO** | BRL 500 mln 7.496% bond/note 15-Sep-2035 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **ELETROPAULO METROPOLITANA ELETRICIDADE SAO PAULO** | Enel SP 28th 2nd tranche BRL 375 mln Floating IPCA (Brazil) 8.3% bond/note 15-May-2029 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **ELETROPAULO METROPOLITANA ELETRICIDADE SAO PAULO** | Enel SP 28th 1st tranche BRL 975 mln Floating CDI (Brazil) 1.1% bond/note 15-May-2028 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **ELETROPAULO METROPOLITANA ELETRICIDADE SAO PAULO** | BRL 800 mln 6.138% bond/note 20-Apr-2032 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
+| Fitch | **COMPANHIA ENERGETICA CEARA** | Enel CE 12th 2nd Tranche BRL 500 mln Floating IPCA (Brazil) 8.3% bond/note 15-May-2030 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
+| Fitch | **COMPANHIA ENERGETICA CEARA** | Enel CE 12th 1st Tranche BRL 500 mln Floating CDI (Brazil) 1.1% bond/note 15-May-2029 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
+| Fitch | **COMPANHIA ENERGETICA CEARA** | 8th debenture issuance BRL 600 mln Floating IPCA (Brazil) 6.214% bond/note 15-May-2032 | `AA+(bra)` | **`AA(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **NOVA TRANSPORTADORA SUDESTE** | 6th Debentures 2nd series BRL 2.67 bln Floating bond/note 15-Feb-2031 | `AAA(bra)` | **`AA+(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **NOVA TRANSPORTADORA SUDESTE** | 9th debenture BRL 260 mln bond/note | `AAA(bra)` | **`AA+(bra)`** | `-1` | Estável | 19/11/2026 |
 | Fitch | **NOVA TRANSPORTADORA SUDESTE** | 13th Debenture - BRL 1.04 bln Floating IGP-DI (Brazil) bond/note 08-Oct-2033 | `AAA(bra)` | **`AA+(bra)`** | `-1` | Estável | 19/11/2026 |
@@ -134,7 +135,7 @@
 | Fitch | **ECO SECURITIZADORA 2024** | certificates ser 3 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **RDVE SUBHOLDING** | BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022 | `AA(bra)` | Estável | **Negativa** | 16/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (54)
+### 🔵 Novos Ratings Atribuídos (55)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **AGROLEND SOCIEDADE CREDITO** | National Long Term Rating | **`A-(bra)`** | Positiva | 23/11/2026 |
@@ -167,7 +168,7 @@
 | Fitch | **CONCESSIONARIA LINHAS 5 17 METRO SAO PAULO** | 3rd Debentures Issuance | **`AAA(bra)`** | Estável | 01/12/2026 |
 | Fitch | **IP SUL CONCESSIONARIA ILUMINACAO PUBLICA** | BRL 61.33 mln Floating IPCA (Brazil) 7.266% bond/note 15-Dec-2035 | **`AA(bra)`** | Estável | 02/12/2026 |
 | Fitch | **IP SUL CONCESSIONARIA ILUMINACAO PUBLICA** | BRL 58 mln Floating IPCA (Brazil) 7.267% bond/note 15-Dec-2035 | **`AA(bra)`** | Estável | 02/12/2026 |
-| *...e mais 24 novos ratings.* | | | | | |
+| *...e mais 25 novos ratings.* | | | | | |
 
 ### ⚪ Ratings Retirados / Liquidados (20)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
@@ -195,4 +196,4 @@
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (17/12/2026 → 18/12/2026)
-*Total nas últimas 24h: 🟢 1 upgrades | 🔴 3 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 5 retirados.*
+*Total nas últimas 24h: 🟢 0 upgrades | 🔴 3 downgrades | 🔵 1 novos | 🟡 0 perspectivas | ⚪ 5 retirados.*
