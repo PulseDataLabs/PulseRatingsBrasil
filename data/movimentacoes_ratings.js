@@ -1,43 +1,43 @@
 window.PULSERATINGS_MOVIMENTACOES = {
-  "timestamp": "2026-12-21T16:17:26.078580",
+  "timestamp": "2026-12-21T19:50:57.236345",
   "dt_atual": "2026-12-21",
   "dt_anterior": "2026-12-19",
   "resumo": {
     "upgrades_emissores": 2,
-    "upgrades_emissoes": 3,
-    "total_upgrades": 5,
+    "upgrades_emissoes": 2,
+    "total_upgrades": 4,
     "downgrades_emissores": 4,
-    "downgrades_emissoes": 21,
-    "total_downgrades": 25,
+    "downgrades_emissoes": 20,
+    "total_downgrades": 24,
     "novos_emissores": 8,
-    "novos_emissoes": 44,
-    "total_novos": 52,
+    "novos_emissoes": 43,
+    "total_novos": 51,
     "outlooks_emissores": 12,
     "outlooks_emissoes": 43,
     "total_outlooks": 55,
     "retirados_emissores": 3,
-    "retirados_emissoes": 17,
-    "total_retirados": 20
+    "retirados_emissoes": 20,
+    "total_retirados": 23
   },
   "periodo_recente": {
     "dt_atual": "2026-12-21",
     "dt_anterior": "2026-11-21",
     "resumo": {
       "upgrades_emissores": 2,
-      "upgrades_emissoes": 3,
-      "total_upgrades": 5,
+      "upgrades_emissoes": 2,
+      "total_upgrades": 4,
       "downgrades_emissores": 4,
-      "downgrades_emissoes": 21,
-      "total_downgrades": 25,
+      "downgrades_emissoes": 20,
+      "total_downgrades": 24,
       "novos_emissores": 8,
-      "novos_emissoes": 44,
-      "total_novos": 52,
+      "novos_emissoes": 43,
+      "total_novos": 51,
       "outlooks_emissores": 12,
       "outlooks_emissoes": 43,
       "total_outlooks": 55,
       "retirados_emissores": 3,
-      "retirados_emissoes": 17,
-      "total_retirados": 20
+      "retirados_emissoes": 20,
+      "total_retirados": 23
     },
     "emissores": {
       "tipo": "emissores",
@@ -452,20 +452,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "variacao_notches": "+1"
         },
         {
-          "agencia": "Austin",
-          "emissor": "FICTOR INVEST FIDC",
-          "cnpj_emissor": "12536691000121",
-          "instrumento": "SUBORDINADAS MEZANINO",
-          "dt_acao": "2025-10-09",
-          "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
-          "rating_anterior": "brBB+",
-          "rating_atual": "brBBB",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+2"
-        },
-        {
           "agencia": "Fitch",
           "emissor": "OPEA SECURITIZADORA 2024",
           "cnpj_emissor": "02.773.542/0001-22",
@@ -537,20 +523,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "outlook_atual": "Estável",
           "tipo_movimento": "DOWNGRADE",
           "variacao_notches": "-3"
-        },
-        {
-          "agencia": "Austin",
-          "emissor": "HIGH YIELD YALEEH FIDC",
-          "cnpj_emissor": "",
-          "instrumento": "SUBORDINADAS PREFERENCIAIS",
-          "dt_acao": "2024-03-06",
-          "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
-          "rating_anterior": "brBBB+",
-          "rating_atual": "brBBB-",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-2"
         },
         {
           "agencia": "Austin",
@@ -830,18 +802,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "variacao_notches": "—"
         },
         {
-          "agencia": "Fitch",
-          "emissor": "IN",
-          "cnpj_emissor": "05208211001703",
-          "instrumento": "BRL 363 mln bond/note 10-Oct-2031",
-          "dt_acao": "2026-11-25",
-          "link": "https://www.fitchratings.com/entity/corredor-logistica-e-infraestrutura-sa-97484610#issues",
-          "rating_atual": "AAA(bra)",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
           "agencia": "Liberum",
           "emissor": "CONSIGNADOS XVI FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
           "cnpj_emissor": "70229088000101",
@@ -885,18 +845,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "dt_acao": "2026-11-30",
           "link": "https://www.fitchratings.com/entity/suno-energias-limpas-projetos-maduros-sa-97853010#issues",
           "rating_atual": "AA(bra)",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "BRK AMBIENTAL",
-          "cnpj_emissor": "05380441000180",
-          "instrumento": "BRL 474 mln Floating bond/note 20-Dec-2027",
-          "dt_acao": "2026-11-30",
-          "link": "https://www.fitchratings.com/entity/brk-ambiental-manso-sa-94377892#issues",
-          "rating_atual": "AAA(bra)",
           "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
@@ -1023,8 +971,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
         },
         {
           "agencia": "Fitch",
-          "emissor": "AXIA ENERGIA",
-          "cnpj_emissor": "00001180000126",
+          "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
+          "cnpj_emissor": "",
           "instrumento": "1a Emissao - 1a serie",
           "dt_acao": "2026-12-07",
           "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
@@ -1035,8 +983,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
         },
         {
           "agencia": "Fitch",
-          "emissor": "AXIA ENERGIA",
-          "cnpj_emissor": "00001180000126",
+          "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
+          "cnpj_emissor": "",
           "instrumento": "1a Emissao - 2a serie",
           "dt_acao": "2026-12-07",
           "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
@@ -1252,8 +1200,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
         },
         {
           "agencia": "Fitch",
-          "emissor": "IN",
-          "cnpj_emissor": "05208211001703",
+          "emissor": "WINDEPAR HOLDING",
+          "cnpj_emissor": "",
           "instrumento": "BRL 24 mln Floating bond/note 15-Dec-2028",
           "dt_acao": "2026-12-15",
           "link": "https://www.fitchratings.com/entity/windepar-holding-sa-96416378#issues",
@@ -1307,6 +1255,18 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "link": "https://www.fitchratings.com/entity/grupo-fartura-de-hortifrut-sa-97263297#issues",
           "rating_atual": "A-(bra)",
           "outlook_atual": "Estável",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
+          "emissor": "VENTOS SAO TITO HOLDING",
+          "cnpj_emissor": "",
+          "instrumento": "BRL 25 mln Floating bond/note 15-Jun-2028",
+          "dt_acao": "2026-12-21",
+          "link": "https://www.fitchratings.com/entity/ventos-de-sao-tito-holding-sa-96203309#issues",
+          "rating_atual": "AA(bra)",
+          "outlook_atual": "Negativa",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
         }
@@ -1931,6 +1891,20 @@ window.PULSERATINGS_MOVIMENTACOES = {
         },
         {
           "agencia": "Fitch",
+          "emissor": "ECO SECURITIZADORA 2022",
+          "cnpj_emissor": "10.753.164/0001-43",
+          "instrumento": "loans ser 2",
+          "dt_acao": "2026-02-18",
+          "link": "https://www.fitchratings.com/entity/eco-securitizadora-2022-1-2-fs-97340470#issues",
+          "rating_anterior": "Asf(bra)",
+          "rating_atual": "PIFsf(bra)",
+          "outlook_anterior": "Estável",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "RETIRADO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
           "emissor": "OPEA SECURITIZADORA 2026",
           "cnpj_emissor": "02.773.542/0001-22",
           "instrumento": "notes",
@@ -1998,6 +1972,34 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "rating_anterior": "AA(bra)",
           "rating_atual": "WD(bra)",
           "outlook_anterior": "Em Observação",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "RETIRADO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
+          "emissor": "MC BRAZIL DOWNSTREAM TRADING R.L.",
+          "cnpj_emissor": "",
+          "instrumento": "USD bond/note",
+          "dt_acao": "2026-12-09",
+          "link": "https://www.fitchratings.com/entity/mc-brazil-downstream-trading-sarl-97258479#issues",
+          "rating_anterior": "BB-",
+          "rating_atual": "WD",
+          "outlook_anterior": "Estável",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "RETIRADO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
+          "emissor": "MC BRAZIL DOWNSTREAM TRADING R.L.",
+          "cnpj_emissor": "",
+          "instrumento": "USD 2 bln 7.25% bond/note 30-Jun-2031",
+          "dt_acao": "2026-12-09",
+          "link": "https://www.fitchratings.com/entity/mc-brazil-downstream-trading-sarl-97258479#issues",
+          "rating_anterior": "BB-",
+          "rating_atual": "WD",
+          "outlook_anterior": "Estável",
           "outlook_atual": "Estável",
           "tipo_movimento": "RETIRADO",
           "variacao_notches": "—"
@@ -2122,8 +2124,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
     "dt_anterior": "2026-12-19",
     "resumo": {
       "upgrades_emissores": 0,
-      "upgrades_emissoes": 1,
-      "total_upgrades": 1,
+      "upgrades_emissoes": 0,
+      "total_upgrades": 0,
       "downgrades_emissores": 0,
       "downgrades_emissoes": 4,
       "total_downgrades": 4,
@@ -2134,8 +2136,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "outlooks_emissoes": 5,
       "total_outlooks": 5,
       "retirados_emissores": 0,
-      "retirados_emissoes": 2,
-      "total_retirados": 2
+      "retirados_emissoes": 3,
+      "total_retirados": 3
     },
     "emissores": {
       "tipo": "emissores",
@@ -2176,37 +2178,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "tipo": "emissoes",
       "dt_atual": "2026-12-21",
       "dt_anterior": "2026-12-19",
-      "upgrades": [
-        {
-          "agencia": "Austin",
-          "emissor": "FICTOR INVEST FIDC",
-          "cnpj_emissor": "12536691000121",
-          "instrumento": "SUBORDINADAS MEZANINO",
-          "dt_acao": "2025-10-09",
-          "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
-          "rating_anterior": "brBB+",
-          "rating_atual": "brBBB",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+2"
-        }
-      ],
+      "upgrades": [],
       "downgrades": [
-        {
-          "agencia": "Austin",
-          "emissor": "HIGH YIELD YALEEH FIDC",
-          "cnpj_emissor": "",
-          "instrumento": "SUBORDINADAS PREFERENCIAIS",
-          "dt_acao": "2024-03-06",
-          "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
-          "rating_anterior": "brBBB+",
-          "rating_atual": "brBBB-",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-2"
-        },
         {
           "agencia": "Austin",
           "emissor": "FIDC IC SOMAPAY",
@@ -2249,6 +2222,20 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "outlook_atual": "Estável",
           "tipo_movimento": "DOWNGRADE",
           "variacao_notches": "-2"
+        },
+        {
+          "agencia": "Fitch",
+          "emissor": "VENTOS SAO TITO HOLDING",
+          "cnpj_emissor": "",
+          "instrumento": "BRL 25 mln Floating bond/note 15-Jun-2028",
+          "dt_acao": "2026-12-21",
+          "link": "https://www.fitchratings.com/entity/ventos-de-sao-tito-holding-sa-96203309#issues",
+          "rating_anterior": "AA+(bra)",
+          "rating_atual": "AA(bra)",
+          "outlook_anterior": "Negativa",
+          "outlook_atual": "Negativa",
+          "tipo_movimento": "DOWNGRADE",
+          "variacao_notches": "-1"
         }
       ],
       "novos": [],
@@ -2322,6 +2309,20 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "retirados": [
         {
           "agencia": "Fitch",
+          "emissor": "ECO SECURITIZADORA 2022",
+          "cnpj_emissor": "10.753.164/0001-43",
+          "instrumento": "loans ser 2",
+          "dt_acao": "2026-02-18",
+          "link": "https://www.fitchratings.com/entity/eco-securitizadora-2022-1-2-fs-97340470#issues",
+          "rating_anterior": "Asf(bra)",
+          "rating_atual": "PIFsf(bra)",
+          "outlook_anterior": "Estável",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "RETIRADO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
           "emissor": "ICRED INSS IV FIDC",
           "cnpj_emissor": "69395941000178",
           "instrumento": "notes ser 4",
@@ -2379,6 +2380,21 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "tipo_movimento": "NOVO",
       "variacao_notches": "—",
       "categoria": "Emissor",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-21"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "VENTOS SAO TITO HOLDING",
+      "cnpj_emissor": "",
+      "instrumento": "BRL 25 mln Floating bond/note 15-Jun-2028",
+      "dt_acao": "2026-12-21",
+      "link": "https://www.fitchratings.com/entity/ventos-de-sao-tito-holding-sa-96203309#issues",
+      "rating_atual": "AA(bra)",
+      "outlook_atual": "Negativa",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
       "tipo": "NOVO",
       "dt_captura": "2026-12-21"
     },
@@ -2836,8 +2852,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
     },
     {
       "agencia": "Fitch",
-      "emissor": "IN",
-      "cnpj_emissor": "05208211001703",
+      "emissor": "WINDEPAR HOLDING",
+      "cnpj_emissor": "",
       "instrumento": "BRL 24 mln Floating bond/note 15-Dec-2028",
       "dt_acao": "2026-12-15",
       "link": "https://www.fitchratings.com/entity/windepar-holding-sa-96416378#issues",
@@ -3817,6 +3833,40 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "dt_captura": "2026-12-21"
     },
     {
+      "agencia": "Fitch",
+      "emissor": "MC BRAZIL DOWNSTREAM TRADING R.L.",
+      "cnpj_emissor": "",
+      "instrumento": "USD bond/note",
+      "dt_acao": "2026-12-09",
+      "link": "https://www.fitchratings.com/entity/mc-brazil-downstream-trading-sarl-97258479#issues",
+      "rating_anterior": "BB-",
+      "rating_atual": "WD",
+      "outlook_anterior": "Estável",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "RETIRADO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "RETIRADO",
+      "dt_captura": "2026-12-21"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "MC BRAZIL DOWNSTREAM TRADING R.L.",
+      "cnpj_emissor": "",
+      "instrumento": "USD 2 bln 7.25% bond/note 30-Jun-2031",
+      "dt_acao": "2026-12-09",
+      "link": "https://www.fitchratings.com/entity/mc-brazil-downstream-trading-sarl-97258479#issues",
+      "rating_anterior": "BB-",
+      "rating_atual": "WD",
+      "outlook_anterior": "Estável",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "RETIRADO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "RETIRADO",
+      "dt_captura": "2026-12-21"
+    },
+    {
       "agencia": "Austin",
       "emissor": "XVI FIDC",
       "cnpj_emissor": "",
@@ -3953,8 +4003,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
     },
     {
       "agencia": "Fitch",
-      "emissor": "AXIA ENERGIA",
-      "cnpj_emissor": "00001180000126",
+      "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
+      "cnpj_emissor": "",
       "instrumento": "1a Emissao - 1a serie",
       "dt_acao": "2026-12-07",
       "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
@@ -3968,8 +4018,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
     },
     {
       "agencia": "Fitch",
-      "emissor": "AXIA ENERGIA",
-      "cnpj_emissor": "00001180000126",
+      "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
+      "cnpj_emissor": "",
       "instrumento": "1a Emissao - 2a serie",
       "dt_acao": "2026-12-07",
       "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
@@ -4286,21 +4336,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "dt_captura": "2026-12-21"
     },
     {
-      "agencia": "Fitch",
-      "emissor": "BRK AMBIENTAL",
-      "cnpj_emissor": "05380441000180",
-      "instrumento": "BRL 474 mln Floating bond/note 20-Dec-2027",
-      "dt_acao": "2026-11-30",
-      "link": "https://www.fitchratings.com/entity/brk-ambiental-manso-sa-94377892#issues",
-      "rating_atual": "AAA(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-21"
-    },
-    {
       "agencia": "Liberum",
       "emissor": "AV GLOBAL FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
       "cnpj_emissor": "44680388000194",
@@ -4572,21 +4607,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
     },
     {
       "agencia": "Fitch",
-      "emissor": "IN",
-      "cnpj_emissor": "05208211001703",
-      "instrumento": "BRL 363 mln bond/note 10-Oct-2031",
-      "dt_acao": "2026-11-25",
-      "link": "https://www.fitchratings.com/entity/corredor-logistica-e-infraestrutura-sa-97484610#issues",
-      "rating_atual": "AAA(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-21"
-    },
-    {
-      "agencia": "Fitch",
       "emissor": "TRUSTHUB SECURITIZADORA 2022",
       "cnpj_emissor": "02.211.906/0001-80",
       "instrumento": "commercial paper ser 4",
@@ -4803,20 +4823,20 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "dt_captura": "2026-12-21"
     },
     {
-      "agencia": "Austin",
-      "emissor": "FICTOR INVEST FIDC",
-      "cnpj_emissor": "12536691000121",
-      "instrumento": "SUBORDINADAS MEZANINO",
-      "dt_acao": "2025-10-09",
-      "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
-      "rating_anterior": "brBB+",
-      "rating_atual": "brBBB",
-      "outlook_anterior": "Negativa",
-      "outlook_atual": "Negativa",
-      "tipo_movimento": "UPGRADE",
-      "variacao_notches": "+2",
+      "agencia": "Fitch",
+      "emissor": "ECO SECURITIZADORA 2022",
+      "cnpj_emissor": "10.753.164/0001-43",
+      "instrumento": "loans ser 2",
+      "dt_acao": "2026-02-18",
+      "link": "https://www.fitchratings.com/entity/eco-securitizadora-2022-1-2-fs-97340470#issues",
+      "rating_anterior": "Asf(bra)",
+      "rating_atual": "PIFsf(bra)",
+      "outlook_anterior": "Estável",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "RETIRADO",
+      "variacao_notches": "—",
       "categoria": "Emissão",
-      "tipo": "UPGRADE",
+      "tipo": "RETIRADO",
       "dt_captura": "2026-12-21"
     },
     {
@@ -4832,23 +4852,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "outlook_atual": "Estável",
       "tipo_movimento": "DOWNGRADE",
       "variacao_notches": "-5",
-      "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-21"
-    },
-    {
-      "agencia": "Austin",
-      "emissor": "HIGH YIELD YALEEH FIDC",
-      "cnpj_emissor": "",
-      "instrumento": "SUBORDINADAS PREFERENCIAIS",
-      "dt_acao": "2024-03-06",
-      "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
-      "rating_anterior": "brBBB+",
-      "rating_atual": "brBBB-",
-      "outlook_anterior": "Estável",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
       "dt_captura": "2026-12-21"
@@ -5015,6 +5018,24 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "dt_acao": "2026-12-21",
       "dt_captura": "2026-12-21",
       "link": "https://www.fitchratings.com/entity/nexa-resources-sa-96494566#issues"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "VENTOS SAO TITO HOLDING",
+      "cnpj_emissor": "",
+      "cnpj_devedor_vinculado": "",
+      "instrumento": "BRL 25 mln Floating bond/note 15-Jun-2028",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "tipo_movimento": "NOVO",
+      "rating_anterior": "",
+      "rating_atual": "AA(bra)",
+      "variacao_notches": "—",
+      "outlook_anterior": "",
+      "outlook_atual": "Negativa",
+      "dt_acao": "2026-12-21",
+      "dt_captura": "2026-12-21",
+      "link": "https://www.fitchratings.com/entity/ventos-de-sao-tito-holding-sa-96203309#issues"
     },
     {
       "agencia": "Fitch",
@@ -116184,20 +116205,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "variacao_notches": "+1"
       },
       {
-        "agencia": "Austin",
-        "emissor": "FICTOR INVEST FIDC",
-        "cnpj_emissor": "12536691000121",
-        "instrumento": "SUBORDINADAS MEZANINO",
-        "dt_acao": "2025-10-09",
-        "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
-        "rating_anterior": "brBB+",
-        "rating_atual": "brBBB",
-        "outlook_anterior": "Negativa",
-        "outlook_atual": "Negativa",
-        "tipo_movimento": "UPGRADE",
-        "variacao_notches": "+2"
-      },
-      {
         "agencia": "Fitch",
         "emissor": "OPEA SECURITIZADORA 2024",
         "cnpj_emissor": "02.773.542/0001-22",
@@ -116269,20 +116276,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "outlook_atual": "Estável",
         "tipo_movimento": "DOWNGRADE",
         "variacao_notches": "-3"
-      },
-      {
-        "agencia": "Austin",
-        "emissor": "HIGH YIELD YALEEH FIDC",
-        "cnpj_emissor": "",
-        "instrumento": "SUBORDINADAS PREFERENCIAIS",
-        "dt_acao": "2024-03-06",
-        "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
-        "rating_anterior": "brBBB+",
-        "rating_atual": "brBBB-",
-        "outlook_anterior": "Estável",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-2"
       },
       {
         "agencia": "Austin",
@@ -116562,18 +116555,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "variacao_notches": "—"
       },
       {
-        "agencia": "Fitch",
-        "emissor": "IN",
-        "cnpj_emissor": "05208211001703",
-        "instrumento": "BRL 363 mln bond/note 10-Oct-2031",
-        "dt_acao": "2026-11-25",
-        "link": "https://www.fitchratings.com/entity/corredor-logistica-e-infraestrutura-sa-97484610#issues",
-        "rating_atual": "AAA(bra)",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
         "agencia": "Liberum",
         "emissor": "CONSIGNADOS XVI FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
         "cnpj_emissor": "70229088000101",
@@ -116617,18 +116598,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "dt_acao": "2026-11-30",
         "link": "https://www.fitchratings.com/entity/suno-energias-limpas-projetos-maduros-sa-97853010#issues",
         "rating_atual": "AA(bra)",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "BRK AMBIENTAL",
-        "cnpj_emissor": "05380441000180",
-        "instrumento": "BRL 474 mln Floating bond/note 20-Dec-2027",
-        "dt_acao": "2026-11-30",
-        "link": "https://www.fitchratings.com/entity/brk-ambiental-manso-sa-94377892#issues",
-        "rating_atual": "AAA(bra)",
         "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
@@ -116755,8 +116724,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
       },
       {
         "agencia": "Fitch",
-        "emissor": "AXIA ENERGIA",
-        "cnpj_emissor": "00001180000126",
+        "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
+        "cnpj_emissor": "",
         "instrumento": "1a Emissao - 1a serie",
         "dt_acao": "2026-12-07",
         "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
@@ -116767,8 +116736,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
       },
       {
         "agencia": "Fitch",
-        "emissor": "AXIA ENERGIA",
-        "cnpj_emissor": "00001180000126",
+        "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
+        "cnpj_emissor": "",
         "instrumento": "1a Emissao - 2a serie",
         "dt_acao": "2026-12-07",
         "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
@@ -116984,8 +116953,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
       },
       {
         "agencia": "Fitch",
-        "emissor": "IN",
-        "cnpj_emissor": "05208211001703",
+        "emissor": "WINDEPAR HOLDING",
+        "cnpj_emissor": "",
         "instrumento": "BRL 24 mln Floating bond/note 15-Dec-2028",
         "dt_acao": "2026-12-15",
         "link": "https://www.fitchratings.com/entity/windepar-holding-sa-96416378#issues",
@@ -117039,6 +117008,18 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "link": "https://www.fitchratings.com/entity/grupo-fartura-de-hortifrut-sa-97263297#issues",
         "rating_atual": "A-(bra)",
         "outlook_atual": "Estável",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Fitch",
+        "emissor": "VENTOS SAO TITO HOLDING",
+        "cnpj_emissor": "",
+        "instrumento": "BRL 25 mln Floating bond/note 15-Jun-2028",
+        "dt_acao": "2026-12-21",
+        "link": "https://www.fitchratings.com/entity/ventos-de-sao-tito-holding-sa-96203309#issues",
+        "rating_atual": "AA(bra)",
+        "outlook_atual": "Negativa",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
       }
@@ -117663,6 +117644,20 @@ window.PULSERATINGS_MOVIMENTACOES = {
       },
       {
         "agencia": "Fitch",
+        "emissor": "ECO SECURITIZADORA 2022",
+        "cnpj_emissor": "10.753.164/0001-43",
+        "instrumento": "loans ser 2",
+        "dt_acao": "2026-02-18",
+        "link": "https://www.fitchratings.com/entity/eco-securitizadora-2022-1-2-fs-97340470#issues",
+        "rating_anterior": "Asf(bra)",
+        "rating_atual": "PIFsf(bra)",
+        "outlook_anterior": "Estável",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "RETIRADO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Fitch",
         "emissor": "OPEA SECURITIZADORA 2026",
         "cnpj_emissor": "02.773.542/0001-22",
         "instrumento": "notes",
@@ -117730,6 +117725,34 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "rating_anterior": "AA(bra)",
         "rating_atual": "WD(bra)",
         "outlook_anterior": "Em Observação",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "RETIRADO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Fitch",
+        "emissor": "MC BRAZIL DOWNSTREAM TRADING R.L.",
+        "cnpj_emissor": "",
+        "instrumento": "USD bond/note",
+        "dt_acao": "2026-12-09",
+        "link": "https://www.fitchratings.com/entity/mc-brazil-downstream-trading-sarl-97258479#issues",
+        "rating_anterior": "BB-",
+        "rating_atual": "WD",
+        "outlook_anterior": "Estável",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "RETIRADO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Fitch",
+        "emissor": "MC BRAZIL DOWNSTREAM TRADING R.L.",
+        "cnpj_emissor": "",
+        "instrumento": "USD 2 bln 7.25% bond/note 30-Jun-2031",
+        "dt_acao": "2026-12-09",
+        "link": "https://www.fitchratings.com/entity/mc-brazil-downstream-trading-sarl-97258479#issues",
+        "rating_anterior": "BB-",
+        "rating_atual": "WD",
+        "outlook_anterior": "Estável",
         "outlook_atual": "Estável",
         "tipo_movimento": "RETIRADO",
         "variacao_notches": "—"

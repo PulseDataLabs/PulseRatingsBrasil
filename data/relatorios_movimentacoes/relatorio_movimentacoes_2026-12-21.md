@@ -7,22 +7,21 @@
 ### 📈 Resumo Geral do Período Monitorado
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
-| 🟢 **Upgrades (Elevações)** | 2 | 3 | **5** |
-| 🔴 **Downgrades (Rebaixamentos)** | 4 | 21 | **25** |
-| 🔵 **Novos Ratings** | 8 | 44 | **52** |
+| 🟢 **Upgrades (Elevações)** | 2 | 2 | **4** |
+| 🔴 **Downgrades (Rebaixamentos)** | 4 | 20 | **24** |
+| 🔵 **Novos Ratings** | 8 | 43 | **51** |
 | 🟡 **Mudanças de Perspectiva** | 12 | 43 | **55** |
-| ⚪ **Ratings Retirados / Liquidados** | 3 | 17 | **20** |
+| ⚪ **Ratings Retirados / Liquidados** | 3 | 20 | **23** |
 
-### 🟢 Elevações de Rating (Upgrades) — 5
+### 🟢 Elevações de Rating (Upgrades) — 4
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **ESTADO ALAGOAS** | Standalone Credit Profile | `b+` | **`bb-`** | `+1` | Estável | 11/12/2026 |
 | Fitch | **COOPERATIVA CREDITO UNICRED CENTRO** | National Long Term Rating | `A(bra)` | **`A+(bra)`** | `+1` | Estável | 18/12/2026 |
 | Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA-` | **`brAA`** | `+1` | Estável | 27/09/2019 |
-| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB+` | **`brBBB`** | `+2` | Negativa | 09/10/2025 |
 | Fitch | **OPEA SECURITIZADORA 2024** | notes ser 3 | `AA-sf(bra)` | **`AAAsf(bra)`** | `+3` | Estável | 24/06/2026 |
 
-### 🔴 Rebaixamentos de Rating (Downgrades) — 25
+### 🔴 Rebaixamentos de Rating (Downgrades) — 24
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **BANCO** | Viability Rating | `bb` | **`bb-`** | `-1` | Estável | 04/12/2026 |
@@ -33,7 +32,6 @@
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Longo prazo | `BB` | **`B-`** | `-4` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP4` | **`CP5`** | `-1` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Subordinada - Longo prazo | `CCC` | **`C`** | `-3` | Estável | 26/11/2026 |
-| Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB+` | **`brBBB-`** | `-2` | Estável | 06/03/2024 |
 | Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brBB+` | **`brB-`** | `-5` | Estável | 12/08/2024 |
 | Fitch | **ECO SECURITIZADORA 2025** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
@@ -110,7 +108,7 @@
 | Fitch | **HABITASEC 2022** | notes ser 2 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **RDVE SUBHOLDING** | BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022 | `AA(bra)` | Estável | **Negativa** | 16/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (52)
+### 🔵 Novos Ratings Atribuídos (51)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **AGROLEND SOCIEDADE CREDITO** | National Long Term Rating | **`A-(bra)`** | Positiva | 23/11/2026 |
@@ -125,12 +123,10 @@
 | Fitch | **COMPANHIA GAS MINAS GERAIS** | 11th Debentures - BRL 350 mln bond/note | **`AA+(bra)`** | Estável | 23/11/2026 |
 | Moody's | **47a EMISSAO DEBENTURES SECURITIZADAS VERT COMPANHIA SECURITIZADORA** | 1a Série da 47a Emissão | **`AAA.br (sf)`** | Estável | 25/11/2026 |
 | Fitch | **APIUNA PARTICIPACOES** | BRL 358 mln 8.896% bond/note 15-Dec-2043 | **`A+(bra)`** | Negativa | 25/11/2026 |
-| Fitch | **IN** | BRL 363 mln bond/note 10-Oct-2031 | **`AAA(bra)`** | Estável | 25/11/2026 |
 | Liberum | **CONSIGNADOS XVI FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Longo prazo | **`BBB+`** | Estável | 26/11/2026 |
 | Liberum | **CONSIGNADOS XVI FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Mezanino - Longo prazo | **`BB+`** | Estável | 26/11/2026 |
 | Fitch | **SUNO ENERGIAS LIMPAS PROJETOS MADUROS** | BRL 90 mln Floating bond/note 15-Dec-2040 | **`AA(bra)`** | Estável | 30/11/2026 |
 | Fitch | **SUNO ENERGIAS LIMPAS PROJETOS MADUROS** | BRL 134 mln Floating bond/note 15-Dec-2040 | **`AA(bra)`** | Estável | 30/11/2026 |
-| Fitch | **BRK AMBIENTAL** | BRL 474 mln Floating bond/note 20-Dec-2027 | **`AAA(bra)`** | Estável | 30/11/2026 |
 | Liberum | **AV GLOBAL FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Mezanino - Longo prazo | **`B-`** | Estável | 30/11/2026 |
 | Liberum | **AV GLOBAL FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Mezanino - Curto prazo | **`CP5`** | Estável | 30/11/2026 |
 | Liberum | **AV GLOBAL FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Longo prazo | **`B`** | Estável | 30/11/2026 |
@@ -141,11 +137,13 @@
 | Fitch | **GRUPO FARTURA HORTIFRUT** | BRL 302 mln Floating CDI (Brazil) 1.3% bond/note 20-Dec-2030 | **`A-(bra)`** | Estável | 03/12/2026 |
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Longo prazo | **`A`** | Estável | 03/12/2026 |
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Curto prazo | **`CP2`** | Estável | 03/12/2026 |
-| Fitch | **AXIA ENERGIA** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
-| Fitch | **AXIA ENERGIA** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
-| *...e mais 22 novos ratings.* | | | | | |
+| Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
+| Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
+| Austin | **XVI FIDC** | SENIORES ÚNICA | **`brA+`** | Estável | 08/12/2026 |
+| Austin | **XVI FIDC** | SUBORDINADAS PREFERENCIAIS | **`brBBB+`** | Estável | 08/12/2026 |
+| *...e mais 21 novos ratings.* | | | | | |
 
-### ⚪ Ratings Retirados / Liquidados (20)
+### ⚪ Ratings Retirados / Liquidados (23)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | National Long Term Rating | `AA(bra)` | Negativa | 09/12/2026 |
@@ -155,11 +153,14 @@
 | Fitch | **FIDC TRAMONTINA I** | notes ser 3 | `AAAsf(bra)` | Estável | 16/12/2026 |
 | Fitch | **TRUSTHUB SECURITIZADORA 2022** | commercial paper ser 4 | `BBBsf(bra)` | Em Observação | 25/11/2026 |
 | Fitch | **FIDC BB VOTORANTIM HIGHLAND INFRAESTRUTURA RL** | notes | `Csf(bra)` | Estável | 01/12/2026 |
+| Fitch | **ECO SECURITIZADORA 2022** | loans ser 2 | `Asf(bra)` | Estável | 18/02/2026 |
 | Fitch | **OPEA SECURITIZADORA 2026** | notes | `AAA(EXP)sf(bra)` | Estável | 02/12/2026 |
 | Fitch | **RIZA SECURITIZADORA 2023** | certificates ser 3 | `AAAsf(bra)` | Estável | 04/11/2026 |
 | Fitch | **OPEA SECURITIZADORA 2017** | certificates ser 2017-165 | `AAAsf(bra)` | Estável | 19/11/2026 |
 | Fitch | **SMARTFIT ESCOLA GINASTICA DANCA** | BRL 600 mln Floating CDI (Brazil) 1.95% bond/note 20-Oct-2030 | `AA+(bra)` | Estável | 02/12/2026 |
 | Fitch | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | BRL 200M 1st Debentures due 2029 | `AA(bra)` | Em Observação | 09/12/2026 |
+| Fitch | **MC BRAZIL DOWNSTREAM TRADING R.L.** | USD bond/note | `BB-` | Estável | 09/12/2026 |
+| Fitch | **MC BRAZIL DOWNSTREAM TRADING R.L.** | USD 2 bln 7.25% bond/note 30-Jun-2031 | `BB-` | Estável | 09/12/2026 |
 | Fitch | **PARATY G.D.** | BRL 30 mln 10.% bond/note 15-Oct-2043 | `AA-(bra)` | Estável | 14/12/2026 |
 | Fitch | **THOPEN SOLAR 07** | BRL 85 mln 10.775% bond/note 15-Oct-2040 | `D(bra)` | Estável | 15/12/2026 |
 | Fitch | **MULTIPLIKE SECURITIZADORA 2024** | notes ser 3 | `AAAsf(bra)` | Estável | 15/12/2026 |
@@ -171,4 +172,4 @@
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (19/12/2026 → 21/12/2026)
-*Total nas últimas 24h: 🟢 1 upgrades | 🔴 4 downgrades | 🔵 2 novos | 🟡 5 perspectivas | ⚪ 2 retirados.*
+*Total nas últimas 24h: 🟢 0 upgrades | 🔴 4 downgrades | 🔵 2 novos | 🟡 5 perspectivas | ⚪ 3 retirados.*
