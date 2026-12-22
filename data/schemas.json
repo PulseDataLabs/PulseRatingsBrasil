@@ -178,12 +178,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "VIX Logistica S.A."
+        "example": "CSN Mineracao S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/vix-logistica-sa-96174956"
+        "example": "https://www.fitchratings.com/entity/csn-mineracao-sa-97398072"
       }
     ]
   },
@@ -348,12 +348,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "VIX Logistica S.A."
+        "example": "CSN Mineracao S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.fitchratings.com/entity/vix-logistica-sa-96174956"
+        "example": "https://www.fitchratings.com/entity/csn-mineracao-sa-97398072"
       },
       {
         "name": "no_tipo_rating",
@@ -363,22 +363,22 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "AA-(bra)"
+        "example": "CCC+(bra)"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-21"
+        "example": "2026-12-22"
       },
       {
         "name": "de_acao_rating",
         "type": "str",
-        "example": "Affirmed"
+        "example": "Downgrade"
       },
       {
         "name": "de_outlook",
         "type": "str",
-        "example": "Rating Outlook Positive"
+        "example": "Rating Watch Off"
       },
       {
         "name": "de_instrumento",

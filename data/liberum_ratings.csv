@@ -29,9 +29,6 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-19,Urbe Fundo de Investimento em Direitos Creditórios Multissetorial LP,https://www.liberumratings.com.br/detalhes-ativo/25352,FIDC,B,2022-12-15,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-19,SAN PRECA FEDERAL I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25363,FIDC,CCC,2022-12-20,Confirmação,Estável,Senior,Longo prazo
 2026-12-19,SAN PRECA FEDERAL I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25363,FIDC,C,2022-12-20,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,NXC CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25673,FIDC,CCC,2023-04-17,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,NXC CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25673,FIDC,B,2023-04-17,Atribuição,Estável,Senior,Longo prazo
-2026-12-22,NXC CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25673,FIDC,B-,2023-04-17,Atribuição,Estável,Mezanino,Longo prazo
 2026-12-22,JC BG Fundo de Investimento em Direitos Creditórios Não-Padronizados – FIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25667,FIDC,CCC,2023-04-13,Confirmação,Estável,Única,Longo prazo
 2026-12-22,JC 4870 Fundo de Investimento em Direitos Creditório - Não Padronizado,https://www.liberumratings.com.br/detalhes-ativo/25675,FIDC,CCC,2023-04-14,Confirmação,Estável,Única,Longo prazo
 2026-12-22,MR FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25672,FIDC,CP4,2023-04-17,Confirmação,Estável,Mezanino,Curto prazo
@@ -39,23 +36,50 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,MR FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25672,FIDC,CP2,2023-04-17,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,MR FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25672,FIDC,A-,2023-04-17,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,MR FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25672,FIDC,B,2023-04-17,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,PHD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25626,FIDC,BB,2023-03-15,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,PHD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25626,FIDC,CP4,2023-03-15,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,PHD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25626,FIDC,A-,2023-03-15,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,PHD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25626,FIDC,CP2,2023-03-15,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,PHD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25626,FIDC,BB,2023-03-15,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,PHD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25626,FIDC,CP4,2023-03-15,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,PHD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25626,FIDC,A-,2023-03-15,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,PHD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25626,FIDC,CP2,2023-03-15,Confirmação,Negativa,Senior,Curto prazo
 2026-12-22,GVN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25517,FIDC,BB,2023-02-06,Atribuição,Estável,Mezanino,Longo prazo
 2026-12-22,GVN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25517,FIDC,A+,2023-02-06,Atribuição,Estável,Senior,Longo prazo
 2026-12-22,GVN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25517,FIDC,BB,2023-02-06,Atribuição,Estável,Mezanino,Longo prazo
 2026-12-22,GVN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25517,FIDC,A+,2023-02-06,Atribuição,Estável,Senior,Longo prazo
-2026-12-22,CANAL 86 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25459,FIDC,C,2023-01-19,Confirmação,Estável,Única,Longo prazo
-2026-12-22,SQUID FUNDO DE INVESTIMENTO EM DIRETOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25351,FIDC,BB+,2022-12-15,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,SQUID FUNDO DE INVESTIMENTO EM DIRETOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25351,FIDC,CP4,2022-12-15,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,SQUID FUNDO DE INVESTIMENTO EM DIRETOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25351,FIDC,CP3,2022-12-15,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,SQUID FUNDO DE INVESTIMENTO EM DIRETOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25351,FIDC,BBB,2022-12-15,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,B,2023-03-17,Rebaixamento,Negativa,Mezanino,Longo prazo
+2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,CP5,2023-03-17,Rebaixamento,Negativa,Mezanino,Curto prazo
+2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,BB,2023-03-17,Rebaixamento,Negativa,Senior,Longo prazo
+2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,CP4,2023-03-17,Rebaixamento,Negativa,Senior,Curto prazo
+2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,CCC,2023-03-17,Rebaixamento,Negativa,Subordinada,Longo prazo
+2026-12-22,FATORI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25636,FIDC,B,2023-03-15,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,ATLANTIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25631,FIDC,B,2023-03-15,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,ATLANTIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25631,FIDC,CP3,2023-03-15,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,ATLANTIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25631,FIDC,BBB-,2023-03-15,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,B,2023-03-17,Rebaixamento,Negativa,Mezanino,Longo prazo
+2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,CP5,2023-03-17,Rebaixamento,Negativa,Mezanino,Curto prazo
+2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,BB,2023-03-17,Rebaixamento,Negativa,Senior,Longo prazo
+2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,CP4,2023-03-17,Rebaixamento,Negativa,Senior,Curto prazo
+2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,CCC,2023-03-17,Rebaixamento,Negativa,Subordinada,Longo prazo
+2026-12-22,JC BG FICFIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25420,FIDC,CP5,2023-01-13,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,JC BG FICFIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25420,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,JC BG FICFIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25420,FIDC,CCC,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,PORTLAND CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25421,FIDC,C,2023-01-13,Confirmação,Estável,Única,Longo prazo
+2026-12-22,JC Créditos Judiciais Fundo de Investimento em Direitos Creditórios Não-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25422,FIDC,CCC,2023-01-13,Confirmação,Estável,Única,Longo prazo
+2026-12-22,JC Créditos Judiciais Fundo de Investimento em Direitos Creditórios Não-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25422,FIDC,CP5,2023-01-13,Confirmação,Estável,Única,Curto prazo
+2026-12-22,SG IV Local Fundo de Investimento em Cotas de Fundo de Investimento em Direitos Creditório - Não Padronizado,https://www.liberumratings.com.br/detalhes-ativo/25423,FIDC,CP5,2023-01-13,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,SG IV Local Fundo de Investimento em Cotas de Fundo de Investimento em Direitos Creditório - Não Padronizado,https://www.liberumratings.com.br/detalhes-ativo/25423,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,SG IV Local Fundo de Investimento em Cotas de Fundo de Investimento em Direitos Creditório - Não Padronizado,https://www.liberumratings.com.br/detalhes-ativo/25423,FIDC,CCC,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,AGHI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25424,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,AGHI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25424,FIDC,C,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,NEB FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25425,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,NEB FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25425,FIDC,C,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,NEB FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25425,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,UA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25426,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,UA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25426,FIDC,C,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,SG II A Fundo De Investimento Em Cotas De Fundos De Investimento Em Direitos Creditorios Nao-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25428,FIDC,CP5,2023-01-13,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,SG II A Fundo De Investimento Em Cotas De Fundos De Investimento Em Direitos Creditorios Nao-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25428,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,SG II A Fundo De Investimento Em Cotas De Fundos De Investimento Em Direitos Creditorios Nao-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25428,FIDC,CCC,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,C3E CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25436,FIDC,CCC,2023-01-16,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,C3E CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25436,FIDC,CP5,2023-01-16,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,C3E CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25436,FIDC,C,2023-01-16,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,JC Diversificado VI Fundo de Investimento em Direitos Creditorios Não-Padronizado,https://www.liberumratings.com.br/detalhes-ativo/25413,FIDC,CCC,2023-01-12,Confirmação,Estável,Única,Longo prazo
+2026-12-22,PACIFIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25362,FIDC,BB,2022-12-20,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,PACIFIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25362,FIDC,CP4,2022-12-20,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,PACIFIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25362,FIDC,CCC,2022-12-20,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,OKNO 1 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/29414,FIDC,BBB-,2026-12-21,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,OKNO 1 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/29414,FIDC,CP3,2026-12-21,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,OKNO 1 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/29414,FIDC,CP4,2026-12-21,Confirmação,Estável,Mezanino,Curto prazo
@@ -12620,22 +12644,22 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,JC 4870 II FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25680,FIDC,CCC,2023-04-14,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,JC 4870 II FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25680,FIDC,CCC,2023-04-14,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,JC 4870 II FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25680,FIDC,CP5,2023-04-14,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,JC BG FICFIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25674,FIDC,CP5,2023-04-14,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,JC BG FICFIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25674,FIDC,CCC,2023-04-14,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,JC BG FICFIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25674,FIDC,CCC,2023-04-14,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,PORTLAND CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25679,FIDC,C,2023-04-14,Confirmação,Estável,Única,Longo prazo
+2026-12-22,NXC CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25673,FIDC,CCC,2023-04-17,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,NXC CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25673,FIDC,B,2023-04-17,Atribuição,Estável,Senior,Longo prazo
+2026-12-22,NXC CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25673,FIDC,B-,2023-04-17,Atribuição,Estável,Mezanino,Longo prazo
 2026-12-22,UA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25678,FIDC,CCC,2023-04-14,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,UA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25678,FIDC,C,2023-04-14,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,JUSINVEST I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25664,FIDC,CCC,2023-04-14,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,VIOLIN 8432 CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25663,FIDC,C,2023-04-13,Confirmação,Estável,Única,Longo prazo
-2026-12-22,VIOLIN 8432 CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25663,FIDC,CP5,2023-04-13,Confirmação,Estável,Única,Curto prazo
-2026-12-22,JC 4870 V FIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25669,FIDC,CCC,2023-04-13,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,Violin 8432 (2) Créditos Judiciais Fundo de Investimento em Direitos Creditórios Não-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25662,FIDC,CCC,2023-04-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,Violin 8432 (2) Créditos Judiciais Fundo de Investimento em Direitos Creditórios Não-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25662,FIDC,CP5,2023-04-13,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,AGHI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25660,FIDC,CCC,2023-04-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,AGHI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25660,FIDC,C,2023-04-13,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,SGC UT FIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25661,FIDC,CCC,2023-04-13,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,SGC UT FIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25661,FIDC,C,2023-04-13,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,Violin 8432 (2) Créditos Judiciais Fundo de Investimento em Direitos Creditórios Não-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25662,FIDC,CCC,2023-04-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,Violin 8432 (2) Créditos Judiciais Fundo de Investimento em Direitos Creditórios Não-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25662,FIDC,CP5,2023-04-13,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,VIOLIN 8432 CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25663,FIDC,C,2023-04-13,Confirmação,Estável,Única,Longo prazo
+2026-12-22,VIOLIN 8432 CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25663,FIDC,CP5,2023-04-13,Confirmação,Estável,Única,Curto prazo
+2026-12-22,AGHI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25660,FIDC,CCC,2023-04-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,AGHI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25660,FIDC,C,2023-04-13,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,JC 4870 V FIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25669,FIDC,CCC,2023-04-13,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,JC SILOS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25671,FIDC,C,2023-04-13,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,JC SILOS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25671,FIDC,CCC,2023-04-13,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,JC SILOS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25671,FIDC,CC,2023-04-13,Confirmação,Estável,Mezanino,Longo prazo
@@ -12671,9 +12695,9 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25658,FIDC,BBB-,2023-04-06,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25658,FIDC,BBB-,2023-04-06,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25658,FIDC,CP3,2023-04-06,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,BARU GRIFFIN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25654,FIDC,BB-,2023-04-06,Atribuição,Estável,Senior,Longo prazo
 2026-12-22,KEYCASH HOME EQUITY FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25657,FIDC,A-,2023-04-04,Confirmação,Negativa,Senior,Longo prazo
 2026-12-22,KEYCASH HOME EQUITY FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25657,FIDC,CP2,2023-04-04,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,BARU GRIFFIN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25654,FIDC,BB-,2023-04-06,Atribuição,Estável,Senior,Longo prazo
 2026-12-22,ROYAL OAK FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTOS MULTIMERCADO CREDITO PRIVADO INVESTIMENTO NO EXTERIOR,https://www.liberumratings.com.br/detalhes-ativo/25653,FIDC,CCC,2023-04-03,Atribuição,Estável,Única,Longo prazo
 2026-12-22,ROYAL OAK FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTOS MULTIMERCADO CREDITO PRIVADO INVESTIMENTO NO EXTERIOR,https://www.liberumratings.com.br/detalhes-ativo/25653,FIDC,CP5,2023-04-03,Atribuição,Estável,Única,Curto prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Recarga Virtual,https://www.liberumratings.com.br/detalhes-ativo/25643,FIDC,BBB-,2023-03-30,Rebaixamento,Estável,Senior,Longo prazo
@@ -12693,24 +12717,25 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,Moka Fund I Fundo de Investimento em Direitos Creditórios Não Padronizados Multissetorial,https://www.liberumratings.com.br/detalhes-ativo/25640,FIDC,CP2,2023-03-27,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,Moka Fund I Fundo de Investimento em Direitos Creditórios Não Padronizados Multissetorial,https://www.liberumratings.com.br/detalhes-ativo/25640,FIDC,A-,2023-03-27,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,Moka Fund I Fundo de Investimento em Direitos Creditórios Não Padronizados Multissetorial,https://www.liberumratings.com.br/detalhes-ativo/25640,FIDC,B,2023-03-27,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25651,FIDC,A,2023-03-24,Atribuição,Estável,Senior,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25651,FIDC,BBB,2023-03-24,Atribuição,Estável,Mezanino,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios LF I,https://www.liberumratings.com.br/detalhes-ativo/25629,FIDC,BBB,2023-03-23,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios LF I,https://www.liberumratings.com.br/detalhes-ativo/25629,FIDC,CP3,2023-03-23,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25651,FIDC,A,2023-03-24,Atribuição,Estável,Senior,Longo prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25651,FIDC,BBB,2023-03-24,Atribuição,Estável,Mezanino,Longo prazo
+2026-12-22,RCL3X FIAGRO - DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25648,FIDC,AAA,2023-03-24,Atribuição,Estável,Senior,Longo prazo
+2026-12-22,RCL3X FIAGRO - DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25648,FIDC,CP1,2023-03-24,Atribuição,Estável,Senior,Curto prazo
 2026-12-22,L'ARCA CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25614,FIDC,CP4,2023-03-22,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,L'ARCA CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25614,FIDC,BB-,2023-03-22,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,L'ARCA CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25614,FIDC,BBB,2023-03-22,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,L'ARCA CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25614,FIDC,CP3,2023-03-22,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,RCL3X FIAGRO - DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25648,FIDC,AAA,2023-03-24,Atribuição,Estável,Senior,Longo prazo
-2026-12-22,RCL3X FIAGRO - DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25648,FIDC,CP1,2023-03-24,Atribuição,Estável,Senior,Curto prazo
-2026-12-22,KOBOLD MFS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25650,FIDC,CP4,2023-03-23,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,KOBOLD MFS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25650,FIDC,BB,2023-03-23,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,KOBOLD MFS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25650,FIDC,CCC,2023-03-23,Atribuição,Estável,Subordinada,Longo prazo
 2026-12-22,SEJA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25642,FIDC,CP4,2023-03-23,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,SEJA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25642,FIDC,BB+,2023-03-23,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,SEJA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25642,FIDC,CP2,2023-03-23,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,SEJA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25642,FIDC,A-,2023-03-23,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,SEJA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25642,FIDC,B,2023-03-23,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,KOBOLD MFS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25650,FIDC,CP4,2023-03-23,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,KOBOLD MFS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25650,FIDC,BB,2023-03-23,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,KOBOLD MFS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25650,FIDC,CCC,2023-03-23,Atribuição,Estável,Subordinada,Longo prazo
+2026-12-22,SOLIS CONSIGNADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25641,FIDC,BB,2023-03-21,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,LGX FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25639,FIDC,B+,2023-03-17,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,LGX FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25639,FIDC,B+,2023-03-17,Encerramento,Estável,Mezanino,Longo prazo
 2026-12-22,LGX FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25639,FIDC,BB,2023-03-17,Encerramento,Estável,Senior,Longo prazo
@@ -12727,18 +12752,23 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Mezzo Saúde,https://www.liberumratings.com.br/detalhes-ativo/25600,FIDC,CP5,2023-03-20,Confirmação,Negativa,Mezanino,Curto prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Mezzo Saúde,https://www.liberumratings.com.br/detalhes-ativo/25600,FIDC,CP5,2023-03-20,Confirmação,Negativa,Mezanino,Curto prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Mezzo Saúde,https://www.liberumratings.com.br/detalhes-ativo/25600,FIDC,C,2023-03-20,Rebaixamento,Negativa,Mezanino,Longo prazo
-2026-12-22,SOLIS CONSIGNADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25641,FIDC,BB,2023-03-21,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,C,2023-03-16,Confirmação,Negativa,Subordinada,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,CP5,2023-03-16,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,B,2023-03-16,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,B,2023-03-16,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,CP5,2023-03-16,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,CC,2023-03-16,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,CP5,2023-03-16,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,CP5,2023-03-16,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,CC,2023-03-16,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,OPERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25618,FIDC,BBB-,2023-03-15,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,OPERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25618,FIDC,CP3,2023-03-15,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,OPERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25618,FIDC,A-,2023-03-15,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,OPERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25618,FIDC,CP2,2023-03-15,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,OPERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25618,FIDC,B,2023-03-15,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,Pagbem Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25634,FIDC,CP1,2023-03-17,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,Pagbem Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25634,FIDC,AA,2023-03-17,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO EMPIRICA GOAL RJ,https://www.liberumratings.com.br/detalhes-ativo/25514,FIDC,BB-,2023-03-17,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO EMPIRICA GOAL RJ,https://www.liberumratings.com.br/detalhes-ativo/25514,FIDC,CP4,2023-03-17,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO EMPIRICA GOAL RJ,https://www.liberumratings.com.br/detalhes-ativo/25514,FIDC,CP3,2023-03-17,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO EMPIRICA GOAL RJ,https://www.liberumratings.com.br/detalhes-ativo/25514,FIDC,BBB+,2023-03-17,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO EMPIRICA GOAL RJ,https://www.liberumratings.com.br/detalhes-ativo/25514,FIDC,B,2023-03-17,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS ASAAS,https://www.liberumratings.com.br/detalhes-ativo/25635,FIDC,CCC,2023-03-16,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS GO KENERSON,https://www.liberumratings.com.br/detalhes-ativo/25613,FIDC,CP3,2023-03-17,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS GO KENERSON,https://www.liberumratings.com.br/detalhes-ativo/25613,FIDC,BBB,2023-03-17,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS GO KENERSON,https://www.liberumratings.com.br/detalhes-ativo/25613,FIDC,A,2023-03-17,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS GO KENERSON,https://www.liberumratings.com.br/detalhes-ativo/25613,FIDC,CP2,2023-03-17,Confirmação,Negativa,Senior,Curto prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DEL MONTE NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25597,FIDC,BB-,2023-03-16,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DEL MONTE NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25597,FIDC,CP4,2023-03-16,Encerramento,Estável,Mezanino,Curto prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DEL MONTE NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25597,FIDC,BB-,2023-03-16,Encerramento,Estável,Mezanino,Longo prazo
@@ -12758,93 +12788,80 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25570,FIDC,BB-,2023-03-17,Confirmação,Negativa,Mezanino,Longo prazo
 2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25570,FIDC,BB-,2023-03-17,Confirmação,Negativa,Mezanino,Longo prazo
 2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25570,FIDC,CP4,2023-03-17,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,B,2023-03-17,Rebaixamento,Negativa,Mezanino,Longo prazo
-2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,CP5,2023-03-17,Rebaixamento,Negativa,Mezanino,Curto prazo
-2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,BB,2023-03-17,Rebaixamento,Negativa,Senior,Longo prazo
-2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,CP4,2023-03-17,Rebaixamento,Negativa,Senior,Curto prazo
-2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,CCC,2023-03-17,Rebaixamento,Negativa,Subordinada,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS GO KENERSON,https://www.liberumratings.com.br/detalhes-ativo/25613,FIDC,CP3,2023-03-17,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS GO KENERSON,https://www.liberumratings.com.br/detalhes-ativo/25613,FIDC,BBB,2023-03-17,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS GO KENERSON,https://www.liberumratings.com.br/detalhes-ativo/25613,FIDC,A,2023-03-17,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS GO KENERSON,https://www.liberumratings.com.br/detalhes-ativo/25613,FIDC,CP2,2023-03-17,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS ASAAS,https://www.liberumratings.com.br/detalhes-ativo/25635,FIDC,CCC,2023-03-16,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO EMPIRICA GOAL RJ,https://www.liberumratings.com.br/detalhes-ativo/25514,FIDC,BB-,2023-03-17,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO EMPIRICA GOAL RJ,https://www.liberumratings.com.br/detalhes-ativo/25514,FIDC,CP4,2023-03-17,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO EMPIRICA GOAL RJ,https://www.liberumratings.com.br/detalhes-ativo/25514,FIDC,CP3,2023-03-17,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO EMPIRICA GOAL RJ,https://www.liberumratings.com.br/detalhes-ativo/25514,FIDC,BBB+,2023-03-17,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO EMPIRICA GOAL RJ,https://www.liberumratings.com.br/detalhes-ativo/25514,FIDC,B,2023-03-17,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,OPERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25618,FIDC,BBB-,2023-03-15,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,OPERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25618,FIDC,CP3,2023-03-15,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,OPERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25618,FIDC,A-,2023-03-15,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,OPERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25618,FIDC,CP2,2023-03-15,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,OPERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25618,FIDC,B,2023-03-15,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,FATORI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25636,FIDC,B,2023-03-15,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,ATLANTIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25631,FIDC,B,2023-03-15,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,ATLANTIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25631,FIDC,CP3,2023-03-15,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,ATLANTIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25631,FIDC,BBB-,2023-03-15,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,B,2023-03-17,Rebaixamento,Negativa,Mezanino,Longo prazo
-2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,CP5,2023-03-17,Rebaixamento,Negativa,Mezanino,Curto prazo
-2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,BB,2023-03-17,Rebaixamento,Negativa,Senior,Longo prazo
-2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,CP4,2023-03-17,Rebaixamento,Negativa,Senior,Curto prazo
-2026-12-22,WIMO PJ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25637,FIDC,CCC,2023-03-17,Rebaixamento,Negativa,Subordinada,Longo prazo
+2026-12-22,PHD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25626,FIDC,BB,2023-03-15,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,PHD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25626,FIDC,CP4,2023-03-15,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,PHD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25626,FIDC,A-,2023-03-15,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,PHD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25626,FIDC,CP2,2023-03-15,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,C,2023-03-16,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,CP5,2023-03-16,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,B,2023-03-16,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,B,2023-03-16,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,CP5,2023-03-16,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,CC,2023-03-16,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,CP5,2023-03-16,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,CP5,2023-03-16,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO PREMIER CAPITAL,https://www.liberumratings.com.br/detalhes-ativo/25633,FIDC,CC,2023-03-16,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25570,FIDC,CCC,2023-03-17,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25570,FIDC,CP3,2023-03-17,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25570,FIDC,BBB,2023-03-17,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25570,FIDC,BBB,2023-03-17,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25570,FIDC,CP3,2023-03-17,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25570,FIDC,CP4,2023-03-17,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25570,FIDC,BB-,2023-03-17,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25570,FIDC,BB-,2023-03-17,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25570,FIDC,CP4,2023-03-17,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,VIA CAPITAL ARTEMUS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25632,FIDC,A+,2023-03-16,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,VIA CAPITAL ARTEMUS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25632,FIDC,CP2,2023-03-16,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,VIA CAPITAL ARTEMUS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25632,FIDC,CP2,2023-03-16,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,VIA CAPITAL ARTEMUS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25632,FIDC,A+,2023-03-16,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DEL MONTE NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25597,FIDC,BB-,2023-03-16,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DEL MONTE NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25597,FIDC,CP4,2023-03-16,Encerramento,Estável,Mezanino,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DEL MONTE NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25597,FIDC,BB-,2023-03-16,Encerramento,Estável,Mezanino,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DEL MONTE NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25597,FIDC,CP4,2023-03-16,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DEL MONTE NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25597,FIDC,CP3,2023-03-16,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DEL MONTE NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25597,FIDC,BBB-,2023-03-16,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,CONDOCONTA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25628,FIDC,CCC,2023-03-14,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,CONDOCONTA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25628,FIDC,CCC,2023-03-14,Encerramento,Estável,Subordinada,Longo prazo
 2026-12-22,PACIFIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25619,FIDC,BB,2023-03-14,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,PACIFIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25619,FIDC,CP4,2023-03-14,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,PACIFIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25619,FIDC,CCC,2023-03-14,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,CONDOCONTA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25628,FIDC,CCC,2023-03-14,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,CONDOCONTA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25628,FIDC,CCC,2023-03-14,Encerramento,Estável,Subordinada,Longo prazo
-2026-12-22,FATORI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25611,FIDC,A,2023-03-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FATORI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25611,FIDC,CP2,2023-03-13,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,FATORI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25611,FIDC,CP2,2023-03-13,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,FATORI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25611,FIDC,A,2023-03-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,LYSAN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25603,FIDC,B,2023-03-09,Atribuição,Estável,Subordinada,Longo prazo
-2026-12-22,LYSAN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25603,FIDC,CP5,2023-03-09,Atribuição,Estável,Senior,Curto prazo
-2026-12-22,LYSAN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25603,FIDC,B+,2023-03-09,Atribuição,Estável,Senior,Longo prazo
 2026-12-22,Trevys Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25620,FIDC,CP4,2023-03-09,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,Trevys Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25620,FIDC,BB+,2023-03-09,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,Trevys Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25620,FIDC,CP2,2023-03-09,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,Trevys Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25620,FIDC,A-,2023-03-09,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,Trevys Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25620,FIDC,B,2023-03-09,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,BB,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP4,2023-03-10,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CCC,2023-03-10,Confirmação,Negativa,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,BB,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP4,2023-03-10,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CCC,2023-03-10,Confirmação,Negativa,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP4,2023-03-10,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,BB,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CCC,2023-03-10,Confirmação,Negativa,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,BB,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP4,2023-03-10,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CCC,2023-03-10,Confirmação,Negativa,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,BB,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP4,2023-03-10,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CCC,2023-03-10,Confirmação,Negativa,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP4,2023-03-10,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,BB,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,LYSAN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25603,FIDC,B,2023-03-09,Atribuição,Estável,Subordinada,Longo prazo
+2026-12-22,LYSAN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25603,FIDC,CP5,2023-03-09,Atribuição,Estável,Senior,Curto prazo
+2026-12-22,LYSAN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25603,FIDC,B+,2023-03-09,Atribuição,Estável,Senior,Longo prazo
+2026-12-22,FATORI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25611,FIDC,A,2023-03-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FATORI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25611,FIDC,CP2,2023-03-13,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,FATORI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25611,FIDC,CP2,2023-03-13,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,FATORI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25611,FIDC,A,2023-03-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,HT3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25350,FIDC,B,2023-03-10,Atribuição,Estável,Mezanino,Longo prazo
+2026-12-22,HT3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25350,FIDC,B+,2023-03-10,Atribuição,Estável,Senior,Longo prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP3,2023-02-17,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,BBB,2023-02-17,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,BBB,2023-02-17,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,BBB,2023-02-17,Encerramento,Estável,Mezanino,Longo prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP3,2023-02-17,Encerramento,Estável,Mezanino,Curto prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP3,2023-02-17,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,BBB,2023-02-17,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP3,2023-02-17,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP3,2023-02-17,Encerramento,Estável,Mezanino,Curto prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,BBB,2023-02-17,Encerramento,Estável,Mezanino,Longo prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,BBB,2023-02-17,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP3,2023-02-17,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,A,2023-02-17,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP2,2023-02-17,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP2,2023-02-17,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,A,2023-02-17,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP2,2023-02-17,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,A,2023-02-17,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,A,2023-02-17,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP2,2023-02-17,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS IRON CAPITAL - MEUCASHCARD,https://www.liberumratings.com.br/detalhes-ativo/25624,FIDC,B+,2023-03-13,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS IRON CAPITAL - MEUCASHCARD,https://www.liberumratings.com.br/detalhes-ativo/25624,FIDC,BB+,2023-03-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS IRON CAPITAL - MEUCASHCARD,https://www.liberumratings.com.br/detalhes-ativo/25624,FIDC,B,2023-03-13,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS EMPIRICA CREDITAS AUTO,https://www.liberumratings.com.br/detalhes-ativo/25621,FIDC,BBB-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS EMPIRICA CREDITAS AUTO,https://www.liberumratings.com.br/detalhes-ativo/25621,FIDC,CP3,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS EMPIRICA CREDITAS AUTO,https://www.liberumratings.com.br/detalhes-ativo/25621,FIDC,A+,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
@@ -12861,46 +12878,17 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS EMPIRICA CREDITAS AUTO,https://www.liberumratings.com.br/detalhes-ativo/25621,FIDC,CP3,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS EMPIRICA CREDITAS AUTO,https://www.liberumratings.com.br/detalhes-ativo/25621,FIDC,BBB-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS EMPIRICA CREDITAS AUTO,https://www.liberumratings.com.br/detalhes-ativo/25621,FIDC,CP3,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,ABC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25616,FIDC,A-,2023-03-10,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,ABC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25616,FIDC,CP2,2023-03-10,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,ABC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25616,FIDC,CP3,2023-03-10,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,ABC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25616,FIDC,BBB-,2023-03-10,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,STARS BANK FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS LP,https://www.liberumratings.com.br/detalhes-ativo/25622,FIDC,A-,2023-03-10,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,STARS BANK FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS LP,https://www.liberumratings.com.br/detalhes-ativo/25622,FIDC,CP2,2023-03-10,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,STARS BANK FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS LP,https://www.liberumratings.com.br/detalhes-ativo/25622,FIDC,BBB-,2023-03-10,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,STARS BANK FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS LP,https://www.liberumratings.com.br/detalhes-ativo/25622,FIDC,CP3,2023-03-10,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL EMPRESARIAL LP,https://www.liberumratings.com.br/detalhes-ativo/25598,FIDC,AA-,2023-03-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL EMPRESARIAL LP,https://www.liberumratings.com.br/detalhes-ativo/25598,FIDC,CP1,2023-03-13,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS IRON CAPITAL - MEUCASHCARD,https://www.liberumratings.com.br/detalhes-ativo/25624,FIDC,B+,2023-03-13,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS IRON CAPITAL - MEUCASHCARD,https://www.liberumratings.com.br/detalhes-ativo/25624,FIDC,BB+,2023-03-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS IRON CAPITAL - MEUCASHCARD,https://www.liberumratings.com.br/detalhes-ativo/25624,FIDC,B,2023-03-13,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP3,2023-02-17,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,BBB,2023-02-17,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,BBB,2023-02-17,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,BBB,2023-02-17,Encerramento,Estável,Mezanino,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP3,2023-02-17,Encerramento,Estável,Mezanino,Curto prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP3,2023-02-17,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,BBB,2023-02-17,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP3,2023-02-17,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP3,2023-02-17,Encerramento,Estável,Mezanino,Curto prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,BBB,2023-02-17,Encerramento,Estável,Mezanino,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,BBB,2023-02-17,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP3,2023-02-17,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,A,2023-02-17,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP2,2023-02-17,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP2,2023-02-17,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,A,2023-02-17,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP2,2023-02-17,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,A,2023-02-17,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,A,2023-02-17,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,Harpia Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25560,FIDC,CP2,2023-02-17,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,ABC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25616,FIDC,A-,2023-03-10,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,ABC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25616,FIDC,CP2,2023-03-10,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,ABC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25616,FIDC,CP3,2023-03-10,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,ABC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25616,FIDC,BBB-,2023-03-10,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,Adicional FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS Multissetorial  NP,https://www.liberumratings.com.br/detalhes-ativo/25612,FIDC,CCC,2023-03-13,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,Adicional FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS Multissetorial  NP,https://www.liberumratings.com.br/detalhes-ativo/25612,FIDC,CP5,2023-03-13,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,Adicional FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS Multissetorial  NP,https://www.liberumratings.com.br/detalhes-ativo/25612,FIDC,B,2023-03-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS AGORA TELECOM,https://www.liberumratings.com.br/detalhes-ativo/25472,FIDC,CP5,2023-03-13,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS AGORA TELECOM,https://www.liberumratings.com.br/detalhes-ativo/25472,FIDC,B,2023-03-13,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS AGORA TELECOM,https://www.liberumratings.com.br/detalhes-ativo/25472,FIDC,CP4,2023-03-13,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS AGORA TELECOM,https://www.liberumratings.com.br/detalhes-ativo/25472,FIDC,BB+,2023-03-13,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica A55 SAAS,https://www.liberumratings.com.br/detalhes-ativo/25615,FIDC,C,2023-03-13,Rebaixamento,Estável,Senior,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica A55 SAAS,https://www.liberumratings.com.br/detalhes-ativo/25615,FIDC,CP5,2023-03-13,Rebaixamento,Estável,Senior,Curto prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica A55 SAAS,https://www.liberumratings.com.br/detalhes-ativo/25615,FIDC,C,2023-03-13,Rebaixamento,Estável,Subordinada,Longo prazo
@@ -12919,24 +12907,55 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,U.NIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25559,FIDC,CP3,2023-03-13,Rebaixamento,Negativa,Senior,Curto prazo
 2026-12-22,U.NIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25559,FIDC,BBB,2023-03-13,Rebaixamento,Negativa,Senior,Longo prazo
 2026-12-22,U.NIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25559,FIDC,CCC,2023-03-13,Rebaixamento,Negativa,Subordinada,Longo prazo
-2026-12-22,HT3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25350,FIDC,B,2023-03-10,Atribuição,Estável,Mezanino,Longo prazo
-2026-12-22,HT3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25350,FIDC,B+,2023-03-10,Atribuição,Estável,Senior,Longo prazo
-2026-12-22,NOVA CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25608,FIDC,BB,2023-03-09,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,NOVA CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25608,FIDC,CP4,2023-03-09,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,NOVA CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25608,FIDC,CP3,2023-03-09,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,NOVA CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25608,FIDC,BBB+,2023-03-09,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS F500 PLUS,https://www.liberumratings.com.br/detalhes-ativo/25617,FIDC,AAA,2023-03-09,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS F500 PLUS,https://www.liberumratings.com.br/detalhes-ativo/25617,FIDC,AAA,2023-03-09,Encerramento,Estável,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS F500 PLUS,https://www.liberumratings.com.br/detalhes-ativo/25617,FIDC,CP1,2023-03-09,Encerramento,Estável,Senior,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS F500 PLUS,https://www.liberumratings.com.br/detalhes-ativo/25617,FIDC,CP1,2023-03-09,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS AGORA TELECOM,https://www.liberumratings.com.br/detalhes-ativo/25472,FIDC,CP5,2023-03-13,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS AGORA TELECOM,https://www.liberumratings.com.br/detalhes-ativo/25472,FIDC,B,2023-03-13,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS AGORA TELECOM,https://www.liberumratings.com.br/detalhes-ativo/25472,FIDC,CP4,2023-03-13,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS AGORA TELECOM,https://www.liberumratings.com.br/detalhes-ativo/25472,FIDC,BB+,2023-03-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL EMPRESARIAL LP,https://www.liberumratings.com.br/detalhes-ativo/25598,FIDC,AA-,2023-03-13,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISETORIAL EMPRESARIAL LP,https://www.liberumratings.com.br/detalhes-ativo/25598,FIDC,CP1,2023-03-13,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,BB,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP4,2023-03-10,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CCC,2023-03-10,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,BB,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP4,2023-03-10,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CCC,2023-03-10,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP4,2023-03-10,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,BB,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CCC,2023-03-10,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,BB,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP4,2023-03-10,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CCC,2023-03-10,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,BB,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP4,2023-03-10,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CCC,2023-03-10,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP4,2023-03-10,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,BB,2023-03-10,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,CP5,2023-03-10,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25623,FIDC,B-,2023-03-10,Confirmação,Negativa,Mezanino,Longo prazo
 2026-12-22,CITRINO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25609,FIDC,B+,2023-03-09,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,CITRINO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25609,FIDC,CCC,2023-03-09,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,STZ Fornecedores Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25610,FIDC,BBB-,2023-03-08,Encerramento,Estável,Senior,Longo prazo
-2026-12-22,STZ Fornecedores Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25610,FIDC,CP3,2023-03-08,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,STZ Fornecedores Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25610,FIDC,BBB-,2023-03-08,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,STZ Fornecedores Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25610,FIDC,CP3,2023-03-08,Encerramento,Estável,Senior,Curto prazo
-2026-12-22,STZ Fornecedores Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25610,FIDC,BB,2023-03-08,Encerramento,Estável,Subordinada,Longo prazo
-2026-12-22,STZ Fornecedores Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25610,FIDC,BB,2023-03-08,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,VERSATILE FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25594,FIDC,BB+,2023-03-08,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,VERSATILE FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25594,FIDC,BBB,2023-03-08,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,VERSATILE FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25594,FIDC,B,2023-03-08,Confirmação,Estável,Subordinada,Longo prazo
@@ -12949,6 +12968,20 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,C+ VALORA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25604,FIDC,CP3,2023-03-08,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,C+ VALORA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25604,FIDC,A+,2023-03-08,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,C+ VALORA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25604,FIDC,CP2,2023-03-08,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,NOVA CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25608,FIDC,BB,2023-03-09,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,NOVA CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25608,FIDC,CP4,2023-03-09,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,NOVA CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25608,FIDC,CP3,2023-03-09,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,NOVA CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25608,FIDC,BBB+,2023-03-09,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS F500 PLUS,https://www.liberumratings.com.br/detalhes-ativo/25617,FIDC,AAA,2023-03-09,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS F500 PLUS,https://www.liberumratings.com.br/detalhes-ativo/25617,FIDC,AAA,2023-03-09,Encerramento,Estável,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS F500 PLUS,https://www.liberumratings.com.br/detalhes-ativo/25617,FIDC,CP1,2023-03-09,Encerramento,Estável,Senior,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS F500 PLUS,https://www.liberumratings.com.br/detalhes-ativo/25617,FIDC,CP1,2023-03-09,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,STZ Fornecedores Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25610,FIDC,BBB-,2023-03-08,Encerramento,Estável,Senior,Longo prazo
+2026-12-22,STZ Fornecedores Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25610,FIDC,CP3,2023-03-08,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,STZ Fornecedores Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25610,FIDC,BBB-,2023-03-08,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,STZ Fornecedores Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25610,FIDC,CP3,2023-03-08,Encerramento,Estável,Senior,Curto prazo
+2026-12-22,STZ Fornecedores Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25610,FIDC,BB,2023-03-08,Encerramento,Estável,Subordinada,Longo prazo
+2026-12-22,STZ Fornecedores Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25610,FIDC,BB,2023-03-08,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTOS EM DIREITOS CREDITORIOS MULTISETORIAL HOPE LP,https://www.liberumratings.com.br/detalhes-ativo/25520,FIDC,B,2023-03-08,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTOS EM DIREITOS CREDITORIOS MULTISETORIAL HOPE LP,https://www.liberumratings.com.br/detalhes-ativo/25520,FIDC,AA,2023-03-08,Encerramento,Estável,Senior,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTOS EM DIREITOS CREDITORIOS MULTISETORIAL HOPE LP,https://www.liberumratings.com.br/detalhes-ativo/25520,FIDC,AA,2023-03-08,Confirmação,Estável,Senior,Longo prazo
@@ -12962,38 +12995,38 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,FUNDO DE INVESTIMENTOS EM DIREITOS CREDITORIOS MULTISETORIAL HOPE LP,https://www.liberumratings.com.br/detalhes-ativo/25520,FIDC,CP2,2023-03-08,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,FUNDO DE INVESTIMENTOS EM DIREITOS CREDITORIOS MULTISETORIAL HOPE LP,https://www.liberumratings.com.br/detalhes-ativo/25520,FIDC,A+,2023-03-08,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTOS EM DIREITOS CREDITORIOS MULTISETORIAL HOPE LP,https://www.liberumratings.com.br/detalhes-ativo/25520,FIDC,CP2,2023-03-08,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS ZIPDIN I,https://www.liberumratings.com.br/detalhes-ativo/25533,FIDC,A-,2023-03-08,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS ZIPDIN I,https://www.liberumratings.com.br/detalhes-ativo/25533,FIDC,CP2,2023-03-08,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS ZIPDIN I,https://www.liberumratings.com.br/detalhes-ativo/25533,FIDC,CP3,2023-03-08,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS ZIPDIN I,https://www.liberumratings.com.br/detalhes-ativo/25533,FIDC,BBB-,2023-03-08,Confirmação,Negativa,Mezanino,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios  Multissetorial Prévia,https://www.liberumratings.com.br/detalhes-ativo/25562,FIDC,B,2023-03-09,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios  Multissetorial Prévia,https://www.liberumratings.com.br/detalhes-ativo/25562,FIDC,CP3,2023-03-09,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios  Multissetorial Prévia,https://www.liberumratings.com.br/detalhes-ativo/25562,FIDC,BBB+,2023-03-09,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios  Multissetorial Prévia,https://www.liberumratings.com.br/detalhes-ativo/25562,FIDC,A+,2023-03-09,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios  Multissetorial Prévia,https://www.liberumratings.com.br/detalhes-ativo/25562,FIDC,CP2,2023-03-09,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,LEVER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25485,FIDC,B,2023-03-03,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,LEVER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25485,FIDC,BB,2023-03-03,Atribuição,Estável,Senior,Longo prazo
-2026-12-22,WFR FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25534,FIDC,B,2023-03-07,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL MAREAH,https://www.liberumratings.com.br/detalhes-ativo/25495,FIDC,B,2023-03-07,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Capital 5,https://www.liberumratings.com.br/detalhes-ativo/25605,FIDC,BBB-,2023-03-07,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Capital 5,https://www.liberumratings.com.br/detalhes-ativo/25605,FIDC,CP3,2023-03-07,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Capital 5,https://www.liberumratings.com.br/detalhes-ativo/25605,FIDC,CP4,2023-03-07,Atribuição,Estável,Subordinada,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Capital 5,https://www.liberumratings.com.br/detalhes-ativo/25605,FIDC,B,2023-03-07,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Capital 5,https://www.liberumratings.com.br/detalhes-ativo/25605,FIDC,CP5,2023-03-07,Atribuição,Estável,Subordinada,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS ZIPDIN I,https://www.liberumratings.com.br/detalhes-ativo/25533,FIDC,A-,2023-03-08,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS ZIPDIN I,https://www.liberumratings.com.br/detalhes-ativo/25533,FIDC,CP2,2023-03-08,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS ZIPDIN I,https://www.liberumratings.com.br/detalhes-ativo/25533,FIDC,CP3,2023-03-08,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS ZIPDIN I,https://www.liberumratings.com.br/detalhes-ativo/25533,FIDC,BBB-,2023-03-08,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,TECNOMYL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25606,FIDC,CCC,2023-03-08,Encerramento,Estável,Subordinada,Longo prazo
+2026-12-22,TECNOMYL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25606,FIDC,CCC,2023-03-08,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,CONQUEST BRAZIL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25607,FIDC,B,2023-03-08,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,Nautilus - Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25584,FIDC,BB,2023-03-08,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,Nautilus - Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25584,FIDC,A,2023-03-08,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,Nautilus - Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25584,FIDC,CP2,2023-03-08,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,Nautilus - Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25584,FIDC,BBB,2023-03-08,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,Nautilus - Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25584,FIDC,CP3,2023-03-08,Confirmação,Estável,Subordinada,Curto prazo
-2026-12-22,SANTA FÉ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25599,FIDC,C,2023-03-03,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,SANTA FÉ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25599,FIDC,CCC,2023-03-03,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,CONQUEST BRAZIL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25607,FIDC,B,2023-03-08,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,TECNOMYL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25606,FIDC,CCC,2023-03-08,Encerramento,Estável,Subordinada,Longo prazo
-2026-12-22,TECNOMYL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25606,FIDC,CCC,2023-03-08,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,CREDIHOME FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25588,FIDC,CP4,2023-03-02,Confirmação,Estável,Única,Curto prazo
-2026-12-22,CREDIHOME FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25588,FIDC,BB,2023-03-02,Confirmação,Estável,Única,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Capital 5,https://www.liberumratings.com.br/detalhes-ativo/25605,FIDC,BBB-,2023-03-07,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Capital 5,https://www.liberumratings.com.br/detalhes-ativo/25605,FIDC,CP3,2023-03-07,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Capital 5,https://www.liberumratings.com.br/detalhes-ativo/25605,FIDC,CP4,2023-03-07,Atribuição,Estável,Subordinada,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Capital 5,https://www.liberumratings.com.br/detalhes-ativo/25605,FIDC,B,2023-03-07,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Capital 5,https://www.liberumratings.com.br/detalhes-ativo/25605,FIDC,CP5,2023-03-07,Atribuição,Estável,Subordinada,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL MAREAH,https://www.liberumratings.com.br/detalhes-ativo/25495,FIDC,B,2023-03-07,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,WFR FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25534,FIDC,B,2023-03-07,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,CITY FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25586,FIDC,CP5,2023-03-07,Confirmação,Estável,Única,Curto prazo
 2026-12-22,CITY FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25586,FIDC,CCC,2023-03-07,Confirmação,Estável,Única,Longo prazo
+2026-12-22,CREDIHOME FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25588,FIDC,CP4,2023-03-02,Confirmação,Estável,Única,Curto prazo
+2026-12-22,CREDIHOME FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25588,FIDC,BB,2023-03-02,Confirmação,Estável,Única,Longo prazo
+2026-12-22,SANTA FÉ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25599,FIDC,C,2023-03-03,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,SANTA FÉ FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25599,FIDC,CCC,2023-03-03,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,LEVER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25485,FIDC,B,2023-03-03,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,LEVER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25485,FIDC,BB,2023-03-03,Atribuição,Estável,Senior,Longo prazo
 2026-12-22,AUDAX CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25602,FIDC,BBB-,2023-03-07,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,AUDAX CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25602,FIDC,CP3,2023-03-07,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,AUDAX CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25602,FIDC,A-,2023-03-07,Confirmação,Estável,Senior,Longo prazo
@@ -13330,6 +13363,7 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,RAPPICARD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25396,FIDC,C,2023-02-03,Atribuição,Negativa,Mezanino,Longo prazo
 2026-12-22,RAPPICARD FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25396,FIDC,CP5,2023-02-03,Atribuição,Negativa,Mezanino,Curto prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Angá Sabemi Consignados VI,https://www.liberumratings.com.br/detalhes-ativo/25490,FIDC,BB,2023-02-06,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,Starboard Special Situations II Fundo de Investimento em Direitos Creditorios NP,https://www.liberumratings.com.br/detalhes-ativo/25506,FIDC,CCC,2023-02-02,Confirmação,Estável,Única,Longo prazo
 2026-12-22,JC Crédito Premio I FIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25434,FIDC,BB-,2023-02-01,Aumento,Estável,Subordinada,Longo prazo
 2026-12-22,OXSS FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25460,FIDC,CP3,2023-02-02,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,OXSS FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25460,FIDC,BBB-,2023-02-02,Confirmação,Estável,Mezanino,Longo prazo
@@ -13346,7 +13380,18 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,HAMPTON FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25480,FIDC,BBB,2023-01-30,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,HAMPTON FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25480,FIDC,A,2023-01-30,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,HAMPTON FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25480,FIDC,CP2,2023-01-30,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,Starboard Special Situations II Fundo de Investimento em Direitos Creditorios NP,https://www.liberumratings.com.br/detalhes-ativo/25506,FIDC,CCC,2023-02-02,Confirmação,Estável,Única,Longo prazo
+2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,A+,2023-02-01,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,CP2,2023-02-01,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,A+,2023-02-01,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,CP2,2023-02-01,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,BBB-,2023-02-01,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,CP3,2023-02-01,Confirmação,Estável,Subordinada,Curto prazo
+2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,CP3,2023-02-01,Confirmação,Estável,Subordinada,Curto prazo
+2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,BBB-,2023-02-01,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,MULTI RECEBÍVEIS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25476,FIDC,CP3,2023-02-01,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,MULTI RECEBÍVEIS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25476,FIDC,BBB-,2023-02-01,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,MULTI RECEBÍVEIS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25476,FIDC,A,2023-02-01,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,MULTI RECEBÍVEIS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25476,FIDC,CP2,2023-02-01,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,CONSIGA MAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25481,FIDC,B+,2023-01-31,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,CONSIGA MAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25481,FIDC,CP2,2023-01-31,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,CONSIGA MAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25481,FIDC,A+,2023-01-31,Confirmação,Estável,Senior,Longo prazo
@@ -13362,63 +13407,54 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,CONSIGA MAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25481,FIDC,BBB+,2023-01-31,Atribuição,Estável,Mezanino,Longo prazo
 2026-12-22,CONSIGA MAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25481,FIDC,CP2,2023-01-31,Atribuição,Estável,Senior,Curto prazo
 2026-12-22,CONSIGA MAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25481,FIDC,A+,2023-01-31,Atribuição,Estável,Senior,Longo prazo
-2026-12-22,RIDOLFINVEST 2 FIDC-NP,https://www.liberumratings.com.br/detalhes-ativo/25455,FIDC,BBB+,2023-02-01,Atribuição,Estável,Senior,Longo prazo
-2026-12-22,RIDOLFINVEST 2 FIDC-NP,https://www.liberumratings.com.br/detalhes-ativo/25455,FIDC,CP3,2023-02-01,Atribuição,Estável,Senior,Curto prazo
-2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,A+,2023-02-01,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,CP2,2023-02-01,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,A+,2023-02-01,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,CP2,2023-02-01,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,BBB-,2023-02-01,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,CP3,2023-02-01,Confirmação,Estável,Subordinada,Curto prazo
-2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,CP3,2023-02-01,Confirmação,Estável,Subordinada,Curto prazo
-2026-12-22,MULTI RECEBIVEIS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25482,FIDC,BBB-,2023-02-01,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,MULTI RECEBÍVEIS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25476,FIDC,CP3,2023-02-01,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,MULTI RECEBÍVEIS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25476,FIDC,BBB-,2023-02-01,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,MULTI RECEBÍVEIS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25476,FIDC,A,2023-02-01,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,MULTI RECEBÍVEIS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25476,FIDC,CP2,2023-02-01,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS FRADINHO,https://www.liberumratings.com.br/detalhes-ativo/25451,FIDC,BB,2023-01-31,Atribuição,Estável,Senior,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS FRADINHO,https://www.liberumratings.com.br/detalhes-ativo/25451,FIDC,B,2023-01-31,Atribuição,Estável,Subordinada,Longo prazo
 2026-12-22,C&J FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25467,FIDC,B,2023-01-31,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,W CAPITAL I - FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25499,FIDC,CCC,2023-02-01,Confirmação,Estável,Única,Longo prazo
+2026-12-22,RIDOLFINVEST 2 FIDC-NP,https://www.liberumratings.com.br/detalhes-ativo/25455,FIDC,BBB+,2023-02-01,Atribuição,Estável,Senior,Longo prazo
+2026-12-22,RIDOLFINVEST 2 FIDC-NP,https://www.liberumratings.com.br/detalhes-ativo/25455,FIDC,CP3,2023-02-01,Atribuição,Estável,Senior,Curto prazo
 2026-12-22,GVN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25493,FIDC,BB,2023-01-30,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,GVN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25493,FIDC,A+,2023-01-30,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,W CAPITAL I - FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25499,FIDC,CCC,2023-02-01,Confirmação,Estável,Única,Longo prazo
 2026-12-22,FOUR EVEN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25494,FIDC,C,2023-01-31,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,FOUR EVEN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25494,FIDC,C,2023-01-31,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,FOUR EVEN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25494,FIDC,CP5,2023-01-31,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,FOUR EVEN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25494,FIDC,CCC,2023-01-31,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,FOUR EVEN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25494,FIDC,CC,2023-01-31,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,FOUR EVEN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25494,FIDC,CC,2023-01-31,Atribuição,Estável,Mezanino,Longo prazo
-2026-12-22,Centrum Fundo de Investimento em Direitos Creditórios NP,https://www.liberumratings.com.br/detalhes-ativo/25473,FIDC,B,2023-01-27,Confirmação,Estável,Única,Longo prazo
-2026-12-22,Centrum Fundo de Investimento em Direitos Creditórios NP,https://www.liberumratings.com.br/detalhes-ativo/25473,FIDC,CP5,2023-01-27,Confirmação,Estável,Única,Curto prazo
-2026-12-22,AGROLEND II FIAGRO - FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25432,FIDC,BB+,2023-01-26,Confirmação,Positiva,Senior,Longo prazo
-2026-12-22,AGROLEND II FIAGRO - FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25432,FIDC,CP4,2023-01-26,Confirmação,Positiva,Senior,Curto prazo
-2026-12-22,VIOLIN 8432 CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25409,FIDC,C,2023-01-27,Confirmação,Estável,Única,Longo prazo
-2026-12-22,VIOLIN 8432 CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25409,FIDC,CP5,2023-01-27,Confirmação,Estável,Única,Curto prazo
+2026-12-22,AGROLEND I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25487,FIDC,CP4,2023-01-27,Encerramento,Estável,Senior,Curto prazo
+2026-12-22,AGROLEND I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25487,FIDC,BB,2023-01-27,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,AGROLEND I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25487,FIDC,BB,2023-01-27,Encerramento,Estável,Senior,Longo prazo
+2026-12-22,AGROLEND I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25487,FIDC,CP4,2023-01-27,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,VENTURA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25475,FIDC,CP4,2023-01-27,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,VENTURA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25475,FIDC,BB,2023-01-27,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,VENTURA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25475,FIDC,BBB,2023-01-27,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,VENTURA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25475,FIDC,CP3,2023-01-27,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,VENTURA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25475,FIDC,B,2023-01-27,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,VIOLIN 8432 CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25409,FIDC,C,2023-01-27,Confirmação,Estável,Única,Longo prazo
+2026-12-22,VIOLIN 8432 CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25409,FIDC,CP5,2023-01-27,Confirmação,Estável,Única,Curto prazo
+2026-12-22,MACCABI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25488,FIDC,B,2023-01-27,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,GARANTIA BANCO FIDC MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25469,FIDC,CCC,2023-01-27,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,Centrum Fundo de Investimento em Direitos Creditórios NP,https://www.liberumratings.com.br/detalhes-ativo/25473,FIDC,B,2023-01-27,Confirmação,Estável,Única,Longo prazo
+2026-12-22,Centrum Fundo de Investimento em Direitos Creditórios NP,https://www.liberumratings.com.br/detalhes-ativo/25473,FIDC,CP5,2023-01-27,Confirmação,Estável,Única,Curto prazo
+2026-12-22,AGROLEND II FIAGRO - FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25432,FIDC,BB+,2023-01-26,Confirmação,Positiva,Senior,Longo prazo
+2026-12-22,AGROLEND II FIAGRO - FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25432,FIDC,CP4,2023-01-26,Confirmação,Positiva,Senior,Curto prazo
 2026-12-22,BARCELONA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25471,FIDC,BB+,2023-01-27,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,BARCELONA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25471,FIDC,CP4,2023-01-27,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,BARCELONA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25471,FIDC,A-,2023-01-27,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,BARCELONA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25471,FIDC,CP2,2023-01-27,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,BARCELONA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25471,FIDC,B,2023-01-27,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,GARANTIA BANCO FIDC MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25469,FIDC,CCC,2023-01-27,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,AGROLEND I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25487,FIDC,CP4,2023-01-27,Encerramento,Estável,Senior,Curto prazo
-2026-12-22,AGROLEND I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25487,FIDC,BB,2023-01-27,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,AGROLEND I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25487,FIDC,BB,2023-01-27,Encerramento,Estável,Senior,Longo prazo
-2026-12-22,AGROLEND I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25487,FIDC,CP4,2023-01-27,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,MACCABI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25488,FIDC,B,2023-01-27,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Kovi I,https://www.liberumratings.com.br/detalhes-ativo/25486,FIDC,CP3,2023-01-26,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Kovi I,https://www.liberumratings.com.br/detalhes-ativo/25486,FIDC,BBB,2023-01-26,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Kovi I,https://www.liberumratings.com.br/detalhes-ativo/25486,FIDC,CP3,2023-01-26,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Kovi I,https://www.liberumratings.com.br/detalhes-ativo/25486,FIDC,BBB,2023-01-26,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS JGM LP,https://www.liberumratings.com.br/detalhes-ativo/25461,FIDC,A-,2023-01-24,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS JGM LP,https://www.liberumratings.com.br/detalhes-ativo/25461,FIDC,CP2,2023-01-24,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS JGM LP,https://www.liberumratings.com.br/detalhes-ativo/25461,FIDC,B,2023-01-24,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS JGM LP,https://www.liberumratings.com.br/detalhes-ativo/25461,FIDC,BB+,2023-01-24,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS JGM LP,https://www.liberumratings.com.br/detalhes-ativo/25461,FIDC,CP4,2023-01-24,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Kovi I,https://www.liberumratings.com.br/detalhes-ativo/25486,FIDC,CP3,2023-01-26,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Kovi I,https://www.liberumratings.com.br/detalhes-ativo/25486,FIDC,BBB,2023-01-26,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Kovi I,https://www.liberumratings.com.br/detalhes-ativo/25486,FIDC,CP3,2023-01-26,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Kovi I,https://www.liberumratings.com.br/detalhes-ativo/25486,FIDC,BBB,2023-01-26,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,TERRA NOVA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25474,FIDC,B,2023-01-26,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS SABIA CREDIT,https://www.liberumratings.com.br/detalhes-ativo/25484,FIDC,A-,2023-01-26,Atribuição,Estável,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS SABIA CREDIT,https://www.liberumratings.com.br/detalhes-ativo/25484,FIDC,CP2,2023-01-26,Atribuição,Estável,Senior,Curto prazo
 2026-12-22,VALYOS Fundo de Investimentos Em Direitos Creditorios Imobiliarios,https://www.liberumratings.com.br/detalhes-ativo/25464,FIDC,B+,2023-01-26,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,VALYOS Fundo de Investimentos Em Direitos Creditorios Imobiliarios,https://www.liberumratings.com.br/detalhes-ativo/25464,FIDC,CP5,2023-01-26,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,VALYOS Fundo de Investimentos Em Direitos Creditorios Imobiliarios,https://www.liberumratings.com.br/detalhes-ativo/25464,FIDC,CP4,2023-01-26,Confirmação,Estável,Senior,Curto prazo
@@ -13428,10 +13464,12 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,VALYOS Fundo de Investimentos Em Direitos Creditorios Imobiliarios,https://www.liberumratings.com.br/detalhes-ativo/25464,FIDC,CP4,2023-01-26,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,VALYOS Fundo de Investimentos Em Direitos Creditorios Imobiliarios,https://www.liberumratings.com.br/detalhes-ativo/25464,FIDC,CP4,2023-01-26,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,VALYOS Fundo de Investimentos Em Direitos Creditorios Imobiliarios,https://www.liberumratings.com.br/detalhes-ativo/25464,FIDC,BB,2023-01-26,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS SABIA CREDIT,https://www.liberumratings.com.br/detalhes-ativo/25484,FIDC,A-,2023-01-26,Atribuição,Estável,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS SABIA CREDIT,https://www.liberumratings.com.br/detalhes-ativo/25484,FIDC,CP2,2023-01-26,Atribuição,Estável,Senior,Curto prazo
-2026-12-22,TERRA NOVA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25474,FIDC,B,2023-01-26,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,ASPEN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25456,FIDC,C,2023-01-24,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,SIGMA CREDIT FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25463,FIDC,CP3,2023-01-23,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,SIGMA CREDIT FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25463,FIDC,BBB,2023-01-23,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,SIGMA CREDIT FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25463,FIDC,CP2,2023-01-23,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,SIGMA CREDIT FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25463,FIDC,A,2023-01-23,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,SIGMA CREDIT FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25468,FIDC,CCC,2023-01-23,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,ALGARVE MEDITERRÂNEO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25465,FIDC,C,2023-01-23,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,ALGARVE MEDITERRÂNEO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25465,FIDC,C,2023-01-23,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,ESTÍMULO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25452,FIDC,CP4,2023-01-23,Confirmação,Estável,Senior,Curto prazo
@@ -13442,18 +13480,13 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,ESTÍMULO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25452,FIDC,BB+,2023-01-23,Atribuição,Estável,Senior,Longo prazo
 2026-12-22,ESTÍMULO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25452,FIDC,B,2023-01-23,Atribuição,Estável,Subordinada,Longo prazo
 2026-12-22,SÃO CRISTÓVÃO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25457,FIDC,CCC,2023-01-23,Confirmação,Estável,Única,Longo prazo
-2026-12-22,SIGMA CREDIT FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25463,FIDC,CP3,2023-01-23,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,SIGMA CREDIT FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25463,FIDC,BBB,2023-01-23,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,SIGMA CREDIT FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25463,FIDC,CP2,2023-01-23,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,SIGMA CREDIT FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25463,FIDC,A,2023-01-23,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,SIGMA CREDIT FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25468,FIDC,CCC,2023-01-23,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,CANAL 87 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25462,FIDC,C,2023-01-19,Confirmação,Estável,Única,Longo prazo
-2026-12-22,DIP FINANCING 11 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25448,FIDC,B,2023-01-18,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,Acreditar Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25386,FIDC,BBB-,2023-01-18,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,Acreditar Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25386,FIDC,CP3,2023-01-18,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,Acreditar Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25386,FIDC,CP2,2023-01-18,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,Acreditar Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25386,FIDC,A,2023-01-18,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,Acreditar Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25386,FIDC,B,2023-01-18,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,DIP FINANCING 11 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25448,FIDC,B,2023-01-18,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,CANAL 86 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25459,FIDC,C,2023-01-19,Confirmação,Estável,Única,Longo prazo
 2026-12-22,CANAL 87 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NÃO PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25462,FIDC,C,2023-01-19,Confirmação,Estável,Única,Longo prazo
 2026-12-22,LINK BANK FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO PADRONIZADOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25439,FIDC,B,2023-01-18,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,GFM FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTICREDITO,https://www.liberumratings.com.br/detalhes-ativo/25416,FIDC,CP3,2023-01-19,Confirmação,Estável,Mezanino,Curto prazo
@@ -13554,28 +13587,15 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,MALMO FICFIDC-NP,https://www.liberumratings.com.br/detalhes-ativo/25437,FIDC,CCC,2023-01-16,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,MALMO FICFIDC-NP,https://www.liberumratings.com.br/detalhes-ativo/25437,FIDC,CP5,2023-01-16,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,MALMO FICFIDC-NP,https://www.liberumratings.com.br/detalhes-ativo/25437,FIDC,CCC,2023-01-16,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,JC BG FICFIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25420,FIDC,CP5,2023-01-13,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,JC BG FICFIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25420,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,JC BG FICFIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25420,FIDC,CCC,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,PORTLAND CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25421,FIDC,C,2023-01-13,Confirmação,Estável,Única,Longo prazo
-2026-12-22,JC Créditos Judiciais Fundo de Investimento em Direitos Creditórios Não-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25422,FIDC,CCC,2023-01-13,Confirmação,Estável,Única,Longo prazo
-2026-12-22,JC Créditos Judiciais Fundo de Investimento em Direitos Creditórios Não-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25422,FIDC,CP5,2023-01-13,Confirmação,Estável,Única,Curto prazo
-2026-12-22,SG IV Local Fundo de Investimento em Cotas de Fundo de Investimento em Direitos Creditório - Não Padronizado,https://www.liberumratings.com.br/detalhes-ativo/25423,FIDC,CP5,2023-01-13,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,SG IV Local Fundo de Investimento em Cotas de Fundo de Investimento em Direitos Creditório - Não Padronizado,https://www.liberumratings.com.br/detalhes-ativo/25423,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,SG IV Local Fundo de Investimento em Cotas de Fundo de Investimento em Direitos Creditório - Não Padronizado,https://www.liberumratings.com.br/detalhes-ativo/25423,FIDC,CCC,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,AGHI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25424,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,AGHI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25424,FIDC,C,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,NEB FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25425,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,NEB FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25425,FIDC,C,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,NEB FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25425,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,UA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25426,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,UA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25426,FIDC,C,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,SG II A Fundo De Investimento Em Cotas De Fundos De Investimento Em Direitos Creditorios Nao-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25428,FIDC,CP5,2023-01-13,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,SG II A Fundo De Investimento Em Cotas De Fundos De Investimento Em Direitos Creditorios Nao-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25428,FIDC,CCC,2023-01-13,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,SG II A Fundo De Investimento Em Cotas De Fundos De Investimento Em Direitos Creditorios Nao-Padronizados,https://www.liberumratings.com.br/detalhes-ativo/25428,FIDC,CCC,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,C3E CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25436,FIDC,CCC,2023-01-16,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,C3E CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25436,FIDC,CP5,2023-01-16,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,C3E CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25436,FIDC,C,2023-01-16,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,MULTI INFRA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25395,FIDC,CC,2023-01-13,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,LIBRA II NP FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25407,FIDC,B,2023-01-12,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,LIBRA II NP FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25407,FIDC,CP2,2023-01-12,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,LIBRA II NP FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25407,FIDC,A,2023-01-12,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,LIBRA II NP FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25407,FIDC,CP2,2023-01-12,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,LIBRA II NP FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25407,FIDC,A,2023-01-12,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,LIBRA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25406,FIDC,B+,2023-01-12,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,LIBRA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25406,FIDC,CP1,2023-01-12,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,LIBRA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25406,FIDC,AA,2023-01-12,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,JC SILOS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25398,FIDC,C,2023-01-11,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,JC SILOS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25398,FIDC,CCC,2023-01-11,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,JC SILOS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADO,https://www.liberumratings.com.br/detalhes-ativo/25398,FIDC,CC,2023-01-11,Confirmação,Estável,Mezanino,Longo prazo
@@ -13583,63 +13603,73 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,Sifra Plus Multissegmento Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25400,FIDC,BBB,2023-01-11,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,Sifra Plus Multissegmento Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25400,FIDC,CP2,2023-01-11,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,Sifra Plus Multissegmento Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25400,FIDC,A+,2023-01-11,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,JC Diversificado VI Fundo de Investimento em Direitos Creditorios Não-Padronizado,https://www.liberumratings.com.br/detalhes-ativo/25413,FIDC,CCC,2023-01-12,Confirmação,Estável,Única,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CCC,2023-01-06,Confirmação,Negativa,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,BB,2023-01-06,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP4,2023-01-06,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CCC,2023-01-06,Confirmação,Negativa,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,BB,2023-01-06,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP4,2023-01-06,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CCC,2023-01-06,Confirmação,Negativa,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP4,2023-01-06,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,BB,2023-01-06,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CCC,2023-01-06,Confirmação,Negativa,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,BB,2023-01-06,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP4,2023-01-06,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CCC,2023-01-06,Confirmação,Negativa,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,BB,2023-01-06,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP4,2023-01-06,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CCC,2023-01-06,Confirmação,Negativa,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP4,2023-01-06,Confirmação,Negativa,Senior,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,BB,2023-01-06,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B-,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B-,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B-,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B-,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B-,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B-,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Multiplike Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25385,FIDC,CP3,2023-01-03,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,Multiplike Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25385,FIDC,BBB,2023-01-03,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,Multiplike Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25385,FIDC,CP2,2023-01-03,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,Multiplike Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25385,FIDC,A+,2023-01-03,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,Multiplike Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25385,FIDC,B,2023-01-03,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,SG III Fundo de Investimento em Cotas de Fundo de Investimento em Direitos Creditório - NP,https://www.liberumratings.com.br/detalhes-ativo/25412,FIDC,CCC,2023-01-16,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,SG III Fundo de Investimento em Cotas de Fundo de Investimento em Direitos Creditório - NP,https://www.liberumratings.com.br/detalhes-ativo/25412,FIDC,CP5,2023-01-16,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,JC 4870 VI FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO PADRONIZADOS FIDC-NP,https://www.liberumratings.com.br/detalhes-ativo/25402,FIDC,CCC,2023-01-10,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,SAN PRECA FEDERAL I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25401,FIDC,CCC,2023-01-10,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,SAN PRECA FEDERAL I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25401,FIDC,C,2023-01-10,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,JC 4870 V FIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25399,FIDC,CCC,2023-01-10,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,JC Diversificado III Fundo de Investimento em DireitosS Creditorios Não-Padronizado,https://www.liberumratings.com.br/detalhes-ativo/25397,FIDC,CCC,2023-01-10,Confirmação,Estável,Única,Longo prazo
+2026-12-22,ESMERALDA FIDC,https://www.liberumratings.com.br/detalhes-ativo/25371,FIDC,CCC,2023-01-09,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,ESMERALDA FIDC,https://www.liberumratings.com.br/detalhes-ativo/25371,FIDC,CP5,2023-01-09,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,LGX FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25389,FIDC,B+,2023-01-10,Atribuição,Estável,Mezanino,Longo prazo
+2026-12-22,LGX FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25389,FIDC,BB,2023-01-10,Atribuição,Estável,Senior,Longo prazo
 2026-12-22,REZIM FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25387,FIDC,A-,2023-01-03,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,VALORTEC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25390,FIDC,B,2023-01-05,Atribuição,Estável,Subordinada,Longo prazo
 2026-12-22,GUARDIAN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25392,FIDC,BB-,2023-01-06,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,GUARDIAN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25392,FIDC,CP4,2023-01-06,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,GUARDIAN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25392,FIDC,CP3,2023-01-06,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,GUARDIAN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25392,FIDC,BBB-,2023-01-06,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,GUARDIAN FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25392,FIDC,B,2023-01-06,Atribuição,Estável,Subordinada,Longo prazo
-2026-12-22,NXC CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25380,FIDC,CCC,2022-12-29,Atribuição,Estável,Subordinada,Longo prazo
+2026-12-22,VALORTEC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25390,FIDC,B,2023-01-05,Atribuição,Estável,Subordinada,Longo prazo
+2026-12-22,Multiplike Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25385,FIDC,CP3,2023-01-03,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,Multiplike Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25385,FIDC,BBB,2023-01-03,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,Multiplike Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25385,FIDC,CP2,2023-01-03,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,Multiplike Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25385,FIDC,A+,2023-01-03,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,Multiplike Fundo de Investimento em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25385,FIDC,B,2023-01-03,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CCC,2023-01-06,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,BB,2023-01-06,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP4,2023-01-06,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CCC,2023-01-06,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,BB,2023-01-06,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP4,2023-01-06,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CCC,2023-01-06,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP4,2023-01-06,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,BB,2023-01-06,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CCC,2023-01-06,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,BB,2023-01-06,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP4,2023-01-06,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CCC,2023-01-06,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,BB,2023-01-06,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP4,2023-01-06,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CCC,2023-01-06,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP4,2023-01-06,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,BB,2023-01-06,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B-,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B-,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B-,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B-,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B-,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,CP5,2023-01-06,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Premier Capital,https://www.liberumratings.com.br/detalhes-ativo/25391,FIDC,B-,2023-01-06,Confirmação,Negativa,Mezanino,Longo prazo
 2026-12-22,LB FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25384,FIDC,CCC,2022-12-29,Atribuição,Estável,Subordinada,Longo prazo
+2026-12-22,NXC CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25380,FIDC,CCC,2022-12-29,Atribuição,Estável,Subordinada,Longo prazo
 2026-12-22,FIDC BPD CONSIGNADO,https://www.liberumratings.com.br/detalhes-ativo/25361,FIDC,CCC,2022-12-29,Atribuição,Estável,Subordinada,Longo prazo
 2026-12-22,QUARTER PRECATÓRIOS FIDC NP,https://www.liberumratings.com.br/detalhes-ativo/25383,FIDC,CCC,2022-12-28,Atribuição,Estável,Subordinada,Longo prazo
 2026-12-22,FOUR EVEN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25377,FIDC,C,2022-12-27,Confirmação,Estável,Subordinada,Longo prazo
@@ -13649,14 +13679,22 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,FOUR EVEN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25377,FIDC,CC,2022-12-27,Confirmação,Estável,Mezanino,Longo prazo
 2026-12-22,PODIUM SENIOR FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25381,FIDC,A,2022-12-26,Confirmação,Estável,Única,Longo prazo
 2026-12-22,PODIUM SENIOR FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25381,FIDC,CP2,2022-12-26,Confirmação,Estável,Única,Curto prazo
+2026-12-22,W CAPITAL I - FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25376,FIDC,CCC,2022-12-22,Atribuição,Estável,Única,Longo prazo
 2026-12-22,PODIUM MEZANINO FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25379,FIDC,BB+,2022-12-26,Confirmação,Estável,Única,Longo prazo
 2026-12-22,PODIUM MEZANINO FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25379,FIDC,CP4,2022-12-26,Confirmação,Estável,Única,Curto prazo
-2026-12-22,W CAPITAL I - FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25376,FIDC,CCC,2022-12-22,Atribuição,Estável,Única,Longo prazo
+2026-12-22,ATLANTIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25374,FIDC,B,2022-12-21,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,ATLANTIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25374,FIDC,CP3,2022-12-21,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,ATLANTIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25374,FIDC,BBB-,2022-12-21,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,SOLIS CONSIGNADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25373,FIDC,A,2022-12-22,Confirmação,Negativa,Senior,Longo prazo
 2026-12-22,SOLIS CONSIGNADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25373,FIDC,CP2,2022-12-22,Encerramento,Negativa,Senior,Curto prazo
 2026-12-22,SOLIS CONSIGNADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25373,FIDC,A,2022-12-22,Encerramento,Negativa,Senior,Longo prazo
 2026-12-22,SOLIS CONSIGNADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25373,FIDC,CP2,2022-12-22,Confirmação,Negativa,Senior,Curto prazo
 2026-12-22,SOLIS CONSIGNADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS,https://www.liberumratings.com.br/detalhes-ativo/25373,FIDC,BB,2022-12-22,Confirmação,Negativa,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimentos em Direitos Creditórios Premium Solis,https://www.liberumratings.com.br/detalhes-ativo/25375,FIDC,B,2022-12-22,Encerramento,Estável,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimentos em Direitos Creditórios Premium Solis,https://www.liberumratings.com.br/detalhes-ativo/25375,FIDC,CP3,2022-12-22,Encerramento,Estável,Mezanino,Curto prazo
+2026-12-22,Fundo de Investimentos em Direitos Creditórios Premium Solis,https://www.liberumratings.com.br/detalhes-ativo/25375,FIDC,BBB-,2022-12-22,Encerramento,Estável,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimentos em Direitos Creditórios Premium Solis,https://www.liberumratings.com.br/detalhes-ativo/25375,FIDC,BBB-,2022-12-22,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,Fundo de Investimentos em Direitos Creditórios Premium Solis,https://www.liberumratings.com.br/detalhes-ativo/25375,FIDC,CP3,2022-12-22,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25372,FIDC,CCC,2022-12-22,Confirmação,Negativa,Subordinada,Longo prazo
 2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25372,FIDC,BBB,2022-12-22,Encerramento,Negativa,Senior,Longo prazo
 2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25372,FIDC,CP3,2022-12-22,Encerramento,Negativa,Senior,Curto prazo
@@ -13670,14 +13708,6 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25372,FIDC,BB-,2022-12-22,Confirmação,Negativa,Mezanino,Longo prazo
 2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25372,FIDC,CP4,2022-12-22,Confirmação,Negativa,Mezanino,Curto prazo
 2026-12-22,Credit Brasil Fundo de Investimento em Direitos Creditórios Multissetorial Master,https://www.liberumratings.com.br/detalhes-ativo/25372,FIDC,BB-,2022-12-22,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimentos em Direitos Creditórios Premium Solis,https://www.liberumratings.com.br/detalhes-ativo/25375,FIDC,B,2022-12-22,Encerramento,Estável,Subordinada,Longo prazo
-2026-12-22,Fundo de Investimentos em Direitos Creditórios Premium Solis,https://www.liberumratings.com.br/detalhes-ativo/25375,FIDC,CP3,2022-12-22,Encerramento,Estável,Mezanino,Curto prazo
-2026-12-22,Fundo de Investimentos em Direitos Creditórios Premium Solis,https://www.liberumratings.com.br/detalhes-ativo/25375,FIDC,BBB-,2022-12-22,Encerramento,Estável,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimentos em Direitos Creditórios Premium Solis,https://www.liberumratings.com.br/detalhes-ativo/25375,FIDC,BBB-,2022-12-22,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,Fundo de Investimentos em Direitos Creditórios Premium Solis,https://www.liberumratings.com.br/detalhes-ativo/25375,FIDC,CP3,2022-12-22,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,ATLANTIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25374,FIDC,B,2022-12-21,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,ATLANTIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25374,FIDC,CP3,2022-12-21,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,ATLANTIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL,https://www.liberumratings.com.br/detalhes-ativo/25374,FIDC,BBB-,2022-12-21,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Recarga Virtual,https://www.liberumratings.com.br/detalhes-ativo/25364,FIDC,BBB,2022-12-21,Encerramento,Estável,Senior,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Recarga Virtual,https://www.liberumratings.com.br/detalhes-ativo/25364,FIDC,CP3,2022-12-21,Encerramento,Estável,Senior,Curto prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Recarga Virtual,https://www.liberumratings.com.br/detalhes-ativo/25364,FIDC,CP3,2022-12-21,Confirmação,Estável,Senior,Curto prazo
@@ -13690,52 +13720,7 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Recarga Virtual,https://www.liberumratings.com.br/detalhes-ativo/25364,FIDC,CP3,2022-12-21,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Recarga Virtual,https://www.liberumratings.com.br/detalhes-ativo/25364,FIDC,BBB,2022-12-21,Atribuição,Estável,Senior,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Empírica Recarga Virtual,https://www.liberumratings.com.br/detalhes-ativo/25364,FIDC,CP3,2022-12-21,Atribuição,Estável,Senior,Curto prazo
-2026-12-22,Fundo de Investimento Em Direitos Creditorios Não Padronizados Empírica Oportuna Precatórios Federais,https://www.liberumratings.com.br/detalhes-ativo/25367,FIDC,A,2022-12-20,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,Fundo de Investimento Em Direitos Creditorios Não Padronizados Empírica Oportuna Precatórios Federais,https://www.liberumratings.com.br/detalhes-ativo/25367,FIDC,A,2022-12-20,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,Fundo de Investimento Em Direitos Creditorios Não Padronizados Empírica Oportuna Precatórios Federais,https://www.liberumratings.com.br/detalhes-ativo/25367,FIDC,BBB+,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento Em Direitos Creditorios Não Padronizados Empírica Oportuna Precatórios Federais,https://www.liberumratings.com.br/detalhes-ativo/25367,FIDC,BBB+,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento Em Direitos Creditorios Não Padronizados Empírica Oportuna Precatórios Federais,https://www.liberumratings.com.br/detalhes-ativo/25367,FIDC,BB,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,Fundo de Investimento Em Direitos Creditorios Não Padronizados Empírica Oportuna Precatórios Federais,https://www.liberumratings.com.br/detalhes-ativo/25367,FIDC,BB,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,B,2022-12-20,Confirmação,Estável,Subordinada,Longo prazo
-2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,BBB+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,CP3,2022-12-20,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,CP3,2022-12-20,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,BBB+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,BBB,2022-12-20,Confirmação,Negativa,Mezanino,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,CP3,2022-12-20,Confirmação,Negativa,Mezanino,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,CP3,2022-12-20,Encerramento,Negativa,Mezanino,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,BBB,2022-12-20,Encerramento,Negativa,Mezanino,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,A,2022-12-20,Confirmação,Negativa,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,A,2022-12-20,Encerramento,Negativa,Senior,Longo prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,CP2,2022-12-20,Encerramento,Negativa,Senior,Curto prazo
-2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,CP2,2022-12-20,Confirmação,Negativa,Senior,Curto prazo
 2026-12-22,SPS ALGARVE DELTA CRÉDITOS JUDICIAIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25360,FIDC,C,2022-12-20,Atribuição,Estável,Única,Longo prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,A+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP2,2022-12-20,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP2,2022-12-20,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,A+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP2,2022-12-20,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,A+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP2,2022-12-20,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,A+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,A+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP2,2022-12-20,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
-2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
-2026-12-22,Pagbem Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25368,FIDC,CP1,2022-12-20,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,Pagbem Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25368,FIDC,AA,2022-12-20,Confirmação,Estável,Senior,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS UTILITY CREDIT,https://www.liberumratings.com.br/detalhes-ativo/25366,FIDC,CC,2022-12-20,Confirmação,Negativa,Subordinada,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS UTILITY CREDIT,https://www.liberumratings.com.br/detalhes-ativo/25366,FIDC,B,2022-12-20,Encerramento,Negativa,Senior,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS UTILITY CREDIT,https://www.liberumratings.com.br/detalhes-ativo/25366,FIDC,B,2022-12-20,Rebaixamento,Negativa,Senior,Longo prazo
@@ -13745,6 +13730,43 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS UTILITY CREDIT,https://www.liberumratings.com.br/detalhes-ativo/25366,FIDC,CCC,2022-12-20,Encerramento,Negativa,Mezanino,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS UTILITY CREDIT,https://www.liberumratings.com.br/detalhes-ativo/25366,FIDC,CCC,2022-12-20,Rebaixamento,Negativa,Mezanino,Longo prazo
 2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS UTILITY CREDIT,https://www.liberumratings.com.br/detalhes-ativo/25366,FIDC,CP5,2022-12-20,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,BBB,2022-12-20,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,CP3,2022-12-20,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,CP3,2022-12-20,Encerramento,Negativa,Mezanino,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,BBB,2022-12-20,Encerramento,Negativa,Mezanino,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,A,2022-12-20,Confirmação,Negativa,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,A,2022-12-20,Encerramento,Negativa,Senior,Longo prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,CP2,2022-12-20,Encerramento,Negativa,Senior,Curto prazo
+2026-12-22,FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS ANGA CREDITAS CONSIGNADO PRIVADO,https://www.liberumratings.com.br/detalhes-ativo/25348,FIDC,CP2,2022-12-20,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,B,2022-12-20,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,BBB+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,CP3,2022-12-20,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,CP3,2022-12-20,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,BBB+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,UBYFOL AGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS III,https://www.liberumratings.com.br/detalhes-ativo/25370,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,A+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP2,2022-12-20,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP2,2022-12-20,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,A+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP2,2022-12-20,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,A+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP2,2022-12-20,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,A+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,A+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP2,2022-12-20,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,BBB-,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,FIDC Empírica Home Equity,https://www.liberumratings.com.br/detalhes-ativo/25369,FIDC,CP3,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Energia Solar,https://www.liberumratings.com.br/detalhes-ativo/25353,FIDC,CCC,2022-12-20,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Energia Solar,https://www.liberumratings.com.br/detalhes-ativo/25353,FIDC,CCC,2022-12-20,Confirmação,Estável,Subordinada,Longo prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Energia Solar,https://www.liberumratings.com.br/detalhes-ativo/25353,FIDC,CCC,2022-12-20,Confirmação,Estável,Subordinada,Longo prazo
@@ -13776,8 +13798,17 @@ dt_captura,no_emissor,link,no_tipo_rating,de_rating_br,dt_acao_rating,de_acao_ra
 2026-12-22,Fundo de Investimento em Direitos Creditórios Energia Solar,https://www.liberumratings.com.br/detalhes-ativo/25353,FIDC,CP5,2022-12-20,Confirmação,Estável,Mezanino,Curto prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Energia Solar,https://www.liberumratings.com.br/detalhes-ativo/25353,FIDC,CP5,2022-12-20,Confirmação,Estável,Senior,Curto prazo
 2026-12-22,Fundo de Investimento em Direitos Creditórios Energia Solar,https://www.liberumratings.com.br/detalhes-ativo/25353,FIDC,B+,2022-12-20,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,PACIFIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25362,FIDC,BB,2022-12-20,Confirmação,Estável,Senior,Longo prazo
-2026-12-22,PACIFIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25362,FIDC,CP4,2022-12-20,Confirmação,Estável,Senior,Curto prazo
-2026-12-22,PACIFIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO-PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25362,FIDC,CCC,2022-12-20,Confirmação,Estável,Subordinada,Longo prazo
+2026-12-22,Fundo de Investimento Em Direitos Creditorios Não Padronizados Empírica Oportuna Precatórios Federais,https://www.liberumratings.com.br/detalhes-ativo/25367,FIDC,A,2022-12-20,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,Fundo de Investimento Em Direitos Creditorios Não Padronizados Empírica Oportuna Precatórios Federais,https://www.liberumratings.com.br/detalhes-ativo/25367,FIDC,A,2022-12-20,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,Fundo de Investimento Em Direitos Creditorios Não Padronizados Empírica Oportuna Precatórios Federais,https://www.liberumratings.com.br/detalhes-ativo/25367,FIDC,BBB+,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento Em Direitos Creditorios Não Padronizados Empírica Oportuna Precatórios Federais,https://www.liberumratings.com.br/detalhes-ativo/25367,FIDC,BBB+,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento Em Direitos Creditorios Não Padronizados Empírica Oportuna Precatórios Federais,https://www.liberumratings.com.br/detalhes-ativo/25367,FIDC,BB,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,Fundo de Investimento Em Direitos Creditorios Não Padronizados Empírica Oportuna Precatórios Federais,https://www.liberumratings.com.br/detalhes-ativo/25367,FIDC,BB,2022-12-20,Confirmação,Estável,Mezanino,Longo prazo
+2026-12-22,Pagbem Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25368,FIDC,CP1,2022-12-20,Confirmação,Estável,Senior,Curto prazo
+2026-12-22,Pagbem Fundo de Investimentos em Direitos Creditórios,https://www.liberumratings.com.br/detalhes-ativo/25368,FIDC,AA,2022-12-20,Confirmação,Estável,Senior,Longo prazo
+2026-12-22,SQUID FUNDO DE INVESTIMENTO EM DIRETOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25351,FIDC,BB+,2022-12-15,Confirmação,Negativa,Mezanino,Longo prazo
+2026-12-22,SQUID FUNDO DE INVESTIMENTO EM DIRETOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25351,FIDC,CP4,2022-12-15,Confirmação,Negativa,Mezanino,Curto prazo
+2026-12-22,SQUID FUNDO DE INVESTIMENTO EM DIRETOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25351,FIDC,CP3,2022-12-15,Confirmação,Negativa,Senior,Curto prazo
+2026-12-22,SQUID FUNDO DE INVESTIMENTO EM DIRETOS CREDITORIOS,https://www.liberumratings.com.br/detalhes-ativo/25351,FIDC,BBB,2022-12-15,Confirmação,Negativa,Senior,Longo prazo
 2026-12-22,JGP ESTRUTURADOS FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25365,FIDC,C,2022-12-20,Confirmação,Estável,Única,Longo prazo
 2026-12-22,JGP ESTRUTURADOS FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO PADRONIZADOS,https://www.liberumratings.com.br/detalhes-ativo/25365,FIDC,CP5,2022-12-20,Confirmação,Estável,Única,Curto prazo
