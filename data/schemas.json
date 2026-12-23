@@ -217,7 +217,7 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "OKNO 1 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS"
+        "example": "Fundo de Investimento em Direitos Creditórios Energia Solar"
       },
       {
         "name": "no_setor",
@@ -227,7 +227,7 @@
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29414"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29415"
       }
     ]
   },
@@ -239,12 +239,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "OKNO 1 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS"
+        "example": "Fundo de Investimento em Direitos Creditórios Energia Solar"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.liberumratings.com.br/detalhes-ativo/29414"
+        "example": "https://www.liberumratings.com.br/detalhes-ativo/29415"
       },
       {
         "name": "no_tipo_rating",
@@ -254,17 +254,17 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "BBB-"
+        "example": "CP5"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2026-12-21"
+        "example": "2026-12-23"
       },
       {
         "name": "de_acao_rating",
         "type": "str",
-        "example": "Confirmação"
+        "example": "Encerramento"
       },
       {
         "name": "de_outlook",
@@ -274,12 +274,12 @@
       {
         "name": "de_classe",
         "type": "str",
-        "example": "Senior"
+        "example": "Mezanino"
       },
       {
         "name": "de_escala",
         "type": "str",
-        "example": "Longo prazo"
+        "example": "Curto prazo"
       }
     ]
   },
@@ -291,12 +291,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "AFINITTY FIC FIDC - SUBORDINADAS JÚNIOR"
+        "example": "ACP BIOENERGIA DESENVOLVE SP FIDC - SENIORES ÚNICA"
       },
       {
         "name": "link",
         "type": "str",
-        "example": "https://www.austin.com.br/Historico-Rating/4529/Afinitty_FIC_FIDC_-_Subordinadas_Júnior_"
+        "example": "https://www.austin.com.br/Historico-Rating/4951/ACP_Bioenergia_Desenvolve_SP_FIDC_-_Seniores_Única"
       },
       {
         "name": "no_tipo_rating",
@@ -306,7 +306,7 @@
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "brCC"
+        "example": "brA"
       },
       {
         "name": "de_rating_cp",
@@ -316,27 +316,27 @@
       {
         "name": "de_rating_lp",
         "type": "str",
-        "example": "brCC"
+        "example": "brA"
       },
       {
         "name": "dt_acao_rating",
         "type": "date",
-        "example": "2024-05-15"
+        "example": "2025-04-01"
       },
       {
         "name": "de_acao_rating",
         "type": "str",
-        "example": "Confirmação"
+        "example": "Rating Preliminar"
       },
       {
         "name": "de_outlook",
         "type": "str",
-        "example": "Estável"
+        "example": ""
       },
       {
         "name": "link_relatorio",
         "type": "str",
-        "example": "https://www.austin.com.br/Relatorio/Rating/Afinitty_FIC_FIDC/10866"
+        "example": "https://www.austin.com.br/Relatorio/Rating/ACP_Bioenergia_Desenvolve_SP_FIDC/11363"
       }
     ]
   },

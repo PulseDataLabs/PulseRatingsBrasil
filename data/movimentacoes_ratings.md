@@ -8,7 +8,7 @@
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
 | 🟢 **Upgrades (Elevações)** | 2 | 2 | **4** |
-| 🔴 **Downgrades (Rebaixamentos)** | 8 | 28 | **36** |
+| 🔴 **Downgrades (Rebaixamentos)** | 8 | 27 | **35** |
 | 🔵 **Novos Ratings** | 6 | 45 | **51** |
 | 🟡 **Mudanças de Perspectiva** | 12 | 44 | **56** |
 | ⚪ **Ratings Retirados / Liquidados** | 3 | 20 | **23** |
@@ -21,7 +21,7 @@
 | Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brB-` | **`brBB+`** | `+5` | Estável | 12/08/2024 |
 | Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB+` | **`brBBB`** | `+2` | Negativa | 09/10/2025 |
 
-### 🔴 Rebaixamentos de Rating (Downgrades) — 36
+### 🔴 Rebaixamentos de Rating (Downgrades) — 35
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **BANCO** | Viability Rating | `bb` | **`bb-`** | `-1` | Estável | 04/12/2026 |
@@ -36,7 +36,6 @@
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Longo prazo | `BB` | **`B-`** | `-4` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP4` | **`CP5`** | `-1` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Subordinada - Longo prazo | `CCC` | **`C`** | `-3` | Estável | 26/11/2026 |
-| Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA` | **`brAA-`** | `-1` | Estável | 27/09/2019 |
 | Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB+` | **`brBBB-`** | `-2` | Estável | 06/03/2024 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2022** | notes ser 2 | `AAAsf(bra)` | **`AA-sf(bra)`** | `-3` | Estável | 24/06/2026 |
@@ -150,8 +149,8 @@
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Curto prazo | **`CP2`** | Estável | 03/12/2026 |
 | Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
 | Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
-| Austin | **XVI FIDC** | SENIORES ÚNICA | **`brA+`** | Estável | 08/12/2026 |
 | Austin | **XVI FIDC** | SUBORDINADAS PREFERENCIAIS | **`brBBB+`** | Estável | 08/12/2026 |
+| Austin | **XVI FIDC** | SENIORES ÚNICA | **`brA+`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 2 bln Floating bond/note 15-Sep-2038 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 293.25 mln Floating bond/note 15-Sep-2033 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | *...e mais 21 novos ratings.* | | | | | |
@@ -185,4 +184,4 @@
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (22/12/2026 → 23/12/2026)
-*Total nas últimas 24h: 🟢 1 upgrades | 🔴 2 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*
+*Total nas últimas 24h: 🟢 1 upgrades | 🔴 1 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*
