@@ -7,20 +7,21 @@
 ### 📈 Resumo Geral do Período Monitorado
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
-| 🟢 **Upgrades (Elevações)** | 2 | 1 | **3** |
-| 🔴 **Downgrades (Rebaixamentos)** | 8 | 27 | **35** |
+| 🟢 **Upgrades (Elevações)** | 2 | 2 | **4** |
+| 🔴 **Downgrades (Rebaixamentos)** | 8 | 28 | **36** |
 | 🔵 **Novos Ratings** | 6 | 45 | **51** |
 | 🟡 **Mudanças de Perspectiva** | 12 | 44 | **56** |
-| ⚪ **Ratings Retirados / Liquidados** | 3 | 21 | **24** |
+| ⚪ **Ratings Retirados / Liquidados** | 3 | 20 | **23** |
 
-### 🟢 Elevações de Rating (Upgrades) — 3
+### 🟢 Elevações de Rating (Upgrades) — 4
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **ESTADO ALAGOAS** | Standalone Credit Profile | `b+` | **`bb-`** | `+1` | Estável | 11/12/2026 |
 | Fitch | **COOPERATIVA CREDITO UNICRED CENTRO** | National Long Term Rating | `A(bra)` | **`A+(bra)`** | `+1` | Estável | 18/12/2026 |
 | Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brB-` | **`brBB+`** | `+5` | Estável | 12/08/2024 |
+| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB+` | **`brBBB`** | `+2` | Negativa | 09/10/2025 |
 
-### 🔴 Rebaixamentos de Rating (Downgrades) — 35
+### 🔴 Rebaixamentos de Rating (Downgrades) — 36
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **BANCO** | Viability Rating | `bb` | **`bb-`** | `-1` | Estável | 04/12/2026 |
@@ -35,7 +36,8 @@
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Longo prazo | `BB` | **`B-`** | `-4` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP4` | **`CP5`** | `-1` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Subordinada - Longo prazo | `CCC` | **`C`** | `-3` | Estável | 26/11/2026 |
-| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB+` | **`brB+`** | `-3` | Negativa | 09/10/2025 |
+| Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA` | **`brAA-`** | `-1` | Estável | 27/09/2019 |
+| Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB+` | **`brBBB-`** | `-2` | Estável | 06/03/2024 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2022** | notes ser 2 | `AAAsf(bra)` | **`AA-sf(bra)`** | `-3` | Estável | 24/06/2026 |
 | Fitch | **APIUNA PARTICIPACOES** | BRL 370 mln 8.896% bond/note 15-Dec-2043 | `AA+(bra)` | **`A+(bra)`** | `-3` | Negativa | 25/11/2026 |
@@ -148,19 +150,18 @@
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Curto prazo | **`CP2`** | Estável | 03/12/2026 |
 | Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
 | Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
-| Austin | **XVI FIDC** | SUBORDINADAS PREFERENCIAIS | **`brBBB+`** | Estável | 08/12/2026 |
 | Austin | **XVI FIDC** | SENIORES ÚNICA | **`brA+`** | Estável | 08/12/2026 |
+| Austin | **XVI FIDC** | SUBORDINADAS PREFERENCIAIS | **`brBBB+`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 2 bln Floating bond/note 15-Sep-2038 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 293.25 mln Floating bond/note 15-Sep-2033 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | *...e mais 21 novos ratings.* | | | | | |
 
-### ⚪ Ratings Retirados / Liquidados (24)
+### ⚪ Ratings Retirados / Liquidados (23)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | National Long Term Rating | `AA(bra)` | Negativa | 09/12/2026 |
 | Fitch | **ENVIRONMENTAL ESG PARTICIPACOES** | National Long Term Rating | `D(bra)` | Estável | 17/12/2026 |
 | Fitch | **EMERGENCIA PARTICIPACOES** | National Long Term Rating | `D(bra)` | Estável | 17/12/2026 |
-| Fitch | **OPEA SECURITIZADORA 2019** | notes ser 1 | `AAAsf(bra)` | Estável | 05/12/2019 |
 | Fitch | **OCTANTE SECURITIZADORA 2021** | loans ser 2 | `Asf(bra)` | Estável | 17/11/2026 |
 | Fitch | **FIDC TRAMONTINA I** | notes ser 3 | `AAAsf(bra)` | Estável | 16/12/2026 |
 | Fitch | **TRUSTHUB SECURITIZADORA 2022** | commercial paper ser 4 | `BBBsf(bra)` | Em Observação | 25/11/2026 |
@@ -184,4 +185,4 @@
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (22/12/2026 → 23/12/2026)
-*Total nas últimas 24h: 🟢 0 upgrades | 🔴 1 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*
+*Total nas últimas 24h: 🟢 1 upgrades | 🔴 2 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*
