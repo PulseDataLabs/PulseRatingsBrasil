@@ -9,17 +9,17 @@
 | :--- | :---: | :---: | :---: |
 | 🟢 **Upgrades (Elevações)** | 2 | 4 | **6** |
 | 🔴 **Downgrades (Rebaixamentos)** | 8 | 23 | **31** |
-| 🔵 **Novos Ratings** | 6 | 52 | **58** |
+| 🔵 **Novos Ratings** | 6 | 50 | **56** |
 | 🟡 **Mudanças de Perspectiva** | 10 | 42 | **52** |
-| ⚪ **Ratings Retirados / Liquidados** | 3 | 20 | **23** |
+| ⚪ **Ratings Retirados / Liquidados** | 3 | 18 | **21** |
 
 ### 🟢 Elevações de Rating (Upgrades) — 6
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **ESTADO ALAGOAS** | Standalone Credit Profile | `b+` | **`bb-`** | `+1` | Estável | 11/12/2026 |
 | Fitch | **COOPERATIVA CREDITO UNICRED CENTRO** | National Long Term Rating | `A(bra)` | **`A+(bra)`** | `+1` | Estável | 18/12/2026 |
-| Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA-` | **`brAA`** | `+1` | Estável | 27/09/2019 |
 | Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB-` | **`brBBB+`** | `+2` | Estável | 06/03/2024 |
+| Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brB-` | **`brBB+`** | `+5` | Estável | 12/08/2024 |
 | Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB+` | **`brBBB`** | `+2` | Negativa | 09/10/2025 |
 | Fitch | **OPEA SECURITIZADORA 2024** | notes ser 3 | `AA-sf(bra)` | **`AAAsf(bra)`** | `+3` | Estável | 24/06/2026 |
 
@@ -39,8 +39,8 @@
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Senior - Curto prazo | `CP4` | **`CP5`** | `-1` | Negativa | 26/11/2026 |
 | Liberum | **LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | Subordinada - Longo prazo | `CCC` | **`C`** | `-3` | Estável | 26/11/2026 |
 | Fitch | **ECO SECURITIZADORA 2025** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
-| Fitch | **ECO SECURITIZADORA 2022** | notes ser 2 | `AAAsf(bra)` | **`AA-sf(bra)`** | `-3` | Estável | 24/06/2026 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
+| Fitch | **ECO SECURITIZADORA 2022** | notes ser 2 | `AAAsf(bra)` | **`AA-sf(bra)`** | `-3` | Estável | 24/06/2026 |
 | Fitch | **APIUNA PARTICIPACOES** | BRL 370 mln 8.896% bond/note 15-Dec-2043 | `AA+(bra)` | **`A+(bra)`** | `-3` | Negativa | 25/11/2026 |
 | Fitch | **VOLTALIA SAO MIGUEL GOSTOSO PARTICIPACOES** | BRL 20 mln bond/note | `A-(bra)` | **`BBB+(bra)`** | `-1` | Negativa | 27/11/2026 |
 | Fitch | **ROTA PARA** | BRL 400 mln Hybrid 8.723% Series 11 bond/note 15-Dec-2034 | `BBB-(bra)` | **`CC(bra)`** | `-10` | Estável | 02/12/2026 |
@@ -114,7 +114,7 @@
 | Fitch | **HABITASEC 2022** | notes ser 1 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **HABITASEC 2022** | notes ser 2 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (58)
+### 🔵 Novos Ratings Atribuídos (56)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **VIBRA ENERGIA** | Long Term Issuer Default Rating | **`BBB-`** | Estável | 07/12/2026 |
@@ -126,12 +126,10 @@
 | Fitch | **PRAVALER CREDITO UNIVERSITARIO III FIDC** | notes ser 3 | **`AAA(EXP)sf(bra)`** | Estável | 15/12/2026 |
 | Moody's | **47a EMISSAO DEBENTURES SECURITIZADAS VERT COMPANHIA SECURITIZADORA** | 1a Série da 47a Emissão | **`AAA.br (sf)`** | Estável | 25/11/2026 |
 | Fitch | **APIUNA PARTICIPACOES** | BRL 358 mln 8.896% bond/note 15-Dec-2043 | **`A+(bra)`** | Negativa | 25/11/2026 |
-| Fitch | **IN** | BRL 363 mln bond/note 10-Oct-2031 | **`AAA(bra)`** | Estável | 25/11/2026 |
 | Liberum | **CONSIGNADOS XVI FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Longo prazo | **`BBB+`** | Estável | 26/11/2026 |
 | Liberum | **CONSIGNADOS XVI FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Mezanino - Longo prazo | **`BB+`** | Estável | 26/11/2026 |
 | Fitch | **SUNO ENERGIAS LIMPAS PROJETOS MADUROS** | BRL 90 mln Floating bond/note 15-Dec-2040 | **`AA(bra)`** | Estável | 30/11/2026 |
 | Fitch | **SUNO ENERGIAS LIMPAS PROJETOS MADUROS** | BRL 134 mln Floating bond/note 15-Dec-2040 | **`AA(bra)`** | Estável | 30/11/2026 |
-| Fitch | **BRK AMBIENTAL** | BRL 474 mln Floating bond/note 20-Dec-2027 | **`AAA(bra)`** | Estável | 30/11/2026 |
 | Liberum | **AV GLOBAL FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Mezanino - Longo prazo | **`B-`** | Estável | 30/11/2026 |
 | Liberum | **AV GLOBAL FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Mezanino - Curto prazo | **`CP5`** | Estável | 30/11/2026 |
 | Liberum | **AV GLOBAL FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Longo prazo | **`B`** | Estável | 30/11/2026 |
@@ -142,14 +140,16 @@
 | Fitch | **GRUPO FARTURA HORTIFRUT** | BRL 302 mln Floating CDI (Brazil) 1.3% bond/note 20-Dec-2030 | **`A-(bra)`** | Estável | 03/12/2026 |
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Longo prazo | **`A`** | Estável | 03/12/2026 |
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Curto prazo | **`CP2`** | Estável | 03/12/2026 |
-| Fitch | **AXIA ENERGIA** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
-| Fitch | **AXIA ENERGIA** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
-| Austin | **XVI FIDC** | SENIORES ÚNICA | **`brA+`** | Estável | 08/12/2026 |
+| Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
+| Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
 | Austin | **XVI FIDC** | SUBORDINADAS PREFERENCIAIS | **`brBBB+`** | Estável | 08/12/2026 |
+| Austin | **XVI FIDC** | SENIORES ÚNICA | **`brA+`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 2 bln Floating bond/note 15-Sep-2038 | **`AAA(bra)`** | Estável | 08/12/2026 |
-| *...e mais 28 novos ratings.* | | | | | |
+| Fitch | **SUZANO** | BRL 293.25 mln Floating bond/note 15-Sep-2033 | **`AAA(bra)`** | Estável | 08/12/2026 |
+| Fitch | **SUZANO** | BRL 750 mln Floating bond/note 15-Sep-2037 | **`AAA(bra)`** | Estável | 08/12/2026 |
+| *...e mais 26 novos ratings.* | | | | | |
 
-### ⚪ Ratings Retirados / Liquidados (23)
+### ⚪ Ratings Retirados / Liquidados (21)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | National Long Term Rating | `AA(bra)` | Negativa | 09/12/2026 |
@@ -165,8 +165,6 @@
 | Fitch | **OPEA SECURITIZADORA 2017** | certificates ser 2017-165 | `AAAsf(bra)` | Estável | 19/11/2026 |
 | Fitch | **SMARTFIT ESCOLA GINASTICA DANCA** | BRL 600 mln Floating CDI (Brazil) 1.95% bond/note 20-Oct-2030 | `AA+(bra)` | Estável | 02/12/2026 |
 | Fitch | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | BRL 200M 1st Debentures due 2029 | `AA(bra)` | Em Observação | 09/12/2026 |
-| Fitch | **IN** | USD bond/note | `BB-` | Estável | 09/12/2026 |
-| Fitch | **IN** | USD 2 bln 7.25% bond/note 30-Jun-2031 | `BB-` | Estável | 09/12/2026 |
 | Fitch | **PARATY G.D.** | BRL 30 mln 10.% bond/note 15-Oct-2043 | `AA-(bra)` | Estável | 14/12/2026 |
 | Fitch | **THOPEN SOLAR 07** | BRL 85 mln 10.775% bond/note 15-Oct-2040 | `D(bra)` | Estável | 15/12/2026 |
 | Fitch | **MULTIPLIKE SECURITIZADORA 2024** | notes ser 3 | `AAAsf(bra)` | Estável | 15/12/2026 |
