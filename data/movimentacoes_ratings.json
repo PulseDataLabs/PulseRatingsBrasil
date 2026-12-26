@@ -1,48 +1,48 @@
 {
-  "timestamp": "2026-12-25T17:58:23.932709",
-  "dt_atual": "2026-12-25",
-  "dt_anterior": "2026-12-24",
+  "timestamp": "2026-12-26T01:27:40.205807",
+  "dt_atual": "2026-12-26",
+  "dt_anterior": "2026-12-25",
   "resumo": {
     "upgrades_emissores": 2,
-    "upgrades_emissoes": 1,
-    "total_upgrades": 3,
+    "upgrades_emissoes": 3,
+    "total_upgrades": 5,
     "downgrades_emissores": 8,
-    "downgrades_emissoes": 25,
-    "total_downgrades": 33,
+    "downgrades_emissoes": 19,
+    "total_downgrades": 27,
     "novos_emissores": 6,
-    "novos_emissoes": 45,
-    "total_novos": 51,
-    "outlooks_emissores": 9,
-    "outlooks_emissoes": 44,
-    "total_outlooks": 53,
+    "novos_emissoes": 44,
+    "total_novos": 50,
+    "outlooks_emissores": 8,
+    "outlooks_emissoes": 43,
+    "total_outlooks": 51,
     "retirados_emissores": 3,
-    "retirados_emissoes": 20,
-    "total_retirados": 23
+    "retirados_emissoes": 18,
+    "total_retirados": 21
   },
   "periodo_recente": {
-    "dt_atual": "2026-12-25",
-    "dt_anterior": "2026-11-25",
+    "dt_atual": "2026-12-26",
+    "dt_anterior": "2026-11-26",
     "resumo": {
       "upgrades_emissores": 2,
-      "upgrades_emissoes": 1,
-      "total_upgrades": 3,
+      "upgrades_emissoes": 3,
+      "total_upgrades": 5,
       "downgrades_emissores": 8,
-      "downgrades_emissoes": 25,
-      "total_downgrades": 33,
+      "downgrades_emissoes": 19,
+      "total_downgrades": 27,
       "novos_emissores": 6,
-      "novos_emissoes": 45,
-      "total_novos": 51,
-      "outlooks_emissores": 9,
-      "outlooks_emissoes": 44,
-      "total_outlooks": 53,
+      "novos_emissoes": 44,
+      "total_novos": 50,
+      "outlooks_emissores": 8,
+      "outlooks_emissoes": 43,
+      "total_outlooks": 51,
       "retirados_emissores": 3,
-      "retirados_emissoes": 20,
-      "total_retirados": 23
+      "retirados_emissoes": 18,
+      "total_retirados": 21
     },
     "emissores": {
       "tipo": "emissores",
-      "dt_atual": "2026-12-25",
-      "dt_anterior": "2026-11-25",
+      "dt_atual": "2026-12-26",
+      "dt_anterior": "2026-11-26",
       "upgrades": [
         {
           "agencia": "Fitch",
@@ -264,19 +264,6 @@
       "outlooks": [
         {
           "agencia": "Fitch",
-          "emissor": "UNIPAR CARBOCLORO",
-          "cnpj_emissor": "33958695000178",
-          "instrumento": "National Long Term Rating",
-          "dt_acao": "2026-11-26",
-          "link": "https://www.fitchratings.com/entity/unipar-carbocloro-sa-96594045",
-          "rating_atual": "AA+(bra)",
-          "outlook_anterior": "Positiva",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "OUTLOOK",
-          "variacao_notches": "0"
-        },
-        {
-          "agencia": "Fitch",
           "emissor": "ATHENA SAUDE",
           "cnpj_emissor": "31701408000114",
           "instrumento": "National Long Term Rating",
@@ -427,80 +414,22 @@
     },
     "emissoes": {
       "tipo": "emissoes",
-      "dt_atual": "2026-12-25",
-      "dt_anterior": "2026-11-25",
+      "dt_atual": "2026-12-26",
+      "dt_anterior": "2026-11-26",
       "upgrades": [
         {
           "agencia": "Austin",
-          "emissor": "FIDC IC SOMAPAY",
-          "cnpj_emissor": "",
-          "instrumento": "SUBORDINADAS MEZANINO",
-          "dt_acao": "2024-08-12",
-          "link": "https://www.austin.com.br/Historico-Rating/4693/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
-          "rating_anterior": "brB-",
-          "rating_atual": "brBB+",
+          "emissor": "FIDC CONSIGNADOS FEDERAIS",
+          "cnpj_emissor": "33536066000150",
+          "instrumento": "SUBORDINADAS PREFERENCIAIS",
+          "dt_acao": "2019-09-27",
+          "link": "https://www.austin.com.br/Historico-Rating/3347/FIDC_Consignados_Federais_-_Subordinadas_Preferenciais_",
+          "rating_anterior": "brAA-",
+          "rating_atual": "brAA",
           "outlook_anterior": "Estável",
           "outlook_atual": "Estável",
           "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+5"
-        }
-      ],
-      "downgrades": [
-        {
-          "agencia": "Liberum",
-          "emissor": "LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-          "cnpj_emissor": "34218918000123",
-          "instrumento": "Mezanino - Longo prazo",
-          "dt_acao": "2026-11-26",
-          "link": "https://www.liberumratings.com.br/detalhes-ativo/29340",
-          "rating_anterior": "B+",
-          "rating_atual": "CCC",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-4"
-        },
-        {
-          "agencia": "Liberum",
-          "emissor": "LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-          "cnpj_emissor": "34218918000123",
-          "instrumento": "Senior - Longo prazo",
-          "dt_acao": "2026-11-26",
-          "link": "https://www.liberumratings.com.br/detalhes-ativo/29340",
-          "rating_anterior": "BB",
-          "rating_atual": "B-",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-4"
-        },
-        {
-          "agencia": "Liberum",
-          "emissor": "LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-          "cnpj_emissor": "34218918000123",
-          "instrumento": "Senior - Curto prazo",
-          "dt_acao": "2026-11-26",
-          "link": "https://www.liberumratings.com.br/detalhes-ativo/29340",
-          "rating_anterior": "CP4",
-          "rating_atual": "CP5",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-1"
-        },
-        {
-          "agencia": "Liberum",
-          "emissor": "LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-          "cnpj_emissor": "34218918000123",
-          "instrumento": "Subordinada - Longo prazo",
-          "dt_acao": "2026-11-26",
-          "link": "https://www.liberumratings.com.br/detalhes-ativo/29340",
-          "rating_anterior": "CCC",
-          "rating_atual": "C",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-3"
+          "variacao_notches": "+1"
         },
         {
           "agencia": "Austin",
@@ -508,13 +437,44 @@
           "cnpj_emissor": "",
           "instrumento": "SUBORDINADAS PREFERENCIAIS",
           "dt_acao": "2024-03-06",
-          "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
-          "rating_anterior": "brBBB+",
-          "rating_atual": "brBBB-",
+          "link": "https://www.austin.com.br/Historico-Rating/4432/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+          "rating_anterior": "brBBB-",
+          "rating_atual": "brBBB+",
+          "outlook_anterior": "Estável",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "UPGRADE",
+          "variacao_notches": "+2"
+        },
+        {
+          "agencia": "Austin",
+          "emissor": "FICTOR INVEST FIDC",
+          "cnpj_emissor": "12536691000121",
+          "instrumento": "SUBORDINADAS MEZANINO",
+          "dt_acao": "2025-10-09",
+          "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+          "rating_anterior": "brBB+",
+          "rating_atual": "brBBB",
+          "outlook_anterior": "Negativa",
+          "outlook_atual": "Negativa",
+          "tipo_movimento": "UPGRADE",
+          "variacao_notches": "+2"
+        }
+      ],
+      "downgrades": [
+        {
+          "agencia": "Fitch",
+          "emissor": "ECO SECURITIZADORA 2022",
+          "cnpj_emissor": "10.753.164/0001-43",
+          "instrumento": "notes ser 2",
+          "dt_acao": "2026-06-24",
+          "link": "https://www.fitchratings.com/entity/eco-securitizadora-2022-2-armac-97398158#issues",
+          "cnpj_devedor_vinculado": "00242184000104",
+          "rating_anterior": "AAAsf(bra)",
+          "rating_atual": "AA-sf(bra)",
           "outlook_anterior": "Estável",
           "outlook_atual": "Estável",
           "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-2"
+          "variacao_notches": "-3"
         },
         {
           "agencia": "Fitch",
@@ -629,34 +589,6 @@
           "outlook_atual": "Negativa",
           "tipo_movimento": "DOWNGRADE",
           "variacao_notches": "-3"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "RINCAO ALBINOS ENERGETICA",
-          "cnpj_emissor": "",
-          "instrumento": "BRL 61 mln Floating bond/note 15-Jun-2037",
-          "dt_acao": "2026-12-14",
-          "link": "https://www.fitchratings.com/entity/rincao-dos-albinos-energetica-sa-97007196#issues",
-          "rating_anterior": "BBB+(bra)",
-          "rating_atual": "BB-(bra)",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-5"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "RINCAO SAO MIGUEL ENERGETICA",
-          "cnpj_emissor": "",
-          "instrumento": "BRL 38 mln Floating bond/note 15-Jun-2037 credit agreement dated as of 15-Dec-2019",
-          "dt_acao": "2026-12-14",
-          "link": "https://www.fitchratings.com/entity/rincao-sao-miguel-energetica-sa-97007595#issues",
-          "rating_anterior": "BB+(bra)",
-          "rating_atual": "CC(bra)",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-9"
         },
         {
           "agencia": "Fitch",
@@ -815,66 +747,6 @@
           "dt_acao": "2026-12-15",
           "link": "https://www.fitchratings.com/entity/credito-universitario-iii-fidc-97848777#issues",
           "rating_atual": "AAA(EXP)sf(bra)",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "47a EMISSAO DEBENTURES SECURITIZADAS VERT COMPANHIA SECURITIZADORA",
-          "cnpj_emissor": "",
-          "instrumento": "1a Série da 47a Emissão",
-          "dt_acao": "2026-11-25",
-          "link": "",
-          "rating_atual": "AAA.br (sf)",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "APIUNA PARTICIPACOES",
-          "cnpj_emissor": "",
-          "instrumento": "BRL 358 mln 8.896% bond/note 15-Dec-2043",
-          "dt_acao": "2026-11-25",
-          "link": "https://www.fitchratings.com/entity/apiuna-participacoes-s-a-97828981#issues",
-          "rating_atual": "A+(bra)",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "IN",
-          "cnpj_emissor": "05208211001703",
-          "instrumento": "BRL 363 mln bond/note 10-Oct-2031",
-          "dt_acao": "2026-11-25",
-          "link": "https://www.fitchratings.com/entity/corredor-logistica-e-infraestrutura-sa-97484610#issues",
-          "rating_atual": "AAA(bra)",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Liberum",
-          "emissor": "CONSIGNADOS XVI FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj_emissor": "70229088000101",
-          "instrumento": "Senior - Longo prazo",
-          "dt_acao": "2026-11-26",
-          "link": "https://www.liberumratings.com.br/detalhes-ativo/29374",
-          "rating_atual": "BBB+",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Liberum",
-          "emissor": "CONSIGNADOS XVI FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj_emissor": "70229088000101",
-          "instrumento": "Mezanino - Longo prazo",
-          "dt_acao": "2026-11-26",
-          "link": "https://www.liberumratings.com.br/detalhes-ativo/29374",
-          "rating_atual": "BB+",
           "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
@@ -1169,6 +1041,30 @@
         },
         {
           "agencia": "Fitch",
+          "emissor": "RINCAO ALBINOS ENERGETICA",
+          "cnpj_emissor": "",
+          "instrumento": "BRL 61 mln Floating bond/note 15-Jun-2037",
+          "dt_acao": "2026-12-14",
+          "link": "https://www.fitchratings.com/entity/rincao-dos-albinos-energetica-sa-97007196#issues",
+          "rating_atual": "BB-(bra)",
+          "outlook_atual": "Negativa",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
+          "emissor": "RINCAO SAO MIGUEL ENERGETICA",
+          "cnpj_emissor": "",
+          "instrumento": "BRL 38 mln Floating bond/note 15-Jun-2037 credit agreement dated as of 15-Dec-2019",
+          "dt_acao": "2026-12-14",
+          "link": "https://www.fitchratings.com/entity/rincao-sao-miguel-energetica-sa-97007595#issues",
+          "rating_atual": "CC(bra)",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
           "emissor": "CENTRAL FOTOVOLTAICA SAO PEDRO II",
           "cnpj_emissor": "24068977000109",
           "instrumento": "BRL 70 mln 4.4% bond/note 15-Dec-2034",
@@ -1278,6 +1174,18 @@
         },
         {
           "agencia": "Fitch",
+          "emissor": "RDVE SUBHOLDING",
+          "cnpj_emissor": "",
+          "instrumento": "BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022",
+          "dt_acao": "2026-12-16",
+          "link": "https://www.fitchratings.com/entity/rdve-subholding-sa-97349065#issues",
+          "rating_atual": "AA(bra)",
+          "outlook_atual": "Negativa",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
           "emissor": "VERT CIA SECURITIZADORA 2026",
           "cnpj_emissor": "43737117000165",
           "instrumento": "bonds ser 4",
@@ -1346,6 +1254,18 @@
           "cnpj_devedor_vinculado": "33042730000104",
           "rating_atual": "CCC(bra)",
           "outlook_atual": "Em Observação",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
+          "emissor": "FARO ENERGY PROJETOS SOLARES HOLDING IV",
+          "cnpj_emissor": "",
+          "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
+          "dt_acao": "2026-12-23",
+          "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues",
+          "rating_atual": "AA+(bra)",
+          "outlook_atual": "Negativa",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
         }
@@ -1909,36 +1829,9 @@
           "outlook_atual": "Positiva",
           "tipo_movimento": "OUTLOOK",
           "variacao_notches": "0"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "RDVE SUBHOLDING",
-          "cnpj_emissor": "",
-          "instrumento": "BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022",
-          "dt_acao": "2026-12-16",
-          "link": "https://www.fitchratings.com/entity/rdve-subholding-sa-97349065#issues",
-          "rating_atual": "AA(bra)",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "OUTLOOK",
-          "variacao_notches": "0"
         }
       ],
       "retirados": [
-        {
-          "agencia": "Fitch",
-          "emissor": "OPEA SECURITIZADORA 2019",
-          "cnpj_emissor": "02.773.542/0001-22",
-          "instrumento": "notes ser 1",
-          "dt_acao": "2019-12-05",
-          "link": "https://www.fitchratings.com/entity/rb-capital-companhia-de-securitizacao-2019-232-233-vci-96808579#issues",
-          "rating_anterior": "AAAsf(bra)",
-          "rating_atual": "WDsf(bra)",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "RETIRADO",
-          "variacao_notches": "—"
-        },
         {
           "agencia": "Fitch",
           "emissor": "OCTANTE SECURITIZADORA 2021",
@@ -2193,33 +2086,20 @@
           "outlook_atual": "Estável",
           "tipo_movimento": "RETIRADO",
           "variacao_notches": "—"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "CORREDOR LOGISTICA INFRAESTRUTURA",
-          "cnpj_emissor": "15114494000102",
-          "instrumento": "BRL 363 mln bond/note 10-Oct-2031",
-          "rating_anterior": "AAA(bra)",
-          "rating_atual": "RETIRADO",
-          "outlook_anterior": "Estável",
-          "dt_acao": "2026-11-25",
-          "link": "https://www.fitchratings.com/entity/corredor-logistica-e-infraestrutura-sa-97484610#issues",
-          "tipo_movimento": "RETIRADO",
-          "variacao_notches": "—"
         }
       ]
     }
   },
   "diario": {
-    "dt_atual": "2026-12-25",
-    "dt_anterior": "2026-12-24",
+    "dt_atual": "2026-12-26",
+    "dt_anterior": "2026-12-25",
     "resumo": {
       "upgrades_emissores": 0,
-      "upgrades_emissoes": 3,
-      "total_upgrades": 3,
+      "upgrades_emissoes": 1,
+      "total_upgrades": 1,
       "downgrades_emissores": 0,
-      "downgrades_emissoes": 1,
-      "total_downgrades": 1,
+      "downgrades_emissoes": 0,
+      "total_downgrades": 0,
       "novos_emissores": 0,
       "novos_emissoes": 0,
       "total_novos": 0,
@@ -2227,13 +2107,13 @@
       "outlooks_emissoes": 0,
       "total_outlooks": 0,
       "retirados_emissores": 0,
-      "retirados_emissoes": 1,
-      "total_retirados": 1
+      "retirados_emissoes": 0,
+      "total_retirados": 0
     },
     "emissores": {
       "tipo": "emissores",
-      "dt_atual": "2026-12-25",
-      "dt_anterior": "2026-12-24",
+      "dt_atual": "2026-12-26",
+      "dt_anterior": "2026-12-25",
       "upgrades": [],
       "downgrades": [],
       "novos": [],
@@ -2242,89 +2122,46 @@
     },
     "emissoes": {
       "tipo": "emissoes",
-      "dt_atual": "2026-12-25",
-      "dt_anterior": "2026-12-24",
+      "dt_atual": "2026-12-26",
+      "dt_anterior": "2026-12-25",
       "upgrades": [
-        {
-          "agencia": "Austin",
-          "emissor": "FIDC CONSIGNADOS FEDERAIS",
-          "cnpj_emissor": "33536066000150",
-          "instrumento": "SUBORDINADAS PREFERENCIAIS",
-          "dt_acao": "2019-09-27",
-          "link": "https://www.austin.com.br/Historico-Rating/3347/FIDC_Consignados_Federais_-_Subordinadas_Preferenciais_",
-          "rating_anterior": "brAA-",
-          "rating_atual": "brAA",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+1"
-        },
-        {
-          "agencia": "Austin",
-          "emissor": "FIDC IC SOMAPAY",
-          "cnpj_emissor": "",
-          "instrumento": "SUBORDINADAS MEZANINO",
-          "dt_acao": "2024-08-12",
-          "link": "https://www.austin.com.br/Historico-Rating/4693/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
-          "rating_anterior": "brB-",
-          "rating_atual": "brBB+",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+5"
-        },
-        {
-          "agencia": "Austin",
-          "emissor": "FICTOR INVEST FIDC",
-          "cnpj_emissor": "12536691000121",
-          "instrumento": "SUBORDINADAS MEZANINO",
-          "dt_acao": "2025-10-09",
-          "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
-          "rating_anterior": "brBB+",
-          "rating_atual": "brBBB",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+2"
-        }
-      ],
-      "downgrades": [
         {
           "agencia": "Austin",
           "emissor": "HIGH YIELD YALEEH FIDC",
           "cnpj_emissor": "",
           "instrumento": "SUBORDINADAS PREFERENCIAIS",
           "dt_acao": "2024-03-06",
-          "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
-          "rating_anterior": "brBBB+",
-          "rating_atual": "brBBB-",
+          "link": "https://www.austin.com.br/Historico-Rating/4432/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+          "rating_anterior": "brBBB-",
+          "rating_atual": "brBBB+",
           "outlook_anterior": "Estável",
           "outlook_atual": "Estável",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-2"
+          "tipo_movimento": "UPGRADE",
+          "variacao_notches": "+2"
         }
       ],
+      "downgrades": [],
       "novos": [],
       "outlooks": [],
-      "retirados": [
-        {
-          "agencia": "Fitch",
-          "emissor": "OPEA SECURITIZADORA 2019",
-          "cnpj_emissor": "02.773.542/0001-22",
-          "instrumento": "notes ser 1",
-          "dt_acao": "2019-12-05",
-          "link": "https://www.fitchratings.com/entity/rb-capital-companhia-de-securitizacao-2019-232-233-vci-96808579#issues",
-          "rating_anterior": "AAAsf(bra)",
-          "rating_atual": "WDsf(bra)",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "RETIRADO",
-          "variacao_notches": "—"
-        }
-      ]
+      "retirados": []
     }
   },
   "movimentacoes": [
+    {
+      "agencia": "Fitch",
+      "emissor": "FARO ENERGY PROJETOS SOLARES HOLDING IV",
+      "cnpj_emissor": "",
+      "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
+      "dt_acao": "2026-12-23",
+      "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues",
+      "rating_atual": "AA+(bra)",
+      "outlook_atual": "Negativa",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-26"
+    },
     {
       "agencia": "Fitch",
       "emissor": "CSN MINERACAO",
@@ -2340,7 +2177,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2357,7 +2194,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2374,7 +2211,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2391,7 +2228,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2409,7 +2246,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2427,7 +2264,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2445,7 +2282,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2463,7 +2300,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2481,7 +2318,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2499,7 +2336,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2517,7 +2354,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2534,7 +2371,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2551,7 +2388,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2568,7 +2405,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2583,7 +2420,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2599,7 +2436,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2614,7 +2451,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2629,7 +2466,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2644,7 +2481,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -2660,7 +2497,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -2676,7 +2513,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -2692,7 +2529,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -2708,7 +2545,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -2724,7 +2561,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2741,7 +2578,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2758,7 +2595,7 @@
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2774,7 +2611,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2789,7 +2626,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2804,7 +2641,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2821,7 +2658,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2838,7 +2675,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2855,7 +2692,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2872,7 +2709,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -2888,7 +2725,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -2904,7 +2741,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2921,7 +2758,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2938,7 +2775,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2955,7 +2792,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2970,7 +2807,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -2986,7 +2823,22 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "RDVE SUBHOLDING",
+      "cnpj_emissor": "",
+      "instrumento": "BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022",
+      "dt_acao": "2026-12-16",
+      "link": "https://www.fitchratings.com/entity/rdve-subholding-sa-97349065#issues",
+      "rating_atual": "AA(bra)",
+      "outlook_atual": "Negativa",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3001,23 +2853,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "RDVE SUBHOLDING",
-      "cnpj_emissor": "",
-      "instrumento": "BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022",
-      "dt_acao": "2026-12-16",
-      "link": "https://www.fitchratings.com/entity/rdve-subholding-sa-97349065#issues",
-      "rating_atual": "AA(bra)",
-      "outlook_anterior": "Estável",
-      "outlook_atual": "Negativa",
-      "tipo_movimento": "OUTLOOK",
-      "variacao_notches": "0",
-      "categoria": "Emissão",
-      "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3034,7 +2870,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3050,7 +2886,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3065,7 +2901,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3080,7 +2916,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3096,7 +2932,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3111,7 +2947,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3126,7 +2962,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3142,7 +2978,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3158,7 +2994,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3175,7 +3011,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3192,7 +3028,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3208,7 +3044,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3217,15 +3053,13 @@
       "instrumento": "BRL 61 mln Floating bond/note 15-Jun-2037",
       "dt_acao": "2026-12-14",
       "link": "https://www.fitchratings.com/entity/rincao-dos-albinos-energetica-sa-97007196#issues",
-      "rating_anterior": "BBB+(bra)",
       "rating_atual": "BB-(bra)",
-      "outlook_anterior": "Negativa",
       "outlook_atual": "Negativa",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-5",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
       "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3234,15 +3068,13 @@
       "instrumento": "BRL 38 mln Floating bond/note 15-Jun-2037 credit agreement dated as of 15-Dec-2019",
       "dt_acao": "2026-12-14",
       "link": "https://www.fitchratings.com/entity/rincao-sao-miguel-energetica-sa-97007595#issues",
-      "rating_anterior": "BB+(bra)",
       "rating_atual": "CC(bra)",
-      "outlook_anterior": "Negativa",
       "outlook_atual": "Estável",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-9",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
       "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3257,7 +3089,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3272,7 +3104,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3287,7 +3119,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3302,7 +3134,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3317,7 +3149,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3334,7 +3166,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3351,7 +3183,7 @@
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3368,7 +3200,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3384,7 +3216,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3400,7 +3232,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3417,7 +3249,7 @@
       "variacao_notches": "-3",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3432,7 +3264,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3447,7 +3279,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3462,7 +3294,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3477,7 +3309,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3494,7 +3326,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3510,7 +3342,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3528,7 +3360,7 @@
       "variacao_notches": "-12",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3546,7 +3378,7 @@
       "variacao_notches": "-14",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3563,7 +3395,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3580,7 +3412,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3596,7 +3428,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -3613,7 +3445,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3629,7 +3461,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3645,7 +3477,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3661,7 +3493,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3677,7 +3509,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3693,7 +3525,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3709,7 +3541,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3725,7 +3557,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3741,7 +3573,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3757,7 +3589,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3773,7 +3605,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3789,7 +3621,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3805,7 +3637,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3821,7 +3653,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3837,7 +3669,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3853,7 +3685,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3869,7 +3701,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3885,7 +3717,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3901,7 +3733,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3917,7 +3749,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3933,7 +3765,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3949,7 +3781,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3965,7 +3797,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3981,7 +3813,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -3997,7 +3829,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -4013,7 +3845,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -4029,7 +3861,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -4045,7 +3877,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -4061,7 +3893,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4078,7 +3910,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Austin",
@@ -4093,7 +3925,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Austin",
@@ -4108,7 +3940,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4123,7 +3955,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4138,7 +3970,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4153,7 +3985,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4168,7 +4000,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4183,7 +4015,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4198,7 +4030,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4213,7 +4045,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4228,7 +4060,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4243,7 +4075,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4260,7 +4092,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4275,7 +4107,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -4290,7 +4122,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -4305,7 +4137,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4321,7 +4153,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4338,7 +4170,7 @@
       "variacao_notches": "-5",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4355,7 +4187,7 @@
       "variacao_notches": "-10",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4370,7 +4202,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4385,7 +4217,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4401,7 +4233,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4417,7 +4249,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4433,7 +4265,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4449,7 +4281,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4467,7 +4299,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4484,7 +4316,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4499,7 +4331,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4516,7 +4348,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4531,7 +4363,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4546,7 +4378,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -4561,7 +4393,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -4576,7 +4408,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -4591,7 +4423,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Liberum",
@@ -4606,7 +4438,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4623,7 +4455,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4639,166 +4471,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "UNIPAR CARBOCLORO",
-      "cnpj_emissor": "33958695000178",
-      "instrumento": "National Long Term Rating",
-      "dt_acao": "2026-11-26",
-      "link": "https://www.fitchratings.com/entity/unipar-carbocloro-sa-96594045",
-      "rating_atual": "AA+(bra)",
-      "outlook_anterior": "Positiva",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "OUTLOOK",
-      "variacao_notches": "0",
-      "categoria": "Emissor",
-      "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-25"
-    },
-    {
-      "agencia": "Liberum",
-      "emissor": "LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-      "cnpj_emissor": "34218918000123",
-      "instrumento": "Mezanino - Longo prazo",
-      "dt_acao": "2026-11-26",
-      "link": "https://www.liberumratings.com.br/detalhes-ativo/29340",
-      "rating_anterior": "B+",
-      "rating_atual": "CCC",
-      "outlook_anterior": "Negativa",
-      "outlook_atual": "Negativa",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-4",
-      "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
-    },
-    {
-      "agencia": "Liberum",
-      "emissor": "LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-      "cnpj_emissor": "34218918000123",
-      "instrumento": "Senior - Longo prazo",
-      "dt_acao": "2026-11-26",
-      "link": "https://www.liberumratings.com.br/detalhes-ativo/29340",
-      "rating_anterior": "BB",
-      "rating_atual": "B-",
-      "outlook_anterior": "Negativa",
-      "outlook_atual": "Negativa",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-4",
-      "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
-    },
-    {
-      "agencia": "Liberum",
-      "emissor": "LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-      "cnpj_emissor": "34218918000123",
-      "instrumento": "Senior - Curto prazo",
-      "dt_acao": "2026-11-26",
-      "link": "https://www.liberumratings.com.br/detalhes-ativo/29340",
-      "rating_anterior": "CP4",
-      "rating_atual": "CP5",
-      "outlook_anterior": "Negativa",
-      "outlook_atual": "Negativa",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-1",
-      "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
-    },
-    {
-      "agencia": "Liberum",
-      "emissor": "LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-      "cnpj_emissor": "34218918000123",
-      "instrumento": "Subordinada - Longo prazo",
-      "dt_acao": "2026-11-26",
-      "link": "https://www.liberumratings.com.br/detalhes-ativo/29340",
-      "rating_anterior": "CCC",
-      "rating_atual": "C",
-      "outlook_anterior": "Negativa",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-3",
-      "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
-    },
-    {
-      "agencia": "Liberum",
-      "emissor": "CONSIGNADOS XVI FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-      "cnpj_emissor": "70229088000101",
-      "instrumento": "Senior - Longo prazo",
-      "dt_acao": "2026-11-26",
-      "link": "https://www.liberumratings.com.br/detalhes-ativo/29374",
-      "rating_atual": "BBB+",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
-    },
-    {
-      "agencia": "Liberum",
-      "emissor": "CONSIGNADOS XVI FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-      "cnpj_emissor": "70229088000101",
-      "instrumento": "Mezanino - Longo prazo",
-      "dt_acao": "2026-11-26",
-      "link": "https://www.liberumratings.com.br/detalhes-ativo/29374",
-      "rating_atual": "BB+",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
-    },
-    {
-      "agencia": "Moody's",
-      "emissor": "47a EMISSAO DEBENTURES SECURITIZADAS VERT COMPANHIA SECURITIZADORA",
-      "cnpj_emissor": "",
-      "instrumento": "1a Série da 47a Emissão",
-      "dt_acao": "2026-11-25",
-      "link": "",
-      "rating_atual": "AAA.br (sf)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "APIUNA PARTICIPACOES",
-      "cnpj_emissor": "",
-      "instrumento": "BRL 358 mln 8.896% bond/note 15-Dec-2043",
-      "dt_acao": "2026-11-25",
-      "link": "https://www.fitchratings.com/entity/apiuna-participacoes-s-a-97828981#issues",
-      "rating_atual": "A+(bra)",
-      "outlook_atual": "Negativa",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "IN",
-      "cnpj_emissor": "05208211001703",
-      "instrumento": "BRL 363 mln bond/note 10-Oct-2031",
-      "dt_acao": "2026-11-25",
-      "link": "https://www.fitchratings.com/entity/corredor-logistica-e-infraestrutura-sa-97484610#issues",
-      "rating_atual": "AAA(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4815,23 +4488,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "CORREDOR LOGISTICA INFRAESTRUTURA",
-      "cnpj_emissor": "15114494000102",
-      "instrumento": "BRL 363 mln bond/note 10-Oct-2031",
-      "rating_anterior": "AAA(bra)",
-      "rating_atual": "RETIRADO",
-      "outlook_anterior": "Estável",
-      "dt_acao": "2026-11-25",
-      "link": "https://www.fitchratings.com/entity/corredor-logistica-e-infraestrutura-sa-97484610#issues",
-      "tipo_movimento": "RETIRADO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4849,7 +4506,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4866,7 +4523,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4884,7 +4541,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Fitch",
@@ -4901,24 +4558,42 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "ECO SECURITIZADORA 2022",
+      "cnpj_emissor": "10.753.164/0001-43",
+      "instrumento": "notes ser 2",
+      "dt_acao": "2026-06-24",
+      "link": "https://www.fitchratings.com/entity/eco-securitizadora-2022-2-armac-97398158#issues",
+      "cnpj_devedor_vinculado": "00242184000104",
+      "rating_anterior": "AAAsf(bra)",
+      "rating_atual": "AA-sf(bra)",
+      "outlook_anterior": "Estável",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "DOWNGRADE",
+      "variacao_notches": "-3",
+      "categoria": "Emissão",
+      "tipo": "DOWNGRADE",
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Austin",
-      "emissor": "FIDC IC SOMAPAY",
-      "cnpj_emissor": "",
+      "emissor": "FICTOR INVEST FIDC",
+      "cnpj_emissor": "12536691000121",
       "instrumento": "SUBORDINADAS MEZANINO",
-      "dt_acao": "2024-08-12",
-      "link": "https://www.austin.com.br/Historico-Rating/4693/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
-      "rating_anterior": "brB-",
-      "rating_atual": "brBB+",
-      "outlook_anterior": "Estável",
-      "outlook_atual": "Estável",
+      "dt_acao": "2025-10-09",
+      "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+      "rating_anterior": "brBB+",
+      "rating_atual": "brBBB",
+      "outlook_anterior": "Negativa",
+      "outlook_atual": "Negativa",
       "tipo_movimento": "UPGRADE",
-      "variacao_notches": "+5",
+      "variacao_notches": "+2",
       "categoria": "Emissão",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-25"
+      "dt_captura": "2026-12-26"
     },
     {
       "agencia": "Austin",
@@ -4926,33 +4601,33 @@
       "cnpj_emissor": "",
       "instrumento": "SUBORDINADAS PREFERENCIAIS",
       "dt_acao": "2024-03-06",
-      "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
-      "rating_anterior": "brBBB+",
-      "rating_atual": "brBBB-",
+      "link": "https://www.austin.com.br/Historico-Rating/4432/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+      "rating_anterior": "brBBB-",
+      "rating_atual": "brBBB+",
       "outlook_anterior": "Estável",
       "outlook_atual": "Estável",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-2",
+      "tipo_movimento": "UPGRADE",
+      "variacao_notches": "+2",
       "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-25"
+      "tipo": "UPGRADE",
+      "dt_captura": "2026-12-26"
     },
     {
-      "agencia": "Fitch",
-      "emissor": "OPEA SECURITIZADORA 2019",
-      "cnpj_emissor": "02.773.542/0001-22",
-      "instrumento": "notes ser 1",
-      "dt_acao": "2019-12-05",
-      "link": "https://www.fitchratings.com/entity/rb-capital-companhia-de-securitizacao-2019-232-233-vci-96808579#issues",
-      "rating_anterior": "AAAsf(bra)",
-      "rating_atual": "WDsf(bra)",
+      "agencia": "Austin",
+      "emissor": "FIDC CONSIGNADOS FEDERAIS",
+      "cnpj_emissor": "33536066000150",
+      "instrumento": "SUBORDINADAS PREFERENCIAIS",
+      "dt_acao": "2019-09-27",
+      "link": "https://www.austin.com.br/Historico-Rating/3347/FIDC_Consignados_Federais_-_Subordinadas_Preferenciais_",
+      "rating_anterior": "brAA-",
+      "rating_atual": "brAA",
       "outlook_anterior": "Estável",
       "outlook_atual": "Estável",
-      "tipo_movimento": "RETIRADO",
-      "variacao_notches": "—",
+      "tipo_movimento": "UPGRADE",
+      "variacao_notches": "+1",
       "categoria": "Emissão",
-      "tipo": "RETIRADO",
-      "dt_captura": "2026-12-25"
+      "tipo": "UPGRADE",
+      "dt_captura": "2026-12-26"
     }
   ],
   "historico_completo": [
@@ -116433,8 +116108,8 @@
   ],
   "emissores": {
     "tipo": "emissores",
-    "dt_atual": "2026-12-25",
-    "dt_anterior": "2026-11-25",
+    "dt_atual": "2026-12-26",
+    "dt_anterior": "2026-11-26",
     "upgrades": [
       {
         "agencia": "Fitch",
@@ -116656,19 +116331,6 @@
     "outlooks": [
       {
         "agencia": "Fitch",
-        "emissor": "UNIPAR CARBOCLORO",
-        "cnpj_emissor": "33958695000178",
-        "instrumento": "National Long Term Rating",
-        "dt_acao": "2026-11-26",
-        "link": "https://www.fitchratings.com/entity/unipar-carbocloro-sa-96594045",
-        "rating_atual": "AA+(bra)",
-        "outlook_anterior": "Positiva",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "OUTLOOK",
-        "variacao_notches": "0"
-      },
-      {
-        "agencia": "Fitch",
         "emissor": "ATHENA SAUDE",
         "cnpj_emissor": "31701408000114",
         "instrumento": "National Long Term Rating",
@@ -116819,80 +116481,22 @@
   },
   "emissoes": {
     "tipo": "emissoes",
-    "dt_atual": "2026-12-25",
-    "dt_anterior": "2026-11-25",
+    "dt_atual": "2026-12-26",
+    "dt_anterior": "2026-11-26",
     "upgrades": [
       {
         "agencia": "Austin",
-        "emissor": "FIDC IC SOMAPAY",
-        "cnpj_emissor": "",
-        "instrumento": "SUBORDINADAS MEZANINO",
-        "dt_acao": "2024-08-12",
-        "link": "https://www.austin.com.br/Historico-Rating/4693/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
-        "rating_anterior": "brB-",
-        "rating_atual": "brBB+",
+        "emissor": "FIDC CONSIGNADOS FEDERAIS",
+        "cnpj_emissor": "33536066000150",
+        "instrumento": "SUBORDINADAS PREFERENCIAIS",
+        "dt_acao": "2019-09-27",
+        "link": "https://www.austin.com.br/Historico-Rating/3347/FIDC_Consignados_Federais_-_Subordinadas_Preferenciais_",
+        "rating_anterior": "brAA-",
+        "rating_atual": "brAA",
         "outlook_anterior": "Estável",
         "outlook_atual": "Estável",
         "tipo_movimento": "UPGRADE",
-        "variacao_notches": "+5"
-      }
-    ],
-    "downgrades": [
-      {
-        "agencia": "Liberum",
-        "emissor": "LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-        "cnpj_emissor": "34218918000123",
-        "instrumento": "Mezanino - Longo prazo",
-        "dt_acao": "2026-11-26",
-        "link": "https://www.liberumratings.com.br/detalhes-ativo/29340",
-        "rating_anterior": "B+",
-        "rating_atual": "CCC",
-        "outlook_anterior": "Negativa",
-        "outlook_atual": "Negativa",
-        "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-4"
-      },
-      {
-        "agencia": "Liberum",
-        "emissor": "LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-        "cnpj_emissor": "34218918000123",
-        "instrumento": "Senior - Longo prazo",
-        "dt_acao": "2026-11-26",
-        "link": "https://www.liberumratings.com.br/detalhes-ativo/29340",
-        "rating_anterior": "BB",
-        "rating_atual": "B-",
-        "outlook_anterior": "Negativa",
-        "outlook_atual": "Negativa",
-        "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-4"
-      },
-      {
-        "agencia": "Liberum",
-        "emissor": "LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-        "cnpj_emissor": "34218918000123",
-        "instrumento": "Senior - Curto prazo",
-        "dt_acao": "2026-11-26",
-        "link": "https://www.liberumratings.com.br/detalhes-ativo/29340",
-        "rating_anterior": "CP4",
-        "rating_atual": "CP5",
-        "outlook_anterior": "Negativa",
-        "outlook_atual": "Negativa",
-        "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-1"
-      },
-      {
-        "agencia": "Liberum",
-        "emissor": "LGX FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-        "cnpj_emissor": "34218918000123",
-        "instrumento": "Subordinada - Longo prazo",
-        "dt_acao": "2026-11-26",
-        "link": "https://www.liberumratings.com.br/detalhes-ativo/29340",
-        "rating_anterior": "CCC",
-        "rating_atual": "C",
-        "outlook_anterior": "Negativa",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-3"
+        "variacao_notches": "+1"
       },
       {
         "agencia": "Austin",
@@ -116900,13 +116504,44 @@
         "cnpj_emissor": "",
         "instrumento": "SUBORDINADAS PREFERENCIAIS",
         "dt_acao": "2024-03-06",
-        "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
-        "rating_anterior": "brBBB+",
-        "rating_atual": "brBBB-",
+        "link": "https://www.austin.com.br/Historico-Rating/4432/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+        "rating_anterior": "brBBB-",
+        "rating_atual": "brBBB+",
+        "outlook_anterior": "Estável",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "UPGRADE",
+        "variacao_notches": "+2"
+      },
+      {
+        "agencia": "Austin",
+        "emissor": "FICTOR INVEST FIDC",
+        "cnpj_emissor": "12536691000121",
+        "instrumento": "SUBORDINADAS MEZANINO",
+        "dt_acao": "2025-10-09",
+        "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+        "rating_anterior": "brBB+",
+        "rating_atual": "brBBB",
+        "outlook_anterior": "Negativa",
+        "outlook_atual": "Negativa",
+        "tipo_movimento": "UPGRADE",
+        "variacao_notches": "+2"
+      }
+    ],
+    "downgrades": [
+      {
+        "agencia": "Fitch",
+        "emissor": "ECO SECURITIZADORA 2022",
+        "cnpj_emissor": "10.753.164/0001-43",
+        "instrumento": "notes ser 2",
+        "dt_acao": "2026-06-24",
+        "link": "https://www.fitchratings.com/entity/eco-securitizadora-2022-2-armac-97398158#issues",
+        "cnpj_devedor_vinculado": "00242184000104",
+        "rating_anterior": "AAAsf(bra)",
+        "rating_atual": "AA-sf(bra)",
         "outlook_anterior": "Estável",
         "outlook_atual": "Estável",
         "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-2"
+        "variacao_notches": "-3"
       },
       {
         "agencia": "Fitch",
@@ -117021,34 +116656,6 @@
         "outlook_atual": "Negativa",
         "tipo_movimento": "DOWNGRADE",
         "variacao_notches": "-3"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "RINCAO ALBINOS ENERGETICA",
-        "cnpj_emissor": "",
-        "instrumento": "BRL 61 mln Floating bond/note 15-Jun-2037",
-        "dt_acao": "2026-12-14",
-        "link": "https://www.fitchratings.com/entity/rincao-dos-albinos-energetica-sa-97007196#issues",
-        "rating_anterior": "BBB+(bra)",
-        "rating_atual": "BB-(bra)",
-        "outlook_anterior": "Negativa",
-        "outlook_atual": "Negativa",
-        "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-5"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "RINCAO SAO MIGUEL ENERGETICA",
-        "cnpj_emissor": "",
-        "instrumento": "BRL 38 mln Floating bond/note 15-Jun-2037 credit agreement dated as of 15-Dec-2019",
-        "dt_acao": "2026-12-14",
-        "link": "https://www.fitchratings.com/entity/rincao-sao-miguel-energetica-sa-97007595#issues",
-        "rating_anterior": "BB+(bra)",
-        "rating_atual": "CC(bra)",
-        "outlook_anterior": "Negativa",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-9"
       },
       {
         "agencia": "Fitch",
@@ -117207,66 +116814,6 @@
         "dt_acao": "2026-12-15",
         "link": "https://www.fitchratings.com/entity/credito-universitario-iii-fidc-97848777#issues",
         "rating_atual": "AAA(EXP)sf(bra)",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Moody's",
-        "emissor": "47a EMISSAO DEBENTURES SECURITIZADAS VERT COMPANHIA SECURITIZADORA",
-        "cnpj_emissor": "",
-        "instrumento": "1a Série da 47a Emissão",
-        "dt_acao": "2026-11-25",
-        "link": "",
-        "rating_atual": "AAA.br (sf)",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "APIUNA PARTICIPACOES",
-        "cnpj_emissor": "",
-        "instrumento": "BRL 358 mln 8.896% bond/note 15-Dec-2043",
-        "dt_acao": "2026-11-25",
-        "link": "https://www.fitchratings.com/entity/apiuna-participacoes-s-a-97828981#issues",
-        "rating_atual": "A+(bra)",
-        "outlook_atual": "Negativa",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "IN",
-        "cnpj_emissor": "05208211001703",
-        "instrumento": "BRL 363 mln bond/note 10-Oct-2031",
-        "dt_acao": "2026-11-25",
-        "link": "https://www.fitchratings.com/entity/corredor-logistica-e-infraestrutura-sa-97484610#issues",
-        "rating_atual": "AAA(bra)",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Liberum",
-        "emissor": "CONSIGNADOS XVI FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-        "cnpj_emissor": "70229088000101",
-        "instrumento": "Senior - Longo prazo",
-        "dt_acao": "2026-11-26",
-        "link": "https://www.liberumratings.com.br/detalhes-ativo/29374",
-        "rating_atual": "BBB+",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Liberum",
-        "emissor": "CONSIGNADOS XVI FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-        "cnpj_emissor": "70229088000101",
-        "instrumento": "Mezanino - Longo prazo",
-        "dt_acao": "2026-11-26",
-        "link": "https://www.liberumratings.com.br/detalhes-ativo/29374",
-        "rating_atual": "BB+",
         "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
@@ -117561,6 +117108,30 @@
       },
       {
         "agencia": "Fitch",
+        "emissor": "RINCAO ALBINOS ENERGETICA",
+        "cnpj_emissor": "",
+        "instrumento": "BRL 61 mln Floating bond/note 15-Jun-2037",
+        "dt_acao": "2026-12-14",
+        "link": "https://www.fitchratings.com/entity/rincao-dos-albinos-energetica-sa-97007196#issues",
+        "rating_atual": "BB-(bra)",
+        "outlook_atual": "Negativa",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Fitch",
+        "emissor": "RINCAO SAO MIGUEL ENERGETICA",
+        "cnpj_emissor": "",
+        "instrumento": "BRL 38 mln Floating bond/note 15-Jun-2037 credit agreement dated as of 15-Dec-2019",
+        "dt_acao": "2026-12-14",
+        "link": "https://www.fitchratings.com/entity/rincao-sao-miguel-energetica-sa-97007595#issues",
+        "rating_atual": "CC(bra)",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Fitch",
         "emissor": "CENTRAL FOTOVOLTAICA SAO PEDRO II",
         "cnpj_emissor": "24068977000109",
         "instrumento": "BRL 70 mln 4.4% bond/note 15-Dec-2034",
@@ -117670,6 +117241,18 @@
       },
       {
         "agencia": "Fitch",
+        "emissor": "RDVE SUBHOLDING",
+        "cnpj_emissor": "",
+        "instrumento": "BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022",
+        "dt_acao": "2026-12-16",
+        "link": "https://www.fitchratings.com/entity/rdve-subholding-sa-97349065#issues",
+        "rating_atual": "AA(bra)",
+        "outlook_atual": "Negativa",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Fitch",
         "emissor": "VERT CIA SECURITIZADORA 2026",
         "cnpj_emissor": "43737117000165",
         "instrumento": "bonds ser 4",
@@ -117738,6 +117321,18 @@
         "cnpj_devedor_vinculado": "33042730000104",
         "rating_atual": "CCC(bra)",
         "outlook_atual": "Em Observação",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Fitch",
+        "emissor": "FARO ENERGY PROJETOS SOLARES HOLDING IV",
+        "cnpj_emissor": "",
+        "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
+        "dt_acao": "2026-12-23",
+        "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues",
+        "rating_atual": "AA+(bra)",
+        "outlook_atual": "Negativa",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
       }
@@ -118301,36 +117896,9 @@
         "outlook_atual": "Positiva",
         "tipo_movimento": "OUTLOOK",
         "variacao_notches": "0"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "RDVE SUBHOLDING",
-        "cnpj_emissor": "",
-        "instrumento": "BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022",
-        "dt_acao": "2026-12-16",
-        "link": "https://www.fitchratings.com/entity/rdve-subholding-sa-97349065#issues",
-        "rating_atual": "AA(bra)",
-        "outlook_anterior": "Estável",
-        "outlook_atual": "Negativa",
-        "tipo_movimento": "OUTLOOK",
-        "variacao_notches": "0"
       }
     ],
     "retirados": [
-      {
-        "agencia": "Fitch",
-        "emissor": "OPEA SECURITIZADORA 2019",
-        "cnpj_emissor": "02.773.542/0001-22",
-        "instrumento": "notes ser 1",
-        "dt_acao": "2019-12-05",
-        "link": "https://www.fitchratings.com/entity/rb-capital-companhia-de-securitizacao-2019-232-233-vci-96808579#issues",
-        "rating_anterior": "AAAsf(bra)",
-        "rating_atual": "WDsf(bra)",
-        "outlook_anterior": "Estável",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "RETIRADO",
-        "variacao_notches": "—"
-      },
       {
         "agencia": "Fitch",
         "emissor": "OCTANTE SECURITIZADORA 2021",
@@ -118583,19 +118151,6 @@
         "rating_atual": "WD",
         "outlook_anterior": "Em Observação",
         "outlook_atual": "Estável",
-        "tipo_movimento": "RETIRADO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "CORREDOR LOGISTICA INFRAESTRUTURA",
-        "cnpj_emissor": "15114494000102",
-        "instrumento": "BRL 363 mln bond/note 10-Oct-2031",
-        "rating_anterior": "AAA(bra)",
-        "rating_atual": "RETIRADO",
-        "outlook_anterior": "Estável",
-        "dt_acao": "2026-11-25",
-        "link": "https://www.fitchratings.com/entity/corredor-logistica-e-infraestrutura-sa-97484610#issues",
         "tipo_movimento": "RETIRADO",
         "variacao_notches": "—"
       }
