@@ -9,9 +9,9 @@
 | :--- | :---: | :---: | :---: |
 | 🟢 **Upgrades (Elevações)** | 2 | 2 | **4** |
 | 🔴 **Downgrades (Rebaixamentos)** | 8 | 22 | **30** |
-| 🔵 **Novos Ratings** | 6 | 43 | **49** |
+| 🔵 **Novos Ratings** | 6 | 42 | **48** |
 | 🟡 **Mudanças de Perspectiva** | 8 | 42 | **50** |
-| ⚪ **Ratings Retirados / Liquidados** | 3 | 19 | **22** |
+| ⚪ **Ratings Retirados / Liquidados** | 3 | 20 | **23** |
 
 ### 🟢 Elevações de Rating (Upgrades) — 4
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
@@ -32,7 +32,7 @@
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | Long Term Issuer Default Rating | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | National Long Term Rating | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | Local Currency Long Term Issuer Default Rating | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
-| Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brBB+` | **`brB-`** | `-5` | Estável | 12/08/2024 |
+| Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB+` | **`brBBB-`** | `-2` | Estável | 06/03/2024 |
 | Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBBB` | **`brBB`** | `-3` | Negativa | 09/10/2025 |
 | Fitch | **ECO SECURITIZADORA 2025** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
@@ -109,7 +109,7 @@
 | Fitch | **ECO SECURITIZADORA 2024** | certificates ser 3 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **RDVE SUBHOLDING** | BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022 | `AA(bra)` | Estável | **Negativa** | 16/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (49)
+### 🔵 Novos Ratings Atribuídos (48)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **VIBRA ENERGIA** | Long Term Issuer Default Rating | **`BBB-`** | Estável | 07/12/2026 |
@@ -142,9 +142,9 @@
 | Fitch | **COMPANHIA SANEAMENTO BASICO ESTADO SAO PAULO** | 43rd Debentures 1st serie | **`AAA(bra)`** | Estável | 11/12/2026 |
 | Fitch | **COMPANHIA SANEAMENTO BASICO ESTADO SAO PAULO** | 43rd Debentures 2nd serie | **`AAA(bra)`** | Estável | 11/12/2026 |
 | Fitch | **COMPANHIA SANEAMENTO BASICO ESTADO SAO PAULO** | 43rd Debentures 3rd serie | **`AAA(bra)`** | Estável | 11/12/2026 |
-| *...e mais 19 novos ratings.* | | | | | |
+| *...e mais 18 novos ratings.* | | | | | |
 
-### ⚪ Ratings Retirados / Liquidados (22)
+### ⚪ Ratings Retirados / Liquidados (23)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | National Long Term Rating | `AA(bra)` | Negativa | 09/12/2026 |
@@ -169,7 +169,8 @@
 | Fitch | **ENVIRONMENTAL ESG PARTICIPACOES** | Environmental_3rd Debentures | `D(bra)` | Estável | 17/12/2026 |
 | Fitch | **ENEVA** | 13rd Issuance 1st serie BRL 838.07 mln Floating CDI (Brazil) 0.9% bond/note 15-Dec-2029 | `AAA(bra)` | Estável | 18/12/2026 |
 | Fitch | **NEXA RESOURCES** | USD 500 mln 6.5% bond/note 18-Jan-2028 | `BBB-` | Em Observação | 21/12/2026 |
+| Fitch | **AQUAPOLO AMBIENTAL** | BRL 326.7 mln Floating bond/note 01-Aug-2029 | `BB+(bra)` | Em Observação | 29/12/2026 |
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (28/12/2026 → 29/12/2026)
-*Total nas últimas 24h: 🟢 2 upgrades | 🔴 1 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*
+*Total nas últimas 24h: 🟢 2 upgrades | 🔴 1 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 1 retirados.*

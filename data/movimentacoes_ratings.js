@@ -1,5 +1,5 @@
 window.PULSERATINGS_MOVIMENTACOES = {
-  "timestamp": "2026-12-29T14:36:47.522742",
+  "timestamp": "2026-12-29T19:14:46.264414",
   "dt_atual": "2026-12-29",
   "dt_anterior": "2026-12-28",
   "resumo": {
@@ -10,14 +10,14 @@ window.PULSERATINGS_MOVIMENTACOES = {
     "downgrades_emissoes": 22,
     "total_downgrades": 30,
     "novos_emissores": 6,
-    "novos_emissoes": 43,
-    "total_novos": 49,
+    "novos_emissoes": 42,
+    "total_novos": 48,
     "outlooks_emissores": 8,
     "outlooks_emissoes": 42,
     "total_outlooks": 50,
     "retirados_emissores": 3,
-    "retirados_emissoes": 19,
-    "total_retirados": 22
+    "retirados_emissoes": 20,
+    "total_retirados": 23
   },
   "periodo_recente": {
     "dt_atual": "2026-12-29",
@@ -30,14 +30,14 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "downgrades_emissoes": 22,
       "total_downgrades": 30,
       "novos_emissores": 6,
-      "novos_emissoes": 43,
-      "total_novos": 49,
+      "novos_emissoes": 42,
+      "total_novos": 48,
       "outlooks_emissores": 8,
       "outlooks_emissoes": 42,
       "total_outlooks": 50,
       "retirados_emissores": 3,
-      "retirados_emissoes": 19,
-      "total_retirados": 22
+      "retirados_emissoes": 20,
+      "total_retirados": 23
     },
     "emissores": {
       "tipo": "emissores",
@@ -450,17 +450,17 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "downgrades": [
         {
           "agencia": "Austin",
-          "emissor": "FIDC IC SOMAPAY",
+          "emissor": "HIGH YIELD YALEEH FIDC",
           "cnpj_emissor": "",
-          "instrumento": "SUBORDINADAS MEZANINO",
-          "dt_acao": "2024-08-12",
-          "link": "https://www.austin.com.br/Historico-Rating/4694/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
-          "rating_anterior": "brBB+",
-          "rating_atual": "brB-",
+          "instrumento": "SUBORDINADAS PREFERENCIAIS",
+          "dt_acao": "2024-03-06",
+          "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+          "rating_anterior": "brBBB+",
+          "rating_atual": "brBBB-",
           "outlook_anterior": "Estável",
           "outlook_atual": "Estável",
           "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-5"
+          "variacao_notches": "-2"
         },
         {
           "agencia": "Austin",
@@ -1214,8 +1214,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
         },
         {
           "agencia": "Fitch",
-          "emissor": "INOVA CREDTECH III FIDC SEGMENTO MULTICARTEIRA RESPONSABILIDADE LIMITADA",
-          "cnpj_emissor": "52340225000190",
+          "emissor": "EDTE",
+          "cnpj_emissor": "",
           "instrumento": "BRL 204 mln Floating bond/note 15-Dec-2028",
           "dt_acao": "2026-12-22",
           "link": "https://www.fitchratings.com/entity/edte-empresa-diamantina-de-transmissao-de-energia-sa-96723959#issues",
@@ -1234,18 +1234,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "cnpj_devedor_vinculado": "33042730000104",
           "rating_atual": "CCC(bra)",
           "outlook_atual": "Em Observação",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "IN",
-          "cnpj_emissor": "05208211001703",
-          "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
-          "dt_acao": "2026-12-23",
-          "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues",
-          "rating_atual": "AA+(bra)",
-          "outlook_atual": "Negativa",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
         },
@@ -2104,6 +2092,20 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "outlook_atual": "Estável",
           "tipo_movimento": "RETIRADO",
           "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
+          "emissor": "AQUAPOLO AMBIENTAL",
+          "cnpj_emissor": "11399666000180",
+          "instrumento": "BRL 326.7 mln Floating bond/note 01-Aug-2029",
+          "dt_acao": "2026-12-29",
+          "link": "https://www.fitchratings.com/entity/aquapolo-ambiental-sa-89478661#issues",
+          "rating_anterior": "BB+(bra)",
+          "rating_atual": "WD(bra)",
+          "outlook_anterior": "Em Observação",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "RETIRADO",
+          "variacao_notches": "—"
         }
       ]
     }
@@ -2125,8 +2127,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "outlooks_emissoes": 0,
       "total_outlooks": 0,
       "retirados_emissores": 0,
-      "retirados_emissoes": 0,
-      "total_retirados": 0
+      "retirados_emissoes": 1,
+      "total_retirados": 1
     },
     "emissores": {
       "tipo": "emissores",
@@ -2159,17 +2161,17 @@ window.PULSERATINGS_MOVIMENTACOES = {
         },
         {
           "agencia": "Austin",
-          "emissor": "HIGH YIELD YALEEH FIDC",
+          "emissor": "FIDC IC SOMAPAY",
           "cnpj_emissor": "",
-          "instrumento": "SUBORDINADAS PREFERENCIAIS",
-          "dt_acao": "2024-03-06",
-          "link": "https://www.austin.com.br/Historico-Rating/4432/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
-          "rating_anterior": "brBBB-",
-          "rating_atual": "brBBB+",
+          "instrumento": "SUBORDINADAS MEZANINO",
+          "dt_acao": "2024-08-12",
+          "link": "https://www.austin.com.br/Historico-Rating/4693/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
+          "rating_anterior": "brB-",
+          "rating_atual": "brBB+",
           "outlook_anterior": "Estável",
           "outlook_atual": "Estável",
           "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+2"
+          "variacao_notches": "+5"
         }
       ],
       "downgrades": [
@@ -2190,10 +2192,42 @@ window.PULSERATINGS_MOVIMENTACOES = {
       ],
       "novos": [],
       "outlooks": [],
-      "retirados": []
+      "retirados": [
+        {
+          "agencia": "Fitch",
+          "emissor": "AQUAPOLO AMBIENTAL",
+          "cnpj_emissor": "11399666000180",
+          "instrumento": "BRL 326.7 mln Floating bond/note 01-Aug-2029",
+          "dt_acao": "2026-12-29",
+          "link": "https://www.fitchratings.com/entity/aquapolo-ambiental-sa-89478661#issues",
+          "rating_anterior": "BB+(bra)",
+          "rating_atual": "WD(bra)",
+          "outlook_anterior": "Em Observação",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "RETIRADO",
+          "variacao_notches": "—"
+        }
+      ]
     }
   },
   "movimentacoes": [
+    {
+      "agencia": "Fitch",
+      "emissor": "AQUAPOLO AMBIENTAL",
+      "cnpj_emissor": "11399666000180",
+      "instrumento": "BRL 326.7 mln Floating bond/note 01-Aug-2029",
+      "dt_acao": "2026-12-29",
+      "link": "https://www.fitchratings.com/entity/aquapolo-ambiental-sa-89478661#issues",
+      "rating_anterior": "BB+(bra)",
+      "rating_atual": "WD(bra)",
+      "outlook_anterior": "Em Observação",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "RETIRADO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "RETIRADO",
+      "dt_captura": "2026-12-29"
+    },
     {
       "agencia": "Austin",
       "emissor": "PERNAMBUCANAS FORNECEDORES FIDC",
@@ -2234,21 +2268,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "cnpj_devedor_vinculado": "60543816000193",
       "rating_atual": "AAAsf(bra)",
       "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-29"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "IN",
-      "cnpj_emissor": "05208211001703",
-      "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
-      "dt_acao": "2026-12-23",
-      "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues",
-      "rating_atual": "AA+(bra)",
-      "outlook_atual": "Negativa",
       "tipo_movimento": "NOVO",
       "variacao_notches": "—",
       "categoria": "Emissão",
@@ -2502,8 +2521,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
     },
     {
       "agencia": "Fitch",
-      "emissor": "INOVA CREDTECH III FIDC SEGMENTO MULTICARTEIRA RESPONSABILIDADE LIMITADA",
-      "cnpj_emissor": "52340225000190",
+      "emissor": "EDTE",
+      "cnpj_emissor": "",
       "instrumento": "BRL 204 mln Floating bond/note 15-Dec-2028",
       "dt_acao": "2026-12-22",
       "link": "https://www.fitchratings.com/entity/edte-empresa-diamantina-de-transmissao-de-energia-sa-96723959#issues",
@@ -4665,17 +4684,17 @@ window.PULSERATINGS_MOVIMENTACOES = {
     },
     {
       "agencia": "Austin",
-      "emissor": "FIDC IC SOMAPAY",
+      "emissor": "HIGH YIELD YALEEH FIDC",
       "cnpj_emissor": "",
-      "instrumento": "SUBORDINADAS MEZANINO",
-      "dt_acao": "2024-08-12",
-      "link": "https://www.austin.com.br/Historico-Rating/4694/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
-      "rating_anterior": "brBB+",
-      "rating_atual": "brB-",
+      "instrumento": "SUBORDINADAS PREFERENCIAIS",
+      "dt_acao": "2024-03-06",
+      "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+      "rating_anterior": "brBBB+",
+      "rating_atual": "brBBB-",
       "outlook_anterior": "Estável",
       "outlook_atual": "Estável",
       "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-5",
+      "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
       "dt_captura": "2026-12-29"
@@ -4699,6 +4718,24 @@ window.PULSERATINGS_MOVIMENTACOES = {
     }
   ],
   "historico_completo": [
+    {
+      "agencia": "Fitch",
+      "emissor": "AQUAPOLO AMBIENTAL",
+      "cnpj_emissor": "11399666000180",
+      "cnpj_devedor_vinculado": "",
+      "instrumento": "BRL 326.7 mln Floating bond/note 01-Aug-2029",
+      "categoria": "Emissão",
+      "tipo": "RETIRADO",
+      "tipo_movimento": "RETIRADO",
+      "rating_anterior": "BB+(bra)",
+      "rating_atual": "WD(bra)",
+      "variacao_notches": "—",
+      "outlook_anterior": "Em Observação",
+      "outlook_atual": "Estável",
+      "dt_acao": "2026-12-29",
+      "dt_captura": "2026-12-29",
+      "link": "https://www.fitchratings.com/entity/aquapolo-ambiental-sa-89478661#issues"
+    },
     {
       "agencia": "Fitch",
       "emissor": "OPEA SECURITIZADORA 2026",
@@ -116693,17 +116730,17 @@ window.PULSERATINGS_MOVIMENTACOES = {
     "downgrades": [
       {
         "agencia": "Austin",
-        "emissor": "FIDC IC SOMAPAY",
+        "emissor": "HIGH YIELD YALEEH FIDC",
         "cnpj_emissor": "",
-        "instrumento": "SUBORDINADAS MEZANINO",
-        "dt_acao": "2024-08-12",
-        "link": "https://www.austin.com.br/Historico-Rating/4694/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
-        "rating_anterior": "brBB+",
-        "rating_atual": "brB-",
+        "instrumento": "SUBORDINADAS PREFERENCIAIS",
+        "dt_acao": "2024-03-06",
+        "link": "https://www.austin.com.br/Historico-Rating/4433/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+        "rating_anterior": "brBBB+",
+        "rating_atual": "brBBB-",
         "outlook_anterior": "Estável",
         "outlook_atual": "Estável",
         "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-5"
+        "variacao_notches": "-2"
       },
       {
         "agencia": "Austin",
@@ -117457,8 +117494,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
       },
       {
         "agencia": "Fitch",
-        "emissor": "INOVA CREDTECH III FIDC SEGMENTO MULTICARTEIRA RESPONSABILIDADE LIMITADA",
-        "cnpj_emissor": "52340225000190",
+        "emissor": "EDTE",
+        "cnpj_emissor": "",
         "instrumento": "BRL 204 mln Floating bond/note 15-Dec-2028",
         "dt_acao": "2026-12-22",
         "link": "https://www.fitchratings.com/entity/edte-empresa-diamantina-de-transmissao-de-energia-sa-96723959#issues",
@@ -117477,18 +117514,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "cnpj_devedor_vinculado": "33042730000104",
         "rating_atual": "CCC(bra)",
         "outlook_atual": "Em Observação",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "IN",
-        "cnpj_emissor": "05208211001703",
-        "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
-        "dt_acao": "2026-12-23",
-        "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues",
-        "rating_atual": "AA+(bra)",
-        "outlook_atual": "Negativa",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
       },
@@ -118343,6 +118368,20 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "link": "https://www.fitchratings.com/entity/nexa-resources-sa-96494566#issues",
         "rating_anterior": "BBB-",
         "rating_atual": "WD",
+        "outlook_anterior": "Em Observação",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "RETIRADO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Fitch",
+        "emissor": "AQUAPOLO AMBIENTAL",
+        "cnpj_emissor": "11399666000180",
+        "instrumento": "BRL 326.7 mln Floating bond/note 01-Aug-2029",
+        "dt_acao": "2026-12-29",
+        "link": "https://www.fitchratings.com/entity/aquapolo-ambiental-sa-89478661#issues",
+        "rating_anterior": "BB+(bra)",
+        "rating_atual": "WD(bra)",
         "outlook_anterior": "Em Observação",
         "outlook_atual": "Estável",
         "tipo_movimento": "RETIRADO",
