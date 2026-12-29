@@ -1,26 +1,27 @@
-# 📊 Relatório de Movimentações de Ratings (28/12/2026)
+# 📊 Relatório de Movimentações de Ratings (29/12/2026)
 
 *Painel consolidado de **Upgrades**, **Downgrades**, **Novos Ratings** e **Alterações de Perspectiva**.*
 
-*Período monitorado: **28/11/2026** a **28/12/2026**.*
+*Período monitorado: **28/11/2026** a **29/12/2026**.*
 
 ### 📈 Resumo Geral do Período Monitorado
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
-| 🟢 **Upgrades (Elevações)** | 2 | 1 | **3** |
-| 🔴 **Downgrades (Rebaixamentos)** | 8 | 22 | **30** |
+| 🟢 **Upgrades (Elevações)** | 2 | 2 | **4** |
+| 🔴 **Downgrades (Rebaixamentos)** | 8 | 21 | **29** |
 | 🔵 **Novos Ratings** | 6 | 43 | **49** |
 | 🟡 **Mudanças de Perspectiva** | 8 | 42 | **50** |
 | ⚪ **Ratings Retirados / Liquidados** | 3 | 19 | **22** |
 
-### 🟢 Elevações de Rating (Upgrades) — 3
+### 🟢 Elevações de Rating (Upgrades) — 4
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **ESTADO ALAGOAS** | Standalone Credit Profile | `b+` | **`bb-`** | `+1` | Estável | 11/12/2026 |
 | Fitch | **COOPERATIVA CREDITO UNICRED CENTRO** | National Long Term Rating | `A(bra)` | **`A+(bra)`** | `+1` | Estável | 18/12/2026 |
+| Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA-` | **`brAA`** | `+1` | Estável | 27/09/2019 |
 | Fitch | **OPEA SECURITIZADORA 2024** | notes ser 3 | `AA-sf(bra)` | **`AAAsf(bra)`** | `+3` | Estável | 24/06/2026 |
 
-### 🔴 Rebaixamentos de Rating (Downgrades) — 30
+### 🔴 Rebaixamentos de Rating (Downgrades) — 29
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **BANCO** | Viability Rating | `bb` | **`bb-`** | `-1` | Estável | 04/12/2026 |
@@ -32,7 +33,6 @@
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | National Long Term Rating | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | Local Currency Long Term Issuer Default Rating | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
 | Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB+` | **`brBBB-`** | `-2` | Estável | 06/03/2024 |
-| Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brBB+` | **`brB-`** | `-5` | Estável | 12/08/2024 |
 | Fitch | **ECO SECURITIZADORA 2025** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ROTA PARA** | BRL 400 mln Hybrid 8.723% Series 11 bond/note 15-Dec-2034 | `BBB-(bra)` | **`CC(bra)`** | `-10` | Estável | 02/12/2026 |
@@ -43,9 +43,9 @@
 | Fitch | **ITAREMA GERACAO ENERGIA** | BRL 46 mln Variable 7.807% bond/note 15-Dec-2028 | `AAA(bra)` | **`AA-(bra)`** | `-3` | Negativa | 11/12/2026 |
 | Fitch | **RINCAO ALBINOS ENERGETICA** | BRL 61 mln Floating bond/note 15-Jun-2037 | `BBB+(bra)` | **`BB-(bra)`** | `-5` | Negativa | 14/12/2026 |
 | Fitch | **RINCAO SAO MIGUEL ENERGETICA** | BRL 38 mln Floating bond/note 15-Jun-2037 credit agreement dated as of 15-Dec-2019 | `BB+(bra)` | **`CC(bra)`** | `-9` | Estável | 14/12/2026 |
-| Fitch | **IN** | USD 698.33 mln 11% bond/note 12-Aug-2030 | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **CSN MINERACAO** | BRL 655 mln 7.067% bond/note 15-Jul-2037 | `B(bra)` | **`CCC+(bra)`** | `-2` | Em Observação | 22/12/2026 |
 | Fitch | **CSN MINERACAO** | BRL 745 mln 6.8798% Series 12 bond/note 15-Jul-2032 | `B(bra)` | **`CCC+(bra)`** | `-2` | Em Observação | 22/12/2026 |
+| Fitch | **IN** | USD 698.33 mln 11% bond/note 12-Aug-2030 | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | BRL 62.585 mln 2a serie 16a Debentures Issuance due 2039 | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | BRL 437.415 mln 1a Serie 16a Debentures Issuance due 2034 | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | BRL 800 mln 1a/2a Series 15a Debentures Issuance due in 15-Apr-2039 | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
@@ -131,8 +131,8 @@
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Curto prazo | **`CP2`** | Estável | 03/12/2026 |
 | Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
 | Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
-| Austin | **XVI FIDC** | SUBORDINADAS PREFERENCIAIS | **`brBBB+`** | Estável | 08/12/2026 |
 | Austin | **XVI FIDC** | SENIORES ÚNICA | **`brA+`** | Estável | 08/12/2026 |
+| Austin | **XVI FIDC** | SUBORDINADAS PREFERENCIAIS | **`brBBB+`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 2 bln Floating bond/note 15-Sep-2038 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 293.25 mln Floating bond/note 15-Sep-2033 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 750 mln Floating bond/note 15-Sep-2037 | **`AAA(bra)`** | Estável | 08/12/2026 |
@@ -170,5 +170,5 @@
 | Fitch | **NEXA RESOURCES** | USD 500 mln 6.5% bond/note 18-Jan-2028 | `BBB-` | Em Observação | 21/12/2026 |
 
 ---
-### ⚡ Movimentações da Última Captura Diária (26/12/2026 → 28/12/2026)
-*Total nas últimas 24h: 🟢 1 upgrades | 🔴 3 downgrades | 🔵 3 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*
+### ⚡ Movimentações da Última Captura Diária (28/12/2026 → 29/12/2026)
+*Total nas últimas 24h: 🟢 2 upgrades | 🔴 0 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*
