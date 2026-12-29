@@ -7,21 +7,20 @@
 ### 📈 Resumo Geral do Período Monitorado
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
-| 🟢 **Upgrades (Elevações)** | 2 | 2 | **4** |
-| 🔴 **Downgrades (Rebaixamentos)** | 8 | 20 | **28** |
-| 🔵 **Novos Ratings** | 6 | 40 | **46** |
+| 🟢 **Upgrades (Elevações)** | 2 | 1 | **3** |
+| 🔴 **Downgrades (Rebaixamentos)** | 8 | 22 | **30** |
+| 🔵 **Novos Ratings** | 6 | 43 | **49** |
 | 🟡 **Mudanças de Perspectiva** | 8 | 42 | **50** |
 | ⚪ **Ratings Retirados / Liquidados** | 3 | 19 | **22** |
 
-### 🟢 Elevações de Rating (Upgrades) — 4
+### 🟢 Elevações de Rating (Upgrades) — 3
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **ESTADO ALAGOAS** | Standalone Credit Profile | `b+` | **`bb-`** | `+1` | Estável | 11/12/2026 |
 | Fitch | **COOPERATIVA CREDITO UNICRED CENTRO** | National Long Term Rating | `A(bra)` | **`A+(bra)`** | `+1` | Estável | 18/12/2026 |
-| Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA-` | **`brAA`** | `+1` | Estável | 27/09/2019 |
 | Fitch | **OPEA SECURITIZADORA 2024** | notes ser 3 | `AA-sf(bra)` | **`AAAsf(bra)`** | `+3` | Estável | 24/06/2026 |
 
-### 🔴 Rebaixamentos de Rating (Downgrades) — 28
+### 🔴 Rebaixamentos de Rating (Downgrades) — 30
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Fitch | **BANCO** | Viability Rating | `bb` | **`bb-`** | `-1` | Estável | 04/12/2026 |
@@ -32,6 +31,8 @@
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | Long Term Issuer Default Rating | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | National Long Term Rating | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | Local Currency Long Term Issuer Default Rating | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
+| Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB+` | **`brBBB-`** | `-2` | Estável | 06/03/2024 |
+| Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brBB+` | **`brB-`** | `-5` | Estável | 12/08/2024 |
 | Fitch | **ECO SECURITIZADORA 2025** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ROTA PARA** | BRL 400 mln Hybrid 8.723% Series 11 bond/note 15-Dec-2034 | `BBB-(bra)` | **`CC(bra)`** | `-10` | Estável | 02/12/2026 |
@@ -107,7 +108,7 @@
 | Fitch | **ECO SECURITIZADORA 2024** | certificates ser 3 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **RDVE SUBHOLDING** | BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022 | `AA(bra)` | Estável | **Negativa** | 16/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (46)
+### 🔵 Novos Ratings Atribuídos (49)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **VIBRA ENERGIA** | Long Term Issuer Default Rating | **`BBB-`** | Estável | 07/12/2026 |
@@ -128,8 +129,8 @@
 | Fitch | **GRUPO FARTURA HORTIFRUT** | BRL 302 mln Floating CDI (Brazil) 1.3% bond/note 20-Dec-2030 | **`A-(bra)`** | Estável | 03/12/2026 |
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Longo prazo | **`A`** | Estável | 03/12/2026 |
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Curto prazo | **`CP2`** | Estável | 03/12/2026 |
-| Fitch | **AXIA ENERGIA** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
-| Fitch | **AXIA ENERGIA** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
+| Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
+| Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
 | Austin | **XVI FIDC** | SUBORDINADAS PREFERENCIAIS | **`brBBB+`** | Estável | 08/12/2026 |
 | Austin | **XVI FIDC** | SENIORES ÚNICA | **`brA+`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 2 bln Floating bond/note 15-Sep-2038 | **`AAA(bra)`** | Estável | 08/12/2026 |
@@ -140,7 +141,7 @@
 | Fitch | **COMPANHIA SANEAMENTO BASICO ESTADO SAO PAULO** | 43rd Debentures 1st serie | **`AAA(bra)`** | Estável | 11/12/2026 |
 | Fitch | **COMPANHIA SANEAMENTO BASICO ESTADO SAO PAULO** | 43rd Debentures 2nd serie | **`AAA(bra)`** | Estável | 11/12/2026 |
 | Fitch | **COMPANHIA SANEAMENTO BASICO ESTADO SAO PAULO** | 43rd Debentures 3rd serie | **`AAA(bra)`** | Estável | 11/12/2026 |
-| *...e mais 16 novos ratings.* | | | | | |
+| *...e mais 19 novos ratings.* | | | | | |
 
 ### ⚪ Ratings Retirados / Liquidados (22)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
@@ -170,4 +171,4 @@
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (26/12/2026 → 28/12/2026)
-*Total nas últimas 24h: 🟢 1 upgrades | 🔴 0 downgrades | 🔵 1 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*
+*Total nas últimas 24h: 🟢 1 upgrades | 🔴 3 downgrades | 🔵 3 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*
