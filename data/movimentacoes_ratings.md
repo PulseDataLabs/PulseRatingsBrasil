@@ -7,23 +7,61 @@
 ### 📈 Resumo Geral do Período Monitorado
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
-| 🟢 **Upgrades (Elevações)** | 2 | 2 | **4** |
-| 🔴 **Downgrades (Rebaixamentos)** | 8 | 21 | **29** |
-| 🔵 **Novos Ratings** | 6 | 38 | **44** |
-| 🟡 **Mudanças de Perspectiva** | 8 | 42 | **50** |
-| ⚪ **Ratings Retirados / Liquidados** | 3 | 19 | **22** |
+| 🟢 **Upgrades (Elevações)** | 40 | 1 | **41** |
+| 🔴 **Downgrades (Rebaixamentos)** | 9 | 24 | **33** |
+| 🔵 **Novos Ratings** | 7 | 57 | **64** |
+| 🟡 **Mudanças de Perspectiva** | 10 | 46 | **56** |
+| ⚪ **Ratings Retirados / Liquidados** | 3 | 20 | **23** |
 
-### 🟢 Elevações de Rating (Upgrades) — 4
+### 🟢 Elevações de Rating (Upgrades) — 41
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
+| Moody's | **BANCO AGIBANK** | Rating de Depósitos Bancários | `AA.br` | **`ML A-1.br`** | `+2` | Estável | 15/06/2026 |
+| Moody's | **BANCO BRASILEIRO CREDITO** | Rating de Depósitos Bancários | `AA.br` | **`ML A-1.br`** | `+2` | Estável | 14/08/2026 |
+| Moody's | **BANCO VOTORANTIM** | Rating de Depósitos Bancários | `AA+.br` | **`ML A-1.br`** | `+1` | Estável | 09/06/2026 |
+| Moody's | **BANCO COOPERATIVO SICOOB** | Rating de Depósitos Bancários | `AA+.br` | **`ML A-1.br`** | `+1` | Estável | 14/08/2026 |
+| Moody's | **BANCO SENFF** | Rating de Depósitos Bancários | `BBB.br` | **`ML A-3.br`** | `+5` | Estável | 01/07/2026 |
+| Moody's | **ICBC BANCO MULTIPLO** | Rating de Depósitos Bancários | `AA.br` | **`ML A-1.br`** | `+2` | Estável | 03/07/2026 |
+| Moody's | **BANCO ESTADO PARA** | Rating de Depósitos Bancários | `AA-.br` | **`ML A-1.br`** | `+3` | Estável | 11/12/2026 |
+| Moody's | **COOPERATIVA CREDITO MEDICOS** | Rating de Depósitos Bancários | `A+.br` | **`ML A-1.br`** | `+4` | Estável | 25/07/2025 |
+| Moody's | **COOPERFORTE COOPERATIVA CREDITO INVESTIMENTOS** | Rating de Depósitos Bancários | `A+.br` | **`ML A-1.br`** | `+4` | Estável | 12/08/2026 |
+| Moody's | **OURIBANK BANCO MULTIPLO** | Rating de Depósitos Bancários | `A.br` | **`ML A-1.br`** | `+5` | Estável | 21/12/2026 |
+| Moody's | **OURIBANK BANCO MULTIPLO** | Rating de Emissor | `A.br` | **`A+.br`** | `+1` | Estável | 21/12/2026 |
+| Moody's | **COOPERATIVA CENTRAL CREDITO UNICRED** | Rating de Depósitos Bancários | `A-.br` | **`ML A-2.br`** | `+4` | Estável | 21/08/2025 |
+| Moody's | **NEON FINANCEIRA** | Rating de Depósitos Bancários | `A-.br` | **`ML A-2.br`** | `+4` | Estável | 01/10/2025 |
+| Moody's | **BANCO INTER** | Rating de Depósitos Bancários | `AA+.br` | **`ML A-1.br`** | `+1` | Estável | 03/10/2025 |
+| Moody's | **BANCO BMG** | Rating de Depósitos Bancários | `A-.br` | **`ML A-2.br`** | `+4` | Estável | 14/10/2026 |
+| Moody's | **BANCO GUANABARA** | Rating de Depósitos Bancários | `A.br` | **`ML A-1.br`** | `+5` | Estável | 25/11/2025 |
+| Moody's | **BANCO BARI INVESTIMENTOS FINANCIAMENTOS** | Rating de Depósitos Bancários | `A.br` | **`ML A-1.br`** | `+5` | Estável | 21/10/2026 |
+| Moody's | **AGROLEND SOCIEDADE CREDITO** | Rating de Depósitos Bancários | `BBB+.br` | **`ML A-2.br`** | `+5` | Estável | 10/12/2026 |
+| Moody's | **BANCO FATOR** | Rating de Depósitos Bancários | `BBB-.br` | **`ML A-3.br`** | `+6` | Estável | 28/11/2025 |
+| Moody's | **BANCO BS2** | Rating de Depósitos Bancários | `A.br` | **`ML A-1.br`** | `+5` | Estável | 09/12/2025 |
+| Moody's | **BANCO LUSO BRASILEIRO** | Rating de Depósitos Bancários | `BBB+.br` | **`ML A-2.br`** | `+5` | Estável | 12/12/2025 |
+| Moody's | **BR PARTNERS BANCO INVESTIMENTO** | Rating de Depósitos Bancários | `AA.br` | **`ML A-1.br`** | `+2` | Estável | 19/12/2025 |
+| Moody's | **UNIPRIME IGUACU** | Rating de Depósitos Bancários | `BB-.br` | **`ML B.br`** | `+8` | Estável | 22/10/2026 |
+| Moody's | **COOPERATIVA CENTRAL CREDITO ECONOMIA INTERACAO SOLIDARIA** | Rating de Depósitos Bancários | `A-.br` | **`ML A-2.br`** | `+4` | Estável | 15/12/2026 |
+| Moody's | **BANCO ESTADO SERGIPE** | Rating de Depósitos Bancários | `AA-.br` | **`ML A-1.br`** | `+3` | Estável | 18/12/2026 |
+| Moody's | **BANCO TOPAZIO** | Rating de Depósitos Bancários | `A.br` | **`ML A-1.br`** | `+5` | Estável | 09/01/2026 |
+| Moody's | **BANCO DAYCOVAL** | Rating de Depósitos Bancários | `AA+.br` | **`ML A-1.br`** | `+1` | Estável | 16/01/2026 |
+| Moody's | **BANCO AMAZONIA** | Rating de Depósitos Bancários | `AA+.br` | **`ML A-1.br`** | `+1` | Estável | 26/01/2026 |
+| Moody's | **BANCO NORDESTE** | Rating de Depósitos Bancários | `AA+.br` | **`ML A-1.br`** | `+1` | Estável | 23/02/2026 |
+| Moody's | **CREDISIS** | Rating de Depósitos Bancários | `BBB.br` | **`ML A-3.br`** | `+5` | Estável | 25/02/2026 |
+| Moody's | **BANCO INDUSTRIAL** | Rating de Depósitos Bancários | `AA-.br` | **`ML A-1.br`** | `+3` | Estável | 18/03/2026 |
+| Moody's | **BANCO PINE** | Rating de Depósitos Bancários | `A+.br` | **`ML A-1.br`** | `+4` | Estável | 31/03/2026 |
+| Moody's | **BRB** | Rating de Depósitos Bancários | `CCC+.br` | **`ML C.br`** | `+11` | Estável | 01/04/2026 |
+| Moody's | **BANCO RIBEIRAO PRETO** | Rating de Depósitos Bancários | `A+.br` | **`ML A-1.br`** | `+4` | Estável | 09/04/2026 |
+| Moody's | **BANCO ESTADO RIO GRANDE SUL** | Rating de Depósitos Bancários | `AA-.br` | **`ML A-1.br`** | `+3` | Estável | 04/05/2026 |
+| Moody's | **PICPAY BANK** | Rating de Depósitos Bancários | `AA-.br` | **`ML A-1.br`** | `+3` | Estável | 14/05/2026 |
+| Moody's | **BANCO MERCANTIL** | Rating de Depósitos Bancários | `AA.br` | **`ML A-1.br`** | `+2` | Estável | 14/10/2026 |
+| Moody's | **MIDWAY** | Rating de Depósitos Bancários | `A+.br` | **`ML A-1.br`** | `+4` | Estável | 06/11/2026 |
 | Fitch | **ESTADO ALAGOAS** | Standalone Credit Profile | `b+` | **`bb-`** | `+1` | Estável | 11/12/2026 |
 | Fitch | **COOPERATIVA CREDITO UNICRED CENTRO** | National Long Term Rating | `A(bra)` | **`A+(bra)`** | `+1` | Estável | 18/12/2026 |
-| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB-` | **`brBBB`** | `+4` | Negativa | 09/10/2025 |
 | Fitch | **ECO SECURITIZADORA 2022** | notes ser 2 | `AA-sf(bra)` | **`AAAsf(bra)`** | `+3` | Estável | 24/06/2026 |
 
-### 🔴 Rebaixamentos de Rating (Downgrades) — 29
+### 🔴 Rebaixamentos de Rating (Downgrades) — 33
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
+| Moody's | **COMPANHIA SANEAMENTO AMBIENTAL DISTRITO FEDERAL** | Rating de Emissor | `AAA.br` | **`AA.br`** | `-2` | Negativa | 08/12/2026 |
 | Fitch | **BANCO** | Viability Rating | `bb` | **`bb-`** | `-1` | Estável | 04/12/2026 |
 | Fitch | **HIGHLINE II INFRAESTRUTURA TELECOMUNICACOES** | National Long Term Rating | `A-(bra)` | **`BBB(bra)`** | `-2` | Estável | 10/12/2026 |
 | Fitch | **TRANSPORTADORA ASSOCIADA GAS** | Local Currency Long Term Issuer Default Rating | `BBB-` | **`BB+`** | `-1` | Negativa | 11/12/2026 |
@@ -32,8 +70,11 @@
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | Long Term Issuer Default Rating | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | National Long Term Rating | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | Local Currency Long Term Issuer Default Rating | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
-| Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB+` | **`brBBB-`** | `-2` | Estável | 06/03/2024 |
+| Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA` | **`brAA-`** | `-1` | Estável | 27/09/2019 |
+| Moody's | **BRK AMBIENTAL** | 1ª Emissão de Debêntures - Série Única | `AA+.br` | **`AA.br`** | `-1` | Estável | 18/12/2026 |
+| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB-` | **`brB+`** | `-1` | Negativa | 09/10/2025 |
 | Fitch | **ECO SECURITIZADORA 2025** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
+| Moody's | **BETA PRODUTORA ENERGIA SPE** | 1ª Emissão de Debêntures - Série Única | `A-.br` | **`BB.br`** | `-5` | RUR para Rebaixamento | 28/12/2026 |
 | Fitch | **ECO SECURITIZADORA 2026** | notes ser 4 | `AAAsf(bra)` | **`Asf(bra)`** | `-5` | Positiva | 02/12/2026 |
 | Fitch | **ROTA PARA** | BRL 400 mln Hybrid 8.723% Series 11 bond/note 15-Dec-2034 | `BBB-(bra)` | **`CC(bra)`** | `-10` | Estável | 02/12/2026 |
 | Fitch | **CRI OPEA SECURITIZADORA** | Subordinada - BRL 75 mln bond/note 22-Dec-2035 | `A+(bra)` | **`CCC+(bra)`** | `-12` | Estável | 10/12/2026 |
@@ -43,9 +84,9 @@
 | Fitch | **ITAREMA GERACAO ENERGIA** | BRL 46 mln Variable 7.807% bond/note 15-Dec-2028 | `AAA(bra)` | **`AA-(bra)`** | `-3` | Negativa | 11/12/2026 |
 | Fitch | **RINCAO ALBINOS ENERGETICA** | BRL 61 mln Floating bond/note 15-Jun-2037 | `BBB+(bra)` | **`BB-(bra)`** | `-5` | Negativa | 14/12/2026 |
 | Fitch | **RINCAO SAO MIGUEL ENERGETICA** | BRL 38 mln Floating bond/note 15-Jun-2037 credit agreement dated as of 15-Dec-2019 | `BB+(bra)` | **`CC(bra)`** | `-9` | Estável | 14/12/2026 |
+| Fitch | **IN** | USD 698.33 mln 11% bond/note 12-Aug-2030 | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **CSN MINERACAO** | BRL 655 mln 7.067% bond/note 15-Jul-2037 | `B(bra)` | **`CCC+(bra)`** | `-2` | Em Observação | 22/12/2026 |
 | Fitch | **CSN MINERACAO** | BRL 745 mln 6.8798% Series 12 bond/note 15-Jul-2032 | `B(bra)` | **`CCC+(bra)`** | `-2` | Em Observação | 22/12/2026 |
-| Fitch | **IN** | USD 698.33 mln 11% bond/note 12-Aug-2030 | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | BRL 62.585 mln 2a serie 16a Debentures Issuance due 2039 | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | BRL 437.415 mln 1a Serie 16a Debentures Issuance due 2034 | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | BRL 800 mln 1a/2a Series 15a Debentures Issuance due in 15-Apr-2039 | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
@@ -54,9 +95,11 @@
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | BRL 200 mln 7% Series A3 14a Debentures Issuance due in 15-Jul-2038 | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | BRL 180 mln 6.8% Series A2 14a Debentures Issuance due in 15-Jul-2033 | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 
-### 🟡 Mudanças de Perspectiva (Outlook) — 50
+### 🟡 Mudanças de Perspectiva (Outlook) — 56
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva Anterior | Nova Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| Moody's | **AGROLEND SOCIEDADE CREDITO** | Rating de Emissor | `BBB+.br` | Estável | **Positiva** | 10/12/2026 |
+| Moody's | **DEXCO** | Rating de Emissor | `AAA.br` | Negativa | **Estável** | 17/12/2026 |
 | Fitch | **ATHENA SAUDE** | National Long Term Rating | `A(bra)` | Estável | **Negativa** | 02/12/2026 |
 | Fitch | **C MODAS** | National Long Term Rating | `AA(bra)` | Estável | **Positiva** | 10/12/2026 |
 | Fitch | **TRANSPORTADORA ASSOCIADA GAS** | Long Term Issuer Default Rating | `BB+` | Estável | **Negativa** | 11/12/2026 |
@@ -99,6 +142,10 @@
 | Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS SABIA CREDIT** | Senior - Curto prazo | `CP2` | Estável | **Negativa** | 09/12/2026 |
 | Liberum | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS SABIA CREDIT** | Senior - Longo prazo | `A-` | Estável | **Negativa** | 09/12/2026 |
 | Liberum | **INTRABANK FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE ILIMITADA** | Subordinada - Longo prazo | `CCC` | Estável | **Negativa** | 09/12/2026 |
+| Moody's | **CONCESSIONARIA LINHAS 8 9 SISTEMA TRENS METROPOLITANOS SAO PAULO** | 3ª Emissão de Debêntures - Série Única | `AA.br` | Estável | **RUR para Rebaixamento** | 18/12/2026 |
+| Moody's | **CONCESSIONARIA LINHAS 8 9 SISTEMA TRENS METROPOLITANOS SAO PAULO** | 4ª Emissão de Debêntures - Série Única | `AA.br` | Estável | **RUR para Rebaixamento** | 18/12/2026 |
+| Moody's | **POMERWASSER AMBIENTAL S.P..** | 2ª Emissão de Debêntures – 1ª Série | `AA.br` | Estável | **Negativa** | 04/12/2026 |
+| Moody's | **PORTOCEM GERACAO ENERGIA** | 1ª Emissão de Debêntures - Série Única | `A+.br` | Estável | **RUR para Rebaixamento** | 04/12/2026 |
 | Liberum | **DAYCOVAL CONCREDITO CLT FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Curto prazo | `CP2` | Estável | **Negativa** | 17/12/2026 |
 | Liberum | **DAYCOVAL CONCREDITO CLT FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Longo prazo | `A` | Estável | **Negativa** | 17/12/2026 |
 | Liberum | **SIMPLIX CONSIGNADO PRIVADO II FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESP LIMITADA** | Senior - Longo prazo | `A-` | Estável | **Negativa** | 15/12/2026 |
@@ -108,42 +155,42 @@
 | Fitch | **ECO SECURITIZADORA 2024** | certificates ser 3 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **RDVE SUBHOLDING** | BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022 | `AA(bra)` | Estável | **Negativa** | 16/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (44)
+### 🔵 Novos Ratings Atribuídos (64)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **VIBRA ENERGIA** | Long Term Issuer Default Rating | **`BBB-`** | Estável | 07/12/2026 |
 | Fitch | **VIBRA ENERGIA** | National Long Term Rating | **`AAA(bra)`** | Estável | 07/12/2026 |
 | Fitch | **VIBRA ENERGIA** | Local Currency Long Term Issuer Default Rating | **`BBB-`** | Estável | 07/12/2026 |
 | Fitch | **COX TRANSMISSORA 1** | National Long Term Rating | **`AAA(EXP)(bra)`** | Estável | 16/12/2026 |
+| Moody's | **SPRINGS CAPITAL** | Avaliações de Qualidade de Gestor de Investimentos | **`MQ3.br`** | Estável | 18/12/2026 |
 | Fitch | **BULLLA SOCIEDADE CREDITO DIRETO** | National Long Term Rating | **`BBB+(bra)`** | Positiva | 21/12/2026 |
 | Fitch | **BULLLA SOCIEDADE CREDITO DIRETO** | National Short Term Rating | **`F2(bra)`** | Estável | 21/12/2026 |
 | Fitch | **PRAVALER CREDITO UNIVERSITARIO III FIDC** | notes ser 3 | **`AAA(EXP)sf(bra)`** | Estável | 15/12/2026 |
 | Fitch | **SUNO ENERGIAS LIMPAS PROJETOS MADUROS** | BRL 134 mln Floating bond/note 15-Dec-2040 | **`AA(bra)`** | Estável | 30/11/2026 |
+| Moody's | **ISAAC FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | N/A | **`(P)AAA.br (sf)`** | Estável | 30/11/2026 |
+| Moody's | **FIDC PARANA BANCO CONSIGNADO INSS V** | N/A | **`(P)AA-.br (sf)`** | Estável | 30/11/2026 |
 | Fitch | **CONCESSIONARIA LINHAS 5 17 METRO SAO PAULO** | 3rd Debentures Issuance | **`AAA(bra)`** | Estável | 01/12/2026 |
+| Moody's | **BV AUTO IV SEGMENTO FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | N/A | **`BBB-.br (sf)`** | Estável | 01/12/2026 |
 | Fitch | **IP SUL CONCESSIONARIA ILUMINACAO PUBLICA** | BRL 61.33 mln Floating IPCA (Brazil) 7.266% bond/note 15-Dec-2035 | **`AA(bra)`** | Estável | 02/12/2026 |
 | Fitch | **IP SUL CONCESSIONARIA ILUMINACAO PUBLICA** | BRL 58 mln Floating IPCA (Brazil) 7.267% bond/note 15-Dec-2035 | **`AA(bra)`** | Estável | 02/12/2026 |
+| Moody's | **RAIA DROGASIL** | 12ª Emissão de Debêntures - Série Única | **`AAA.br`** | Estável | 02/12/2026 |
 | Fitch | **GRUPO FARTURA HORTIFRUT** | BRL 302 mln Floating CDI (Brazil) 1.3% bond/note 20-Dec-2030 | **`A-(bra)`** | Estável | 03/12/2026 |
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Longo prazo | **`A`** | Estável | 03/12/2026 |
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Curto prazo | **`CP2`** | Estável | 03/12/2026 |
-| Fitch | **AXIA ENERGIA** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
-| Fitch | **AXIA ENERGIA** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
-| Austin | **XVI FIDC** | SENIORES ÚNICA | **`brA+`** | Estável | 08/12/2026 |
+| Moody's | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | 2ª Emissão de Debêntures – Série Única | **`AAA.br`** | Estável | 03/12/2026 |
+| Moody's | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS FIDC PF FGTS** | N/A | **`(P)AAA.br (sf)`** | Estável | 04/12/2026 |
+| Moody's | **OCEANPACT SERVICOS MARITIMOS** | 9ª Emissão de Debêntures - Série Única | **`A+.br`** | Positiva | 04/12/2026 |
+| Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
+| Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
+| Moody's | **SOLIS PINE MULTI** | N/A | **`AAA.br (sf)`** | Estável | 07/12/2026 |
 | Austin | **XVI FIDC** | SUBORDINADAS PREFERENCIAIS | **`brBBB+`** | Estável | 08/12/2026 |
+| Austin | **XVI FIDC** | SENIORES ÚNICA | **`brA+`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 2 bln Floating bond/note 15-Sep-2038 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 293.25 mln Floating bond/note 15-Sep-2033 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 750 mln Floating bond/note 15-Sep-2037 | **`AAA(bra)`** | Estável | 08/12/2026 |
-| Fitch | **SUZANO** | BRL 956.75 mln Floating bond/note 15-Sep-2035 | **`AAA(bra)`** | Estável | 08/12/2026 |
-| Fitch | **ITAREMA GERACAO ENERGIA** | BRL 36 mln Variable 7.807% bond/note 15-Dec-2028 | **`AA-(bra)`** | Negativa | 11/12/2026 |
-| Fitch | **COMPANHIA SANEAMENTO BASICO ESTADO SAO PAULO** | 43rd Debentures 1st serie | **`AAA(bra)`** | Estável | 11/12/2026 |
-| Fitch | **COMPANHIA SANEAMENTO BASICO ESTADO SAO PAULO** | 43rd Debentures 2nd serie | **`AAA(bra)`** | Estável | 11/12/2026 |
-| Fitch | **COMPANHIA SANEAMENTO BASICO ESTADO SAO PAULO** | 43rd Debentures 3rd serie | **`AAA(bra)`** | Estável | 11/12/2026 |
-| Fitch | **CENTRAL FOTOVOLTAICA SAO PEDRO IV** | BRL 57 mln 4.4% bond/note 15-Dec-2034 | **`AAA(bra)`** | Estável | 14/12/2026 |
-| Fitch | **CENTRAL FOTOVOLTAICA SAO PEDRO II** | BRL 70 mln 4.4% bond/note 15-Dec-2034 | **`AAA(bra)`** | Estável | 14/12/2026 |
-| Fitch | **RINCAO ALBINOS ENERGETICA** | BRL 59 mln Floating bond/note 15-Jun-2037 | **`BB-(bra)`** | Negativa | 14/12/2026 |
-| Fitch | **RINCAO SAO MIGUEL ENERGETICA** | BRL 36 mln Floating bond/note 15-Jun-2037 credit agreement dated as of 15-Dec-2019 | **`CC(bra)`** | Estável | 14/12/2026 |
-| *...e mais 14 novos ratings.* | | | | | |
+| *...e mais 34 novos ratings.* | | | | | |
 
-### ⚪ Ratings Retirados / Liquidados (22)
+### ⚪ Ratings Retirados / Liquidados (23)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | National Long Term Rating | `AA(bra)` | Negativa | 09/12/2026 |
@@ -168,7 +215,8 @@
 | Fitch | **ENEVA** | 13rd Issuance 1st serie BRL 838.07 mln Floating CDI (Brazil) 0.9% bond/note 15-Dec-2029 | `AAA(bra)` | Estável | 18/12/2026 |
 | Fitch | **NEXA RESOURCES** | USD 500 mln 6.5% bond/note 18-Jan-2028 | `BBB-` | Em Observação | 21/12/2026 |
 | Fitch | **AQUAPOLO AMBIENTAL** | BRL 326.7 mln Floating bond/note 01-Aug-2029 | `BB+(bra)` | Em Observação | 29/12/2026 |
+| Fitch | **TRANSMISSORA ALIANCA ENERGIA ELETRICA** | 11a Emissão de Deb - BRL 800 mln Floating bond/note 30-Dec-2026 | `AAA(bra)` | Estável | 30/12/2026 |
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (29/12/2026 → 30/12/2026)
-*Total nas últimas 24h: 🟢 1 upgrades | 🔴 0 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*
+*Total nas últimas 24h: 🟢 39 upgrades | 🔴 5 downgrades | 🔵 2 novos | 🟡 6 perspectivas | ⚪ 1 retirados.*
