@@ -1,7 +1,7 @@
 window.PULSERATINGS_LAST_UPDATES = {
   "moodys_ratings.csv": {
     "min": "2026-06-08",
-    "max": "2026-11-30"
+    "max": "2026-12-30"
   },
   "ratings_emissores.csv": {
     "min": "2026-06-05",
@@ -36,7 +36,7 @@ window.PULSERATINGS_LAST_UPDATES = {
     "max": "2026-12-30"
   },
   "moodys_emissores.csv": {
-    "min": "2026-11-30",
-    "max": "2026-11-30"
+    "min": "2026-12-30",
+    "max": "2026-12-30"
   }
 };

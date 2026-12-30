@@ -1,17 +1,17 @@
-import datetime
+import json
 import random
 import re
+import threading
 import time
-import xml.etree.ElementTree as ET
-import zipfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import requests
-from bs4 import BeautifulSoup
 from curl_cffi import requests as crequests
 
-BASE_URL = "https://moodyslocal.com.br"
-CACHE_FILE = Path("/tmp/moodys_local_brazil.xlsx")
+BASE_URL = "https://moodyslocal.com"
+RATINGS_URL = f"{BASE_URL}/pt/ratings?pais=br&filas=50"
+CACHE_FILE = Path("/tmp/moodys_local_brazil.json")
 CACHE_MAX_AGE_SECONDS = 7200  # 2 horas
 
 PROXY_LIST_URLs = [
@@ -20,19 +20,41 @@ PROXY_LIST_URLs = [
     "https://raw.githubusercontent.com/clkettenbach/free-proxy-sources/main/txt/proxies.txt",
 ]
 
-IMPERSONATE_PROFILES = ["chrome124", "safari17_0", "chrome", "safari18_0"]
+IMPERSONATE_PROFILES = ["chrome", "safari17_0", "safari18_0", "chrome124"]
 
+SECTOR_MAP = {
+    "corporates": "Empresas Não-Financeiras",
+    "structured-finance": "Finanças Estruturadas",
+    "financial-institutions": "Instituições Financeiras",
+    "insurance": "Instituições Financeiras",
+    "infrastructure-projects": "Projetos de Infraestrutura",
+    "sub-sovereigns": "Subsoberanos",
+    "public-finance": "Subsoberanos",
+    "funds": "Fundos",
+}
 
-def excel_date_to_str(val) -> str:
-    """Converte datas seriais do Excel para string no formato YYYY-MM-DD."""
-    if not val:
-        return ""
-    try:
-        fval = float(val)
-        d = datetime.date(1899, 12, 30) + datetime.timedelta(days=int(fval))
-        return d.strftime("%Y-%m-%d")
-    except (ValueError, TypeError):
-        return str(val).split()[0]
+OUTLOOK_MAP = {
+    "Stable": "Perspectiva estável",
+    "Negative": "Perspectiva negativa",
+    "Positive": "Perspectiva positiva",
+    "Review for DNG": "RUR para Rebaixamento",
+    "Review for UPG": "RUR para Elevação",
+    "Developing": "Em desenvolvimento",
+}
+
+HEADERS = [
+    "Setor",
+    "Emissor",
+    "Produto",
+    "Instrumento",
+    "Objeto",
+    "Rating / Avaliação",
+    "Perspectiva",
+    "Última data de atualização",
+]
+
+_JSON_DECODER = json.JSONDecoder()
+_NEXT_PUSH_RE = re.compile(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', re.DOTALL)
 
 
 def fetch_proxy_list(logger) -> list[str]:
@@ -51,24 +73,29 @@ def fetch_proxy_list(logger) -> list[str]:
     return []
 
 
-def get_moodys_session(logger, base_url: str = BASE_URL):
+def _is_valid_moodys_html(html: str) -> bool:
+    lower = html.lower()
+    return "moodys" in lower and ("issuerid" in lower or "classificações" in lower or "ratings" in lower)
+
+
+def get_moodys_session(logger, test_url: str = RATINGS_URL):
     """
-    Tenta abrir conexão direta com a Moody's Local utilizando perfis modernos de impersonate.
+    Abre conexão direta com a Moody's Local utilizando perfis modernos de impersonate.
     Caso retorne 403 (bloqueio Cloudflare), busca e rotaciona proxies públicos.
 
-    Retorna uma tupla (session, impersonate_profile)
+    Retorna uma tupla (proxies_dict_or_none, impersonate_profile).
     """
     logger.info("Tentando conexão direta com a Moody's Local...")
 
     for profile in IMPERSONATE_PROFILES:
         try:
             session = crequests.Session()
-            resp = session.get(base_url, impersonate=profile, timeout=20)
-            if resp.status_code == 200:
+            resp = session.get(test_url, impersonate=profile, timeout=20)
+            if resp.status_code == 200 and _is_valid_moodys_html(resp.text):
                 logger.info(
                     f"Conexão direta bem-sucedida usando perfil {profile}! Nenhum proxy será utilizado."
                 )
-                return session, profile
+                return None, profile
             elif resp.status_code == 403:
                 logger.warning(f"Perfil {profile} retornou 403 Forbidden.")
             else:
@@ -93,188 +120,214 @@ def get_moodys_session(logger, base_url: str = BASE_URL):
         test_session = crequests.Session()
         test_session.proxies = proxies_dict
 
-        for profile in ("chrome124", "safari17_0", "chrome"):
+        for profile in IMPERSONATE_PROFILES:
             try:
-                resp = test_session.get(base_url, impersonate=profile, timeout=10)
-                if resp.status_code == 200 and (
-                    "moodys" in resp.text.lower()
-                    or "classificações" in resp.text.lower()
-                    or "vigentes" in resp.text.lower()
-                ):
+                resp = test_session.get(test_url, impersonate=profile, timeout=10)
+                if resp.status_code == 200 and _is_valid_moodys_html(resp.text):
                     logger.info(f"Proxy funcional encontrado! Usando {proxy_url} ({profile})")
-                    return test_session, profile
+                    return proxies_dict, profile
             except Exception:
                 pass
 
     raise RuntimeError("Todos os proxies testados falharam ou foram bloqueados pela Moody's Local.")
 
 
-def find_download_url(logger, session, profile: str) -> str:
-    """Busca o link de download do Excel na página inicial da Moody's Local."""
-    resp = session.get(BASE_URL, impersonate=profile, timeout=45)
-    resp.raise_for_status()
-
-    soup = BeautifulSoup(resp.text, "html.parser")
-    download_url = None
-
-    for a in soup.find_all("a", href=True):
-        text = a.get_text(strip=True)
-        href = a["href"]
-        if "Lista de Classificações Vigentes" in text or re.search(
-            r"MOODYS_LOCAL_BRAZIL.*\.xlsx?", href, re.IGNORECASE
-        ):
-            download_url = href if href.startswith("http") else BASE_URL.rstrip("/") + "/" + href.lstrip("/")
-            break
-
-    if not download_url:
-        raise ValueError("Link do arquivo Excel não encontrado na página da Moody's.")
-
-    return download_url
+def _extract_table_data(html: str) -> tuple[list[dict], int]:
+    """Extrai o array `rows` e `totalPages` da tabela de ratings no payload Next.js RSC."""
+    for m in _NEXT_PUSH_RE.finditer(html):
+        chunk = m.group(1)
+        if "issuerId" in chunk and "rows" in chunk:
+            try:
+                decoded = json.loads('"' + chunk + '"')
+            except json.JSONDecodeError:
+                continue
+            idx = decoded.find('"rows":[')
+            if idx == -1:
+                continue
+            rows, end_idx = _JSON_DECODER.raw_decode(decoded, idx + len('"rows":'))
+            tp_match = re.search(r'"totalPages":(\d+)', decoded[end_idx:])
+            total_pages = int(tp_match.group(1)) if tp_match else 1
+            return rows, total_pages
+    return [], 1
 
 
-def ensure_moodys_file_downloaded(logger) -> Path:
-    """
-    Garante o download do arquivo Excel da Moody's Local.
-    Reutiliza cache se o arquivo já existir com tamanho válido (> 1MB) e idade < 2h,
-    evitando que scrapers executados em sequência façam downloads duplicados de 60MB.
-    """
-    if CACHE_FILE.exists():
-        file_age = time.time() - CACHE_FILE.stat().st_mtime
-        file_size = CACHE_FILE.stat().st_size
-        if file_size > 1024 * 1024 and file_age < CACHE_MAX_AGE_SECONDS:
-            logger.info(
-                f"Reutilizando arquivo Excel em cache: {CACHE_FILE} ({file_size / 1024 / 1024:.2f} MB, {file_age / 60:.1f} min)"
-            )
-            return CACHE_FILE
+def _build_pt_issuer_url(issuer_url: str) -> str:
+    """Converte o caminho relativo `/issuers/...` para a URL completa em português."""
+    if not issuer_url:
+        return ""
+    pt_path = issuer_url.replace("/issuers/", "/emissores/", 1)
+    return f"{BASE_URL}/pt{pt_path}"
 
-    session, profile = get_moodys_session(logger, BASE_URL)
-    download_url = find_download_url(logger, session, profile)
-    logger.info(f"Link do Excel identificado: {download_url}")
 
-    temp_cache = CACHE_FILE.with_suffix(".tmp")
+def _fetch_table_with_retry(
+    url: str, profile: str, proxies_dict: dict | None, thread_local: threading.local
+) -> tuple[list[dict], int]:
+    """Busca uma URL da Moody's Local usando sessão por thread e retorna (rows, total_pages)."""
+    if not hasattr(thread_local, "session"):
+        sess = crequests.Session()
+        if proxies_dict:
+            sess.proxies = proxies_dict
+        thread_local.session = sess
 
-    for attempt in range(1, 4):
+    for attempt in range(3):
         try:
-            logger.info(f"Baixando arquivo Excel (tentativa {attempt}/3, timeout=300s)...")
-            resp_file = session.get(download_url, impersonate=profile, timeout=300)
-            resp_file.raise_for_status()
-
-            content = resp_file.content
-            if len(content) < 1024 * 1024:
-                raise ValueError(
-                    f"Arquivo baixado muito pequeno ({len(content)} bytes). Possível erro na resposta."
-                )
-
-            with temp_cache.open("wb") as f:
-                f.write(content)
-
-            temp_cache.replace(CACHE_FILE)
-            logger.info(
-                f"Download concluído com sucesso: {len(content) / 1024 / 1024:.2f} MB salvos em {CACHE_FILE}"
-            )
-            return CACHE_FILE
-        except Exception as e:
-            logger.warning(f"Tentativa {attempt} de download falhou: {e}")
-            if attempt == 3:
-                raise
-            time.sleep(3)
-
-    return CACHE_FILE
+            resp = thread_local.session.get(url, impersonate=profile, timeout=25)
+            if resp.status_code == 200:
+                return _extract_table_data(resp.text)
+            time.sleep(1.0 * (attempt + 1))
+        except Exception:
+            time.sleep(1.0 * (attempt + 1))
+    return [], 1
 
 
-def parse_moodys_xlsx(xlsx_path: Path):
+def _fetch_brazil_issuers(logger, profile: str, proxies_dict: dict | None) -> list[dict]:
+    """Coleta todas as páginas da listagem `/pt/ratings?pais=br`."""
+    thread_local = threading.local()
+    first_rows, total_pages = _fetch_table_with_retry(RATINGS_URL, profile, proxies_dict, thread_local)
+    if not first_rows:
+        raise ValueError("Nenhum emissor encontrado na página inicial de ratings da Moody's Local.")
+
+    all_issuers = list(first_rows)
+    if total_pages > 1:
+        urls = [f"{RATINGS_URL}&page={p}" for p in range(2, total_pages + 1)]
+        with ThreadPoolExecutor(max_workers=8) as executor:
+            for rows, _ in executor.map(
+                lambda u: _fetch_table_with_retry(u, profile, proxies_dict, thread_local), urls
+            ):
+                all_issuers.extend(rows)
+
+    logger.info(f"Listagem Moody's Brasil: {len(all_issuers)} emissores em {total_pages} páginas.")
+    return all_issuers
+
+
+def _map_sector(sectors: list[str] | None) -> str:
+    if not sectors:
+        return ""
+    root = sectors[0].split("/")[0]
+    return SECTOR_MAP.get(root, root)
+
+
+def _map_product(rating_type: str, sectors: list[str] | None, rating: str) -> str:
+    if (sectors and sectors[0].startswith("structured-finance")) or "(sf)" in rating.lower():
+        return "Rating de Operação Estruturada"
+    if "Depósito" in rating_type:
+        return "Rating de Depósitos Bancários"
+    if "Emissão" in rating_type:
+        return "Rating de Dívida"
+    if "Gestor de Investimentos" in rating_type:
+        return "Avaliações de Qualidade de Gestor de Investimentos"
+    if "Corporativo" in rating_type:
+        return "Rating Corporativo"
+    if "Força Financeira" in rating_type:
+        return "Rating de Força Financeira"
+    if "Emissor" in rating_type:
+        return "Rating de Emissor"
+    return rating_type
+
+
+def _map_outlook(outlook: str | None) -> str:
+    if not outlook:
+        return "-"
+    return OUTLOOK_MAP.get(outlook.strip(), outlook.strip())
+
+
+def get_moodys_issuers(logger) -> list[tuple[str, str]]:
     """
-    Faz o parse ultra-rápido via streaming XML do XLSX da Moody's Local.
-    Evita o carregamento pesado de milhões de células vazias geradas pelo Excel original.
-
-    Retorna (headers, data_rows, file_date)
+    Retorna lista única de (no_emissor, link) dos emissores brasileiros vigentes na Moody's Local.
     """
-    zf = zipfile.ZipFile(xlsx_path)
-    shared_strings = []
-
-    if "xl/sharedStrings.xml" in zf.namelist():
-        with zf.open("xl/sharedStrings.xml") as f:
-            for _event, elem in ET.iterparse(f):
-                if elem.tag.endswith("}t"):
-                    shared_strings.append(elem.text or "")
-                elem.clear()
-
-    headers = None
-    data_rows = []
-    file_date = None
-
-    with zf.open("xl/worksheets/sheet1.xml") as f:
-        for _event, elem in ET.iterparse(f, events=("end",)):
-            if elem.tag.endswith("}row"):
-                cell_dict = {}
-                for cell in elem:
-                    if cell.tag.endswith("}c"):
-                        ref = cell.attrib.get("r", "")
-                        col = "".join(c for c in ref if c.isalpha())
-                        if col in ("A", "B", "C", "D", "E", "F", "G", "H"):
-                            t_type = cell.attrib.get("t")
-                            v_elem = cell.find("{http://schemas.openxmlformats.org/spreadsheetml/2006/main}v")
-                            if v_elem is not None and v_elem.text is not None:
-                                val = v_elem.text
-                                if t_type == "s":
-                                    idx = int(val)
-                                    val = shared_strings[idx] if idx < len(shared_strings) else val
-                                cell_dict[col] = val
-
-                # Busca Data de Atualização nos metadados
-                if (
-                    file_date is None
-                    and "G" in cell_dict
-                    and "Data de Atualização" in str(cell_dict.get("G", ""))
-                ):
-                    raw_dt = cell_dict.get("H")
-                    if raw_dt:
-                        file_date = excel_date_to_str(raw_dt)
-
-                # Busca linha do cabeçalho
-                if headers is None:
-                    if cell_dict.get("B") == "Emissor" and cell_dict.get("F") == "Rating / Avaliação":
-                        headers = [
-                            cell_dict.get("A", "Setor"),
-                            cell_dict.get("B", "Emissor"),
-                            cell_dict.get("C", "Produto"),
-                            cell_dict.get("D", "Instrumento"),
-                            cell_dict.get("E", "Objeto"),
-                            cell_dict.get("F", "Rating / Avaliação"),
-                            cell_dict.get("G", "Perspectiva"),
-                            cell_dict.get("H", "Última data de atualização"),
-                        ]
-                else:
-                    emissor_val = cell_dict.get("B")
-                    if not emissor_val or str(emissor_val).strip() in ("", "None", "-"):
-                        elem.clear()
-                        break
-
-                    dt_val = excel_date_to_str(cell_dict.get("H", ""))
-                    row = [
-                        cell_dict.get("A"),
-                        cell_dict.get("B"),
-                        cell_dict.get("C"),
-                        cell_dict.get("D"),
-                        cell_dict.get("E"),
-                        cell_dict.get("F"),
-                        cell_dict.get("G"),
-                        dt_val,
-                    ]
-                    data_rows.append(row)
-
-                elem.clear()
-
-    return headers, data_rows, file_date
+    proxies_dict, profile = get_moodys_session(logger, RATINGS_URL)
+    issuers = _fetch_brazil_issuers(logger, profile, proxies_dict)
+    seen = set()
+    result = []
+    for item in issuers:
+        name = (item.get("issuerName") or "").strip()
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        link = _build_pt_issuer_url(item.get("issuerUrl") or "")
+        result.append((name, link))
+    return result
 
 
 def get_moodys_raw_data(logger):
     """
-    Função principal unificada:
-    1. Baixa/recupera o arquivo Excel com cache e retry.
-    2. Realiza o parse eficiente dos dados.
+    Obtém todos os ratings vigentes da Moody's Local Brasil (por emissor e instrumento),
+    utilizando cache em JSON por até 2 horas.
 
     Retorna (headers, data_rows, file_date)
     """
-    xlsx_path = ensure_moodys_file_downloaded(logger)
-    return parse_moodys_xlsx(xlsx_path)
+    raw_ratings = None
+    if CACHE_FILE.exists():
+        file_age = time.time() - CACHE_FILE.stat().st_mtime
+        if CACHE_FILE.stat().st_size > 1024 and file_age < CACHE_MAX_AGE_SECONDS:
+            try:
+                raw_ratings = json.loads(CACHE_FILE.read_text(encoding="utf-8"))
+                logger.info(
+                    f"Reutilizando cache Moody's Local: {CACHE_FILE} ({len(raw_ratings)} registros, {file_age / 60:.1f} min)"
+                )
+            except Exception:
+                raw_ratings = None
+
+    if raw_ratings is None:
+        proxies_dict, profile = get_moodys_session(logger, RATINGS_URL)
+        issuers = _fetch_brazil_issuers(logger, profile, proxies_dict)
+        thread_local = threading.local()
+
+        def fetch_issuer_ratings(issuer_row: dict) -> list[dict]:
+            pt_url = _build_pt_issuer_url(issuer_row.get("issuerUrl") or "")
+            if not pt_url:
+                return [issuer_row]
+            rows, total_pages = _fetch_table_with_retry(
+                f"{pt_url}?rat_filas=50", profile, proxies_dict, thread_local
+            )
+            if not rows:
+                return [issuer_row]
+            collected = list(rows)
+            for page in range(2, total_pages + 1):
+                more_rows, _ = _fetch_table_with_retry(
+                    f"{pt_url}?rat_filas=50&rat_page={page}", profile, proxies_dict, thread_local
+                )
+                collected.extend(more_rows)
+            return collected
+
+        raw_ratings = []
+        with ThreadPoolExecutor(max_workers=10) as executor:
+            for issuer_rows in executor.map(fetch_issuer_ratings, issuers):
+                raw_ratings.extend(issuer_rows)
+
+        if raw_ratings:
+            temp_cache = CACHE_FILE.with_suffix(".tmp")
+            temp_cache.write_text(json.dumps(raw_ratings, ensure_ascii=False), encoding="utf-8")
+            temp_cache.replace(CACHE_FILE)
+            logger.info(f"Cache Moody's Local salvo: {len(raw_ratings)} ratings em {CACHE_FILE}")
+
+    data_rows = []
+    max_date = ""
+    for item in raw_ratings:
+        if item.get("withdrawn"):
+            continue
+        emissor = (item.get("issuerName") or "").strip()
+        if not emissor:
+            continue
+        sectors = item.get("sectors") or []
+        rating_type = (item.get("ratingType") or "").strip()
+        rating = (item.get("rating") or "").strip()
+        instrument = (item.get("instrument") or "").strip() or "N/A"
+        dt_rating = (item.get("date") or "").strip()[:10]
+        if dt_rating > max_date:
+            max_date = dt_rating
+
+        data_rows.append(
+            [
+                _map_sector(sectors),
+                emissor,
+                _map_product(rating_type, sectors, rating),
+                instrument,
+                rating_type,
+                rating,
+                _map_outlook(item.get("outlook")),
+                dt_rating,
+            ]
+        )
+
+    return HEADERS, data_rows, (max_date or None)

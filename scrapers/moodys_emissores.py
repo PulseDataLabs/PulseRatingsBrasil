@@ -36,30 +36,24 @@ class MoodysEmissoresScraper(BaseScraper):
     source = "Moody's"
 
     def fetch(self) -> pd.DataFrame:
-        from scrapers.utils.moodys_helper import get_moodys_raw_data
+        from scrapers.utils.moodys_helper import get_moodys_issuers
 
         print_start("Obtendo dados da Moody's Local...")
         try:
-            headers, data_rows, file_date = get_moodys_raw_data(self.logger)
+            issuers = get_moodys_issuers(self.logger)
         except Exception as e:
             self.logger.error(f"Erro ao obter dados da Moody's Local: {e}")
             print_fail(f"Erro ao obter dados: {e}")
             return pd.DataFrame()
 
-        if not data_rows or not headers:
-            self.logger.warning("Nenhum dado retornado do arquivo da Moody's.")
+        if not issuers:
+            self.logger.warning("Nenhum emissor retornado da Moody's Local.")
             return pd.DataFrame()
 
-        df = pd.DataFrame(data_rows, columns=headers)
-        df.rename(columns={"Emissor": "no_emissor"}, inplace=True)
-        df.drop_duplicates(subset=["no_emissor"], inplace=True)
-
         today_str, _ = agora_brt()
-        df.insert(0, "dt_captura", today_str)
-        df["link"] = ""
-
-        # Mantém apenas as colunas unificadas
-        df = df[["dt_captura", "no_emissor", "link"]]
+        df = pd.DataFrame(
+            [{"dt_captura": today_str, "no_emissor": name, "link": link} for name, link in issuers]
+        )
 
         print_done(f"{len(df)} emissores extraídos")
         return df

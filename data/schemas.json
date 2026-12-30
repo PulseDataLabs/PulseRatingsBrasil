@@ -7,32 +7,32 @@
       {
         "name": "no_setor",
         "type": "str",
-        "example": ""
+        "example": "Projetos de Infraestrutura"
       },
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Avla Seguros Brasil S.A."
+        "example": "Mantiqueira Holding S.A."
       },
       {
         "name": "no_tipo_rating",
         "type": "str",
-        "example": "Rating de Força Financeira"
+        "example": "Rating de Dívida"
       },
       {
         "name": "de_instrumento",
         "type": "str",
-        "example": "N/A"
+        "example": "1ª Emissão de Debêntures - Série Única"
       },
       {
         "name": "de_objeto",
         "type": "str",
-        "example": "Rating de Força Financeira"
+        "example": "Rating de Emissão - Longo Prazo"
       },
       {
         "name": "de_rating_br",
         "type": "str",
-        "example": "A-.br"
+        "example": "AAA.br"
       },
       {
         "name": "de_outlook",
@@ -42,12 +42,12 @@
       {
         "name": "dt_rating",
         "type": "date",
-        "example": "2026-08-07"
+        "example": "2026-12-29"
       },
       {
         "name": "dh_atu_arquivo",
         "type": "str",
-        "example": "2026-11-27"
+        "example": "2026-12-29"
       }
     ]
   },
@@ -400,12 +400,12 @@
       {
         "name": "no_emissor",
         "type": "str",
-        "example": "Avla Seguros Brasil S.A."
+        "example": "Mantiqueira Holding S.A."
       },
       {
         "name": "link",
         "type": "str",
-        "example": ""
+        "example": "https://moodyslocal.com/pt/emissores/BR908/mantiqueira-holding-sa"
       }
     ]
   }
