@@ -1,17 +1,17 @@
-# 📊 Relatório de Movimentações de Ratings (30/12/2026)
+# 📊 Relatório de Movimentações de Ratings (31/12/2026)
 
 *Painel consolidado de **Upgrades**, **Downgrades**, **Novos Ratings** e **Alterações de Perspectiva**.*
 
-*Período monitorado: **30/11/2026** a **30/12/2026**.*
+*Período monitorado: **01/12/2026** a **31/12/2026**.*
 
 ### 📈 Resumo Geral do Período Monitorado
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
 | 🟢 **Upgrades (Elevações)** | 40 | 2 | **42** |
 | 🔴 **Downgrades (Rebaixamentos)** | 9 | 26 | **35** |
-| 🔵 **Novos Ratings** | 7 | 57 | **64** |
+| 🔵 **Novos Ratings** | 7 | 55 | **62** |
 | 🟡 **Mudanças de Perspectiva** | 10 | 46 | **56** |
-| ⚪ **Ratings Retirados / Liquidados** | 3 | 20 | **23** |
+| ⚪ **Ratings Retirados / Liquidados** | 3 | 21 | **24** |
 
 ### 🟢 Elevações de Rating (Upgrades) — 42
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
@@ -56,7 +56,7 @@
 | Moody's | **MIDWAY** | Rating de Depósitos Bancários | `A+.br` | **`ML A-1.br`** | `+4` | Estável | 06/11/2026 |
 | Fitch | **ESTADO ALAGOAS** | Standalone Credit Profile | `b+` | **`bb-`** | `+1` | Estável | 11/12/2026 |
 | Fitch | **COOPERATIVA CREDITO UNICRED CENTRO** | National Long Term Rating | `A(bra)` | **`A+(bra)`** | `+1` | Estável | 18/12/2026 |
-| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB-` | **`brBB+`** | `+2` | Negativa | 09/10/2025 |
+| Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB-` | **`brBBB+`** | `+2` | Estável | 06/03/2024 |
 | Fitch | **ECO SECURITIZADORA 2022** | notes ser 2 | `AA-sf(bra)` | **`AAAsf(bra)`** | `+3` | Estável | 24/06/2026 |
 
 ### 🔴 Rebaixamentos de Rating (Downgrades) — 35
@@ -158,7 +158,7 @@
 | Fitch | **ECO SECURITIZADORA 2024** | certificates ser 3 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **RDVE SUBHOLDING** | BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022 | `AA(bra)` | Estável | **Negativa** | 16/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (64)
+### 🔵 Novos Ratings Atribuídos (62)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **VIBRA ENERGIA** | Long Term Issuer Default Rating | **`BBB-`** | Estável | 07/12/2026 |
@@ -169,31 +169,31 @@
 | Fitch | **BULLLA SOCIEDADE CREDITO DIRETO** | National Long Term Rating | **`BBB+(bra)`** | Positiva | 21/12/2026 |
 | Fitch | **BULLLA SOCIEDADE CREDITO DIRETO** | National Short Term Rating | **`F2(bra)`** | Estável | 21/12/2026 |
 | Fitch | **PRAVALER CREDITO UNIVERSITARIO III FIDC** | notes ser 3 | **`AAA(EXP)sf(bra)`** | Estável | 15/12/2026 |
-| Fitch | **SUNO ENERGIAS LIMPAS PROJETOS MADUROS** | BRL 134 mln Floating bond/note 15-Dec-2040 | **`AA(bra)`** | Estável | 30/11/2026 |
-| Moody's | **ISAAC FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | N/A | **`(P)AAA.br (sf)`** | Estável | 30/11/2026 |
-| Moody's | **FIDC PARANA BANCO CONSIGNADO INSS V** | N/A | **`(P)AA-.br (sf)`** | Estável | 30/11/2026 |
-| Fitch | **CONCESSIONARIA LINHAS 5 17 METRO SAO PAULO** | 3rd Debentures Issuance | **`AAA(bra)`** | Estável | 01/12/2026 |
 | Moody's | **BV AUTO IV SEGMENTO FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | N/A | **`BBB-.br (sf)`** | Estável | 01/12/2026 |
+| Fitch | **CONCESSIONARIA LINHAS 5 17 METRO SAO PAULO** | 3rd Debentures Issuance | **`AAA(bra)`** | Estável | 01/12/2026 |
 | Fitch | **IP SUL CONCESSIONARIA ILUMINACAO PUBLICA** | BRL 61.33 mln Floating IPCA (Brazil) 7.266% bond/note 15-Dec-2035 | **`AA(bra)`** | Estável | 02/12/2026 |
-| Fitch | **IP SUL CONCESSIONARIA ILUMINACAO PUBLICA** | BRL 58 mln Floating IPCA (Brazil) 7.267% bond/note 15-Dec-2035 | **`AA(bra)`** | Estável | 02/12/2026 |
 | Moody's | **RAIA DROGASIL** | 12ª Emissão de Debêntures - Série Única | **`AAA.br`** | Estável | 02/12/2026 |
+| Fitch | **IP SUL CONCESSIONARIA ILUMINACAO PUBLICA** | BRL 58 mln Floating IPCA (Brazil) 7.267% bond/note 15-Dec-2035 | **`AA(bra)`** | Estável | 02/12/2026 |
+| Moody's | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | 2ª Emissão de Debêntures – Série Única | **`AAA.br`** | Estável | 03/12/2026 |
 | Fitch | **GRUPO FARTURA HORTIFRUT** | BRL 302 mln Floating CDI (Brazil) 1.3% bond/note 20-Dec-2030 | **`A-(bra)`** | Estável | 03/12/2026 |
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Longo prazo | **`A`** | Estável | 03/12/2026 |
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Curto prazo | **`CP2`** | Estável | 03/12/2026 |
-| Moody's | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | 2ª Emissão de Debêntures – Série Única | **`AAA.br`** | Estável | 03/12/2026 |
 | Moody's | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS FIDC PF FGTS** | N/A | **`(P)AAA.br (sf)`** | Estável | 04/12/2026 |
 | Moody's | **OCEANPACT SERVICOS MARITIMOS** | 9ª Emissão de Debêntures - Série Única | **`A+.br`** | Positiva | 04/12/2026 |
+| Moody's | **SOLIS PINE MULTI** | N/A | **`AAA.br (sf)`** | Estável | 07/12/2026 |
 | Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
 | Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
-| Moody's | **SOLIS PINE MULTI** | N/A | **`AAA.br (sf)`** | Estável | 07/12/2026 |
+| Moody's | **IGUA SERGIPE** | 5ª Emissão de Debêntures - 1ª Série | **`AA-.br`** | Estável | 08/12/2026 |
+| Moody's | **IGUA SERGIPE** | 5ª Emissão de Debêntures - 2ª Série | **`AA-.br`** | Estável | 08/12/2026 |
+| Moody's | **ARAGUAIA SANEAMENTO** | 1ªEmissão de Debentures - Série Única | **`AA.br`** | Estável | 08/12/2026 |
 | Austin | **XVI FIDC** | SUBORDINADAS PREFERENCIAIS | **`brBBB+`** | Estável | 08/12/2026 |
 | Austin | **XVI FIDC** | SENIORES ÚNICA | **`brA+`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 2 bln Floating bond/note 15-Sep-2038 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 293.25 mln Floating bond/note 15-Sep-2033 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 750 mln Floating bond/note 15-Sep-2037 | **`AAA(bra)`** | Estável | 08/12/2026 |
-| *...e mais 34 novos ratings.* | | | | | |
+| *...e mais 32 novos ratings.* | | | | | |
 
-### ⚪ Ratings Retirados / Liquidados (23)
+### ⚪ Ratings Retirados / Liquidados (24)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | National Long Term Rating | `AA(bra)` | Negativa | 09/12/2026 |
@@ -205,6 +205,7 @@
 | Fitch | **OPEA SECURITIZADORA 2026** | notes | `AAA(EXP)sf(bra)` | Estável | 02/12/2026 |
 | Fitch | **RIZA SECURITIZADORA 2023** | certificates ser 3 | `AAAsf(bra)` | Estável | 04/11/2026 |
 | Fitch | **OPEA SECURITIZADORA 2017** | certificates ser 2017-165 | `AAAsf(bra)` | Estável | 19/11/2026 |
+| Fitch | **AMPLA ENERGIA SERVICOS** | 1a Emissao Notas Comerciais  BRL 1800 mln CDI + 0.9% Floating CDI (Brazil) CDI bond/note Apr-2026 | `F1+(bra)` | Em Observação | 01/12/2026 |
 | Fitch | **SMARTFIT ESCOLA GINASTICA DANCA** | BRL 600 mln Floating CDI (Brazil) 1.95% bond/note 20-Oct-2030 | `AA+(bra)` | Estável | 02/12/2026 |
 | Fitch | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | BRL 200M 1st Debentures due 2029 | `AA(bra)` | Em Observação | 09/12/2026 |
 | Fitch | **MC BRAZIL DOWNSTREAM TRADING R.L.** | USD bond/note | `BB-` | Estável | 09/12/2026 |
@@ -221,5 +222,5 @@
 | Fitch | **TRANSMISSORA ALIANCA ENERGIA ELETRICA** | 11a Emissão de Deb - BRL 800 mln Floating bond/note 30-Dec-2026 | `AAA(bra)` | Estável | 30/12/2026 |
 
 ---
-### ⚡ Movimentações da Última Captura Diária (29/12/2026 → 30/12/2026)
-*Total nas últimas 24h: 🟢 40 upgrades | 🔴 7 downgrades | 🔵 2 novos | 🟡 6 perspectivas | ⚪ 1 retirados.*
+### ⚡ Movimentações da Última Captura Diária (30/12/2026 → 31/12/2026)
+*Total nas últimas 24h: 🟢 0 upgrades | 🔴 1 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*

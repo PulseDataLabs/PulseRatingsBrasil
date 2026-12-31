@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-30T18:39:14.672856",
-  "dt_atual": "2026-12-30",
-  "dt_anterior": "2026-12-29",
+  "timestamp": "2026-12-31T02:08:41.576330",
+  "dt_atual": "2026-12-31",
+  "dt_anterior": "2026-12-30",
   "resumo": {
     "upgrades_emissores": 40,
     "upgrades_emissoes": 2,
@@ -10,18 +10,18 @@
     "downgrades_emissoes": 26,
     "total_downgrades": 35,
     "novos_emissores": 7,
-    "novos_emissoes": 57,
-    "total_novos": 64,
+    "novos_emissoes": 55,
+    "total_novos": 62,
     "outlooks_emissores": 10,
     "outlooks_emissoes": 46,
     "total_outlooks": 56,
     "retirados_emissores": 3,
-    "retirados_emissoes": 20,
-    "total_retirados": 23
+    "retirados_emissoes": 21,
+    "total_retirados": 24
   },
   "periodo_recente": {
-    "dt_atual": "2026-12-30",
-    "dt_anterior": "2026-11-30",
+    "dt_atual": "2026-12-31",
+    "dt_anterior": "2026-12-01",
     "resumo": {
       "upgrades_emissores": 40,
       "upgrades_emissoes": 2,
@@ -30,19 +30,19 @@
       "downgrades_emissoes": 26,
       "total_downgrades": 35,
       "novos_emissores": 7,
-      "novos_emissoes": 57,
-      "total_novos": 64,
+      "novos_emissoes": 55,
+      "total_novos": 62,
       "outlooks_emissores": 10,
       "outlooks_emissoes": 46,
       "total_outlooks": 56,
       "retirados_emissores": 3,
-      "retirados_emissoes": 20,
-      "total_retirados": 23
+      "retirados_emissoes": 21,
+      "total_retirados": 24
     },
     "emissores": {
       "tipo": "emissores",
-      "dt_atual": "2026-12-30",
-      "dt_anterior": "2026-11-30",
+      "dt_atual": "2026-12-31",
+      "dt_anterior": "2026-12-01",
       "upgrades": [
         {
           "agencia": "Moody's",
@@ -998,20 +998,20 @@
     },
     "emissoes": {
       "tipo": "emissoes",
-      "dt_atual": "2026-12-30",
-      "dt_anterior": "2026-11-30",
+      "dt_atual": "2026-12-31",
+      "dt_anterior": "2026-12-01",
       "upgrades": [
         {
           "agencia": "Austin",
-          "emissor": "FICTOR INVEST FIDC",
-          "cnpj_emissor": "12536691000121",
-          "instrumento": "SUBORDINADAS MEZANINO",
-          "dt_acao": "2025-10-09",
-          "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
-          "rating_anterior": "brBB-",
-          "rating_atual": "brBB+",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Negativa",
+          "emissor": "HIGH YIELD YALEEH FIDC",
+          "cnpj_emissor": "",
+          "instrumento": "SUBORDINADAS PREFERENCIAIS",
+          "dt_acao": "2024-03-06",
+          "link": "https://www.austin.com.br/Historico-Rating/4432/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+          "rating_anterior": "brBBB-",
+          "rating_atual": "brBBB+",
+          "outlook_anterior": "Estável",
+          "outlook_atual": "Estável",
           "tipo_movimento": "UPGRADE",
           "variacao_notches": "+2"
         },
@@ -1420,37 +1420,13 @@
           "variacao_notches": "—"
         },
         {
-          "agencia": "Fitch",
-          "emissor": "SUNO ENERGIAS LIMPAS PROJETOS MADUROS",
-          "cnpj_emissor": "",
-          "instrumento": "BRL 134 mln Floating bond/note 15-Dec-2040",
-          "dt_acao": "2026-11-30",
-          "link": "https://www.fitchratings.com/entity/suno-energias-limpas-projetos-maduros-sa-97853010#issues",
-          "rating_atual": "AA(bra)",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
           "agencia": "Moody's",
-          "emissor": "ISAAC FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-          "cnpj_emissor": "44516049000177",
-          "instrumento": "N/A",
-          "dt_acao": "2026-11-30",
-          "link": "",
-          "rating_atual": "(P)AAA.br (sf)",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "FIDC PARANA BANCO CONSIGNADO INSS V",
+          "emissor": "BV AUTO IV SEGMENTO FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
           "cnpj_emissor": "",
           "instrumento": "N/A",
-          "dt_acao": "2026-11-30",
+          "dt_acao": "2026-12-01",
           "link": "",
-          "rating_atual": "(P)AA-.br (sf)",
+          "rating_atual": "BBB-.br (sf)",
           "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
@@ -1468,18 +1444,6 @@
           "variacao_notches": "—"
         },
         {
-          "agencia": "Moody's",
-          "emissor": "BV AUTO IV SEGMENTO FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj_emissor": "",
-          "instrumento": "N/A",
-          "dt_acao": "2026-12-01",
-          "link": "",
-          "rating_atual": "BBB-.br (sf)",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
           "agencia": "Fitch",
           "emissor": "IP SUL CONCESSIONARIA ILUMINACAO PUBLICA",
           "cnpj_emissor": "",
@@ -1487,6 +1451,18 @@
           "dt_acao": "2026-12-02",
           "link": "https://www.fitchratings.com/entity/ip-sul-concessionaria-de-iluminacao-publica-sa-97101669#issues",
           "rating_atual": "AA(bra)",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Moody's",
+          "emissor": "RAIA DROGASIL",
+          "cnpj_emissor": "61585865000151",
+          "instrumento": "12ª Emissão de Debêntures - Série Única",
+          "dt_acao": "2026-12-02",
+          "link": "",
+          "rating_atual": "AAA.br",
           "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
@@ -1505,10 +1481,10 @@
         },
         {
           "agencia": "Moody's",
-          "emissor": "RAIA DROGASIL",
-          "cnpj_emissor": "61585865000151",
-          "instrumento": "12ª Emissão de Debêntures - Série Única",
-          "dt_acao": "2026-12-02",
+          "emissor": "COMPANHIA GAS ESTADO RIO GRANDE SUL",
+          "cnpj_emissor": "72300122000104",
+          "instrumento": "2ª Emissão de Debêntures – Série Única",
+          "dt_acao": "2026-12-03",
           "link": "",
           "rating_atual": "AAA.br",
           "outlook_atual": "Estável",
@@ -1553,18 +1529,6 @@
         },
         {
           "agencia": "Moody's",
-          "emissor": "COMPANHIA GAS ESTADO RIO GRANDE SUL",
-          "cnpj_emissor": "72300122000104",
-          "instrumento": "2ª Emissão de Debêntures – Série Única",
-          "dt_acao": "2026-12-03",
-          "link": "",
-          "rating_atual": "AAA.br",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Moody's",
           "emissor": "FUNDO INVESTIMENTO DIREITOS CREDITORIOS FIDC PF FGTS",
           "cnpj_emissor": "",
           "instrumento": "N/A",
@@ -1584,6 +1548,18 @@
           "link": "",
           "rating_atual": "A+.br",
           "outlook_atual": "Positiva",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Moody's",
+          "emissor": "SOLIS PINE MULTI",
+          "cnpj_emissor": "",
+          "instrumento": "N/A",
+          "dt_acao": "2026-12-07",
+          "link": "",
+          "rating_atual": "AAA.br (sf)",
+          "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
         },
@@ -1613,12 +1589,36 @@
         },
         {
           "agencia": "Moody's",
-          "emissor": "SOLIS PINE MULTI",
-          "cnpj_emissor": "",
-          "instrumento": "N/A",
-          "dt_acao": "2026-12-07",
+          "emissor": "IGUA SERGIPE",
+          "cnpj_emissor": "58070452000120",
+          "instrumento": "5ª Emissão de Debêntures - 1ª Série",
+          "dt_acao": "2026-12-08",
           "link": "",
-          "rating_atual": "AAA.br (sf)",
+          "rating_atual": "AA-.br",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Moody's",
+          "emissor": "IGUA SERGIPE",
+          "cnpj_emissor": "58070452000120",
+          "instrumento": "5ª Emissão de Debêntures - 2ª Série",
+          "dt_acao": "2026-12-08",
+          "link": "",
+          "rating_atual": "AA-.br",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Moody's",
+          "emissor": "ARAGUAIA SANEAMENTO",
+          "cnpj_emissor": "",
+          "instrumento": "1ªEmissão de Debentures - Série Única",
+          "dt_acao": "2026-12-08",
+          "link": "",
+          "rating_atual": "AA.br",
           "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
@@ -1691,42 +1691,6 @@
           "dt_acao": "2026-12-08",
           "link": "https://www.fitchratings.com/entity/suzano-sa-80092054#issues",
           "rating_atual": "AAA(bra)",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "IGUA SERGIPE",
-          "cnpj_emissor": "58070452000120",
-          "instrumento": "5ª Emissão de Debêntures - 1ª Série",
-          "dt_acao": "2026-12-08",
-          "link": "",
-          "rating_atual": "AA-.br",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "IGUA SERGIPE",
-          "cnpj_emissor": "58070452000120",
-          "instrumento": "5ª Emissão de Debêntures - 2ª Série",
-          "dt_acao": "2026-12-08",
-          "link": "",
-          "rating_atual": "AA-.br",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "ARAGUAIA SANEAMENTO",
-          "cnpj_emissor": "",
-          "instrumento": "1ªEmissão de Debentures - Série Única",
-          "dt_acao": "2026-12-08",
-          "link": "",
-          "rating_atual": "AA.br",
           "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
@@ -1900,6 +1864,18 @@
           "variacao_notches": "—"
         },
         {
+          "agencia": "Moody's",
+          "emissor": "CONSIGNADOS XIII FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
+          "cnpj_emissor": "",
+          "instrumento": "N/A",
+          "dt_acao": "2026-12-15",
+          "link": "",
+          "rating_atual": "BBB.br (sf)",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
           "agencia": "Fitch",
           "emissor": "OPEA SECURITIZADORA 2026",
           "cnpj_emissor": "02.773.542/0001-22",
@@ -1932,18 +1908,6 @@
           "dt_acao": "2026-12-15",
           "link": "https://www.fitchratings.com/entity/winity-sa-97772836#issues",
           "rating_atual": "AA+(bra)",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "CONSIGNADOS XIII FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-          "cnpj_emissor": "",
-          "instrumento": "N/A",
-          "dt_acao": "2026-12-15",
-          "link": "",
-          "rating_atual": "BBB.br (sf)",
           "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
@@ -1998,8 +1962,8 @@
         },
         {
           "agencia": "Fitch",
-          "emissor": "EDTE",
-          "cnpj_emissor": "",
+          "emissor": "INOVA CREDTECH III FIDC SEGMENTO MULTICARTEIRA RESPONSABILIDADE LIMITADA",
+          "cnpj_emissor": "52340225000190",
           "instrumento": "BRL 204 mln Floating bond/note 15-Dec-2028",
           "dt_acao": "2026-12-22",
           "link": "https://www.fitchratings.com/entity/edte-empresa-diamantina-de-transmissao-de-energia-sa-96723959#issues",
@@ -2030,6 +1994,18 @@
           "link": "",
           "rating_atual": "(P)AA+.br (sf)",
           "outlook_atual": "Estável",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
+          "emissor": "IN",
+          "cnpj_emissor": "05208211001703",
+          "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
+          "dt_acao": "2026-12-23",
+          "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues",
+          "rating_atual": "AA+(bra)",
+          "outlook_atual": "Negativa",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
         },
@@ -2785,6 +2761,20 @@
         },
         {
           "agencia": "Fitch",
+          "emissor": "AMPLA ENERGIA SERVICOS",
+          "cnpj_emissor": "33050071000158",
+          "instrumento": "1a Emissao Notas Comerciais  BRL 1800 mln CDI + 0.9% Floating CDI (Brazil) CDI bond/note Apr-2026",
+          "dt_acao": "2026-12-01",
+          "link": "https://www.fitchratings.com/entity/ampla-energia-e-servicos-sa-96591706#issues",
+          "rating_anterior": "F1+(bra)",
+          "rating_atual": "WD(bra)",
+          "outlook_anterior": "Em Observação",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "RETIRADO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
           "emissor": "SMARTFIT ESCOLA GINASTICA DANCA",
           "cnpj_emissor": "07594978000178",
           "instrumento": "BRL 600 mln Floating CDI (Brazil) 1.95% bond/note 20-Oct-2030",
@@ -2983,826 +2973,59 @@
     }
   },
   "diario": {
-    "dt_atual": "2026-12-30",
-    "dt_anterior": "2026-12-29",
+    "dt_atual": "2026-12-31",
+    "dt_anterior": "2026-12-30",
     "resumo": {
-      "upgrades_emissores": 38,
-      "upgrades_emissoes": 2,
-      "total_upgrades": 40,
-      "downgrades_emissores": 1,
-      "downgrades_emissoes": 6,
-      "total_downgrades": 7,
+      "upgrades_emissores": 0,
+      "upgrades_emissoes": 0,
+      "total_upgrades": 0,
+      "downgrades_emissores": 0,
+      "downgrades_emissoes": 1,
+      "total_downgrades": 1,
       "novos_emissores": 0,
-      "novos_emissoes": 2,
-      "total_novos": 2,
-      "outlooks_emissores": 2,
-      "outlooks_emissoes": 4,
-      "total_outlooks": 6,
+      "novos_emissoes": 0,
+      "total_novos": 0,
+      "outlooks_emissores": 0,
+      "outlooks_emissoes": 0,
+      "total_outlooks": 0,
       "retirados_emissores": 0,
-      "retirados_emissoes": 1,
-      "total_retirados": 1
+      "retirados_emissoes": 0,
+      "total_retirados": 0
     },
     "emissores": {
       "tipo": "emissores",
-      "dt_atual": "2026-12-30",
-      "dt_anterior": "2026-12-29",
-      "upgrades": [
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO AGIBANK",
-          "cnpj_emissor": "10664513000150",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-06-15",
-          "link": "",
-          "rating_anterior": "AA.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+2"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO BRASILEIRO CREDITO",
-          "cnpj_emissor": "01852137000137",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-08-14",
-          "link": "",
-          "rating_anterior": "AA.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+2"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO VOTORANTIM",
-          "cnpj_emissor": "06986650000134",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-06-09",
-          "link": "",
-          "rating_anterior": "AA+.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+1"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO COOPERATIVO SICOOB",
-          "cnpj_emissor": "02038232000164",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-08-14",
-          "link": "",
-          "rating_anterior": "AA+.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+1"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO SENFF",
-          "cnpj_emissor": "11970623000103",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-07-01",
-          "link": "",
-          "rating_anterior": "BBB.br",
-          "rating_atual": "ML A-3.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+5"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "ICBC BANCO MULTIPLO",
-          "cnpj_emissor": "17453575000162",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-07-03",
-          "link": "",
-          "rating_anterior": "AA.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+2"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO ESTADO PARA",
-          "cnpj_emissor": "04913711000108",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-12-11",
-          "link": "",
-          "rating_anterior": "AA-.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+3"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "COOPERATIVA CREDITO MEDICOS",
-          "cnpj_emissor": "36900256000100",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2025-07-25",
-          "link": "",
-          "rating_anterior": "A+.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+4"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "COOPERFORTE COOPERATIVA CREDITO INVESTIMENTOS",
-          "cnpj_emissor": "",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-08-12",
-          "link": "",
-          "rating_anterior": "A+.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+4"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "OURIBANK BANCO MULTIPLO",
-          "cnpj_emissor": "78632767000120",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-12-21",
-          "link": "",
-          "rating_anterior": "A.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Positiva",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+5"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "OURIBANK BANCO MULTIPLO",
-          "cnpj_emissor": "78632767000120",
-          "instrumento": "Rating de Emissor",
-          "dt_acao": "2026-12-21",
-          "link": "",
-          "rating_anterior": "A.br",
-          "rating_atual": "A+.br",
-          "outlook_anterior": "Positiva",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+1"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "COOPERATIVA CENTRAL CREDITO UNICRED",
-          "cnpj_emissor": "00315557000111",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2025-08-21",
-          "link": "",
-          "rating_anterior": "A-.br",
-          "rating_atual": "ML A-2.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+4"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "NEON FINANCEIRA",
-          "cnpj_emissor": "11285104000106",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2025-10-01",
-          "link": "",
-          "rating_anterior": "A-.br",
-          "rating_atual": "ML A-2.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+4"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO INTER",
-          "cnpj_emissor": "00416968000101",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2025-10-03",
-          "link": "",
-          "rating_anterior": "AA+.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Positiva",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+1"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO BMG",
-          "cnpj_emissor": "61186680000174",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-10-14",
-          "link": "",
-          "rating_anterior": "A-.br",
-          "rating_atual": "ML A-2.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+4"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO GUANABARA",
-          "cnpj_emissor": "31880826000116",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2025-11-25",
-          "link": "",
-          "rating_anterior": "A.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Positiva",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+5"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO BARI INVESTIMENTOS FINANCIAMENTOS",
-          "cnpj_emissor": "00556603000174",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-10-21",
-          "link": "",
-          "rating_anterior": "A.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Positiva",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+5"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "AGROLEND SOCIEDADE CREDITO",
-          "cnpj_emissor": "43774196000184",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-12-10",
-          "link": "",
-          "rating_anterior": "BBB+.br",
-          "rating_atual": "ML A-2.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+5"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO FATOR",
-          "cnpj_emissor": "33644196000106",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2025-11-28",
-          "link": "",
-          "rating_anterior": "BBB-.br",
-          "rating_atual": "ML A-3.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+6"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO BS2",
-          "cnpj_emissor": "71027866000134",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2025-12-09",
-          "link": "",
-          "rating_anterior": "A.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+5"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO LUSO BRASILEIRO",
-          "cnpj_emissor": "59118133000100",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2025-12-12",
-          "link": "",
-          "rating_anterior": "BBB+.br",
-          "rating_atual": "ML A-2.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+5"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BR PARTNERS BANCO INVESTIMENTO",
-          "cnpj_emissor": "13220493000117",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2025-12-19",
-          "link": "",
-          "rating_anterior": "AA.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+2"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "UNIPRIME IGUACU",
-          "cnpj_emissor": "01848322000158",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-10-22",
-          "link": "",
-          "rating_anterior": "BB-.br",
-          "rating_atual": "ML B.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+8"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "COOPERATIVA CENTRAL CREDITO ECONOMIA INTERACAO SOLIDARIA",
-          "cnpj_emissor": "07202627000174",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-12-15",
-          "link": "",
-          "rating_anterior": "A-.br",
-          "rating_atual": "ML A-2.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+4"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO ESTADO SERGIPE",
-          "cnpj_emissor": "13009717000146",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-12-18",
-          "link": "",
-          "rating_anterior": "AA-.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+3"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO TOPAZIO",
-          "cnpj_emissor": "07679404000100",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-01-09",
-          "link": "",
-          "rating_anterior": "A.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+5"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO DAYCOVAL",
-          "cnpj_emissor": "62232889000190",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-01-16",
-          "link": "",
-          "rating_anterior": "AA+.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+1"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO AMAZONIA",
-          "cnpj_emissor": "04902979000144",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-01-26",
-          "link": "",
-          "rating_anterior": "AA+.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+1"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO NORDESTE",
-          "cnpj_emissor": "07237373000120",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-02-23",
-          "link": "",
-          "rating_anterior": "AA+.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+1"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "CREDISIS",
-          "cnpj_emissor": "04632856000130",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-02-25",
-          "link": "",
-          "rating_anterior": "BBB.br",
-          "rating_atual": "ML A-3.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+5"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO INDUSTRIAL",
-          "cnpj_emissor": "31895683000116",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-03-18",
-          "link": "",
-          "rating_anterior": "AA-.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+3"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO PINE",
-          "cnpj_emissor": "09160859000132",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-03-31",
-          "link": "",
-          "rating_anterior": "A+.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Positiva",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+4"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BRB",
-          "cnpj_emissor": "00000208014918",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-04-01",
-          "link": "",
-          "rating_anterior": "CCC+.br",
-          "rating_atual": "ML C.br",
-          "outlook_anterior": "RUR para Rebaixamento",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+11"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO RIBEIRAO PRETO",
-          "cnpj_emissor": "00517645000104",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-04-09",
-          "link": "",
-          "rating_anterior": "A+.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+4"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO ESTADO RIO GRANDE SUL",
-          "cnpj_emissor": "05707792000152",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-05-04",
-          "link": "",
-          "rating_anterior": "AA-.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Positiva",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+3"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "PICPAY BANK",
-          "cnpj_emissor": "09516419000175",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-05-14",
-          "link": "",
-          "rating_anterior": "AA-.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+3"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BANCO MERCANTIL",
-          "cnpj_emissor": "17184037000110",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-10-14",
-          "link": "",
-          "rating_anterior": "AA.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+2"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "MIDWAY",
-          "cnpj_emissor": "",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-11-06",
-          "link": "",
-          "rating_anterior": "A+.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+4"
-        }
-      ],
-      "downgrades": [
-        {
-          "agencia": "Moody's",
-          "emissor": "COMPANHIA SANEAMENTO AMBIENTAL DISTRITO FEDERAL",
-          "cnpj_emissor": "00082024000137",
-          "instrumento": "Rating de Emissor",
-          "dt_acao": "2026-12-08",
-          "link": "",
-          "rating_anterior": "AAA.br",
-          "rating_atual": "AA.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-2"
-        }
-      ],
+      "dt_atual": "2026-12-31",
+      "dt_anterior": "2026-12-30",
+      "upgrades": [],
+      "downgrades": [],
       "novos": [],
-      "outlooks": [
-        {
-          "agencia": "Moody's",
-          "emissor": "AGROLEND SOCIEDADE CREDITO",
-          "cnpj_emissor": "43774196000184",
-          "instrumento": "Rating de Emissor",
-          "dt_acao": "2026-12-10",
-          "link": "",
-          "rating_atual": "BBB+.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Positiva",
-          "tipo_movimento": "OUTLOOK",
-          "variacao_notches": "0"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "DEXCO",
-          "cnpj_emissor": "97837181000147",
-          "instrumento": "Rating de Emissor",
-          "dt_acao": "2026-12-17",
-          "link": "",
-          "rating_atual": "AAA.br",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "OUTLOOK",
-          "variacao_notches": "0"
-        }
-      ],
+      "outlooks": [],
       "retirados": []
     },
     "emissoes": {
       "tipo": "emissoes",
-      "dt_atual": "2026-12-30",
-      "dt_anterior": "2026-12-29",
-      "upgrades": [
-        {
-          "agencia": "Austin",
-          "emissor": "HIGH YIELD YALEEH FIDC",
-          "cnpj_emissor": "",
-          "instrumento": "SUBORDINADAS PREFERENCIAIS",
-          "dt_acao": "2024-03-06",
-          "link": "https://www.austin.com.br/Historico-Rating/4432/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
-          "rating_anterior": "brBBB-",
-          "rating_atual": "brBBB+",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+2"
-        },
+      "dt_atual": "2026-12-31",
+      "dt_anterior": "2026-12-30",
+      "upgrades": [],
+      "downgrades": [
         {
           "agencia": "Austin",
           "emissor": "FICTOR INVEST FIDC",
           "cnpj_emissor": "12536691000121",
           "instrumento": "SUBORDINADAS MEZANINO",
           "dt_acao": "2025-10-09",
-          "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
-          "rating_anterior": "brBB",
-          "rating_atual": "brBB+",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+1"
-        }
-      ],
-      "downgrades": [
-        {
-          "agencia": "Austin",
-          "emissor": "FIDC IC SOMAPAY",
-          "cnpj_emissor": "",
-          "instrumento": "SUBORDINADAS MEZANINO",
-          "dt_acao": "2024-08-12",
-          "link": "https://www.austin.com.br/Historico-Rating/4694/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
+          "link": "https://www.austin.com.br/Historico-Rating/5036/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
           "rating_anterior": "brBB+",
-          "rating_atual": "brB-",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-5"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BRK AMBIENTAL",
-          "cnpj_emissor": "05380441000180",
-          "instrumento": "1ª Emissão de Debêntures - Série Única",
-          "dt_acao": "2026-12-18",
-          "link": "",
-          "rating_anterior": "AA+.br",
-          "rating_atual": "AA.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-1"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "BETA PRODUTORA ENERGIA SPE",
-          "cnpj_emissor": "11371025000118",
-          "instrumento": "1ª Emissão de Debêntures - Série Única",
-          "dt_acao": "2026-12-28",
-          "link": "",
-          "rating_anterior": "A-.br",
-          "rating_atual": "BB.br",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "RUR para Rebaixamento",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-5"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "RIZA SECURITIZADORA 2022",
-          "cnpj_emissor": "08.769.451/0001-08",
-          "instrumento": "notes ser 1",
-          "dt_acao": "2026-12-30",
-          "link": "https://www.fitchratings.com/entity/virgo-companhia-de-securitizacao-2022-417-csn-cimentos-97341305#issues",
-          "rating_anterior": "CCC+sf(bra)",
-          "rating_atual": "CCCsf(bra)",
-          "outlook_anterior": "Em Observação",
-          "outlook_atual": "Em Observação",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-1"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "TUPI ENERGIAS RENOVAVEIS",
-          "cnpj_emissor": "59115685000164",
-          "instrumento": "BRL 238 mln bond/note 15-Oct-2036",
-          "dt_acao": "2026-12-30",
-          "link": "https://www.fitchratings.com/entity/tupi-energias-renovaveis-sa-97704811#issues",
-          "rating_anterior": "AA-(bra)",
-          "rating_atual": "A+(bra)",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-1"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "TUPI ENERGIAS RENOVAVEIS",
-          "cnpj_emissor": "59115685000164",
-          "instrumento": "BRL 563 mln bond/note 01-Oct-2034",
-          "dt_acao": "2026-12-30",
-          "link": "https://www.fitchratings.com/entity/tupi-energias-renovaveis-sa-97704811#issues",
-          "rating_anterior": "AA-(bra)",
-          "rating_atual": "A+(bra)",
+          "rating_atual": "brBB",
           "outlook_anterior": "Negativa",
           "outlook_atual": "Negativa",
           "tipo_movimento": "DOWNGRADE",
           "variacao_notches": "-1"
         }
       ],
-      "novos": [
-        {
-          "agencia": "Moody's",
-          "emissor": "MANTIQUEIRA HOLDING",
-          "cnpj_emissor": "",
-          "instrumento": "1ª Emissão de Debêntures - Série Única",
-          "dt_acao": "2026-12-29",
-          "link": "",
-          "rating_atual": "AAA.br",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "IVI ENERGIA SH III",
-          "cnpj_emissor": "",
-          "instrumento": "1ª Emissão de Debêntures - Série Única",
-          "dt_acao": "2026-12-29",
-          "link": "",
-          "rating_atual": "AA.br",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        }
-      ],
-      "outlooks": [
-        {
-          "agencia": "Moody's",
-          "emissor": "CONCESSIONARIA LINHAS 8 9 SISTEMA TRENS METROPOLITANOS SAO PAULO",
-          "cnpj_emissor": "42288184000187",
-          "instrumento": "3ª Emissão de Debêntures - Série Única",
-          "dt_acao": "2026-12-18",
-          "link": "",
-          "rating_atual": "AA.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "RUR para Rebaixamento",
-          "tipo_movimento": "OUTLOOK",
-          "variacao_notches": "0"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "CONCESSIONARIA LINHAS 8 9 SISTEMA TRENS METROPOLITANOS SAO PAULO",
-          "cnpj_emissor": "42288184000187",
-          "instrumento": "4ª Emissão de Debêntures - Série Única",
-          "dt_acao": "2026-12-18",
-          "link": "",
-          "rating_atual": "AA.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "RUR para Rebaixamento",
-          "tipo_movimento": "OUTLOOK",
-          "variacao_notches": "0"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "POMERWASSER AMBIENTAL S.P..",
-          "cnpj_emissor": "50675079000129",
-          "instrumento": "2ª Emissão de Debêntures – 1ª Série",
-          "dt_acao": "2026-12-04",
-          "link": "",
-          "rating_atual": "AA.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Negativa",
-          "tipo_movimento": "OUTLOOK",
-          "variacao_notches": "0"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "PORTOCEM GERACAO ENERGIA",
-          "cnpj_emissor": "27241084000101",
-          "instrumento": "1ª Emissão de Debêntures - Série Única",
-          "dt_acao": "2026-12-04",
-          "link": "",
-          "rating_atual": "A+.br",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "RUR para Rebaixamento",
-          "tipo_movimento": "OUTLOOK",
-          "variacao_notches": "0"
-        }
-      ],
-      "retirados": [
-        {
-          "agencia": "Fitch",
-          "emissor": "TRANSMISSORA ALIANCA ENERGIA ELETRICA",
-          "cnpj_emissor": "07859971000130",
-          "instrumento": "11a Emissão de Deb - BRL 800 mln Floating bond/note 30-Dec-2026",
-          "dt_acao": "2026-12-30",
-          "link": "https://www.fitchratings.com/entity/transmissora-alianca-de-energia-eletrica-sa-90901890#issues",
-          "rating_anterior": "AAA(bra)",
-          "rating_atual": "NR",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "RETIRADO",
-          "variacao_notches": "—"
-        }
-      ]
+      "novos": [],
+      "outlooks": [],
+      "retirados": []
     }
   },
   "movimentacoes": [
@@ -3821,7 +3044,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -3838,7 +3061,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -3855,7 +3078,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -3872,7 +3095,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -3887,7 +3110,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -3902,7 +3125,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -3919,7 +3142,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -3936,7 +3159,7 @@
       "variacao_notches": "-5",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Austin",
@@ -3951,7 +3174,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Austin",
@@ -3966,7 +3189,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -3982,7 +3205,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -3997,7 +3220,22 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "IN",
+      "cnpj_emissor": "05208211001703",
+      "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
+      "dt_acao": "2026-12-23",
+      "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues",
+      "rating_atual": "AA+(bra)",
+      "outlook_atual": "Negativa",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4014,7 +3252,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4031,7 +3269,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4048,7 +3286,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4065,7 +3303,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4082,7 +3320,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4099,7 +3337,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4116,7 +3354,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4134,7 +3372,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4152,7 +3390,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4170,7 +3408,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4188,7 +3426,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4206,7 +3444,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4224,7 +3462,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4242,12 +3480,12 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
-      "emissor": "EDTE",
-      "cnpj_emissor": "",
+      "emissor": "INOVA CREDTECH III FIDC SEGMENTO MULTICARTEIRA RESPONSABILIDADE LIMITADA",
+      "cnpj_emissor": "52340225000190",
       "instrumento": "BRL 204 mln Floating bond/note 15-Dec-2028",
       "dt_acao": "2026-12-22",
       "link": "https://www.fitchratings.com/entity/edte-empresa-diamantina-de-transmissao-de-energia-sa-96723959#issues",
@@ -4257,7 +3495,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4273,7 +3511,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -4290,7 +3528,7 @@
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -4307,7 +3545,7 @@
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4322,7 +3560,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4337,7 +3575,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4352,7 +3590,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -4368,7 +3606,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -4384,7 +3622,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -4400,7 +3638,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -4416,7 +3654,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -4432,7 +3670,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4449,7 +3687,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -4466,7 +3704,7 @@
       "variacao_notches": "+3",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4483,7 +3721,7 @@
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -4498,7 +3736,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4514,7 +3752,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -4531,7 +3769,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4546,7 +3784,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4561,7 +3799,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -4577,7 +3815,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -4593,7 +3831,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4610,7 +3848,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4627,7 +3865,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -4643,7 +3881,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4660,7 +3898,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4677,7 +3915,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -4693,7 +3931,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -4709,7 +3947,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4726,7 +3964,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4743,7 +3981,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4760,7 +3998,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4775,7 +4013,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4791,7 +4029,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4806,7 +4044,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4822,7 +4060,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4839,7 +4077,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -4856,7 +4094,7 @@
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4872,7 +4110,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4887,7 +4125,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4902,7 +4140,22 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Moody's",
+      "emissor": "CONSIGNADOS XIII FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
+      "cnpj_emissor": "",
+      "instrumento": "N/A",
+      "dt_acao": "2026-12-15",
+      "link": "",
+      "rating_atual": "BBB.br (sf)",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4918,7 +4171,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4933,7 +4186,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -4948,22 +4201,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Moody's",
-      "emissor": "CONSIGNADOS XIII FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-      "cnpj_emissor": "",
-      "instrumento": "N/A",
-      "dt_acao": "2026-12-15",
-      "link": "",
-      "rating_atual": "BBB.br (sf)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -4979,7 +4217,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -4995,7 +4233,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5012,7 +4250,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5029,7 +4267,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5045,7 +4283,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5062,7 +4300,7 @@
       "variacao_notches": "-5",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5079,7 +4317,7 @@
       "variacao_notches": "-9",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5094,7 +4332,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5109,7 +4347,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5124,7 +4362,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5139,7 +4377,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5154,7 +4392,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5171,7 +4409,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -5188,7 +4426,7 @@
       "variacao_notches": "+3",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5205,7 +4443,7 @@
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5222,7 +4460,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5238,7 +4476,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5254,7 +4492,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5271,7 +4509,7 @@
       "variacao_notches": "-3",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5286,7 +4524,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5301,7 +4539,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5316,7 +4554,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5331,7 +4569,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -5348,7 +4586,7 @@
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5365,7 +4603,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -5381,7 +4619,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5397,7 +4635,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5415,7 +4653,7 @@
       "variacao_notches": "-12",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5433,7 +4671,7 @@
       "variacao_notches": "-14",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5450,7 +4688,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5467,7 +4705,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -5482,7 +4720,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5498,7 +4736,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -5515,7 +4753,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -5530,7 +4768,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -5545,7 +4783,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -5560,7 +4798,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5576,7 +4814,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5592,7 +4830,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5608,7 +4846,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5624,7 +4862,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5640,7 +4878,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5656,7 +4894,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5672,7 +4910,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5688,7 +4926,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5704,7 +4942,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5720,7 +4958,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5736,7 +4974,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5752,7 +4990,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5768,7 +5006,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5784,7 +5022,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5800,7 +5038,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5816,7 +5054,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5832,7 +5070,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5848,7 +5086,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5864,7 +5102,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5880,7 +5118,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5896,7 +5134,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5912,7 +5150,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5928,7 +5166,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5944,7 +5182,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5960,7 +5198,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5976,7 +5214,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -5992,7 +5230,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Liberum",
@@ -6008,7 +5246,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6025,7 +5263,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6042,7 +5280,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6059,7 +5297,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6076,97 +5314,7 @@
       "variacao_notches": "-2",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Austin",
-      "emissor": "XVI FIDC",
-      "cnpj_emissor": "",
-      "instrumento": "SUBORDINADAS PREFERENCIAIS",
-      "dt_acao": "2026-12-08",
-      "link": "https://www.austin.com.br/Historico-Rating/5302/XVI_FIDC_-_Subordinadas_Preferenciais_",
-      "rating_atual": "brBBB+",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Austin",
-      "emissor": "XVI FIDC",
-      "cnpj_emissor": "",
-      "instrumento": "SENIORES ÚNICA",
-      "dt_acao": "2026-12-08",
-      "link": "https://www.austin.com.br/Historico-Rating/5301/XVI_FIDC_-_Seniores_Única",
-      "rating_atual": "brA+",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "SUZANO",
-      "cnpj_emissor": "16404287000155",
-      "instrumento": "BRL 2 bln Floating bond/note 15-Sep-2038",
-      "dt_acao": "2026-12-08",
-      "link": "https://www.fitchratings.com/entity/suzano-sa-80092054#issues",
-      "rating_atual": "AAA(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "SUZANO",
-      "cnpj_emissor": "16404287000155",
-      "instrumento": "BRL 293.25 mln Floating bond/note 15-Sep-2033",
-      "dt_acao": "2026-12-08",
-      "link": "https://www.fitchratings.com/entity/suzano-sa-80092054#issues",
-      "rating_atual": "AAA(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "SUZANO",
-      "cnpj_emissor": "16404287000155",
-      "instrumento": "BRL 750 mln Floating bond/note 15-Sep-2037",
-      "dt_acao": "2026-12-08",
-      "link": "https://www.fitchratings.com/entity/suzano-sa-80092054#issues",
-      "rating_atual": "AAA(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "SUZANO",
-      "cnpj_emissor": "16404287000155",
-      "instrumento": "BRL 956.75 mln Floating bond/note 15-Sep-2035",
-      "dt_acao": "2026-12-08",
-      "link": "https://www.fitchratings.com/entity/suzano-sa-80092054#issues",
-      "rating_atual": "AAA(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6181,7 +5329,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6196,7 +5344,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6211,7 +5359,97 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Austin",
+      "emissor": "XVI FIDC",
+      "cnpj_emissor": "",
+      "instrumento": "SUBORDINADAS PREFERENCIAIS",
+      "dt_acao": "2026-12-08",
+      "link": "https://www.austin.com.br/Historico-Rating/5302/XVI_FIDC_-_Subordinadas_Preferenciais_",
+      "rating_atual": "brBBB+",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Austin",
+      "emissor": "XVI FIDC",
+      "cnpj_emissor": "",
+      "instrumento": "SENIORES ÚNICA",
+      "dt_acao": "2026-12-08",
+      "link": "https://www.austin.com.br/Historico-Rating/5301/XVI_FIDC_-_Seniores_Única",
+      "rating_atual": "brA+",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "SUZANO",
+      "cnpj_emissor": "16404287000155",
+      "instrumento": "BRL 2 bln Floating bond/note 15-Sep-2038",
+      "dt_acao": "2026-12-08",
+      "link": "https://www.fitchratings.com/entity/suzano-sa-80092054#issues",
+      "rating_atual": "AAA(bra)",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "SUZANO",
+      "cnpj_emissor": "16404287000155",
+      "instrumento": "BRL 293.25 mln Floating bond/note 15-Sep-2033",
+      "dt_acao": "2026-12-08",
+      "link": "https://www.fitchratings.com/entity/suzano-sa-80092054#issues",
+      "rating_atual": "AAA(bra)",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "SUZANO",
+      "cnpj_emissor": "16404287000155",
+      "instrumento": "BRL 750 mln Floating bond/note 15-Sep-2037",
+      "dt_acao": "2026-12-08",
+      "link": "https://www.fitchratings.com/entity/suzano-sa-80092054#issues",
+      "rating_atual": "AAA(bra)",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "SUZANO",
+      "cnpj_emissor": "16404287000155",
+      "instrumento": "BRL 956.75 mln Floating bond/note 15-Sep-2035",
+      "dt_acao": "2026-12-08",
+      "link": "https://www.fitchratings.com/entity/suzano-sa-80092054#issues",
+      "rating_atual": "AAA(bra)",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6226,7 +5464,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6241,7 +5479,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6256,37 +5494,7 @@
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
-      "cnpj_emissor": "",
-      "instrumento": "1a Emissao - 1a serie",
-      "dt_acao": "2026-12-07",
-      "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
-      "rating_atual": "AAA(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
-      "cnpj_emissor": "",
-      "instrumento": "1a Emissao - 2a serie",
-      "dt_acao": "2026-12-07",
-      "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
-      "rating_atual": "AAA(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6301,7 +5509,37 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
+      "cnpj_emissor": "",
+      "instrumento": "1a Emissao - 1a serie",
+      "dt_acao": "2026-12-07",
+      "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
+      "rating_atual": "AAA(bra)",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
+      "cnpj_emissor": "",
+      "instrumento": "1a Emissao - 2a serie",
+      "dt_acao": "2026-12-07",
+      "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
+      "rating_atual": "AAA(bra)",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6318,7 +5556,7 @@
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6333,7 +5571,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6348,7 +5586,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6364,7 +5602,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6380,52 +5618,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "GRUPO FARTURA HORTIFRUT",
-      "cnpj_emissor": "04972092000122",
-      "instrumento": "BRL 302 mln Floating CDI (Brazil) 1.3% bond/note 20-Dec-2030",
-      "dt_acao": "2026-12-03",
-      "link": "https://www.fitchratings.com/entity/grupo-fartura-de-hortifrut-sa-97263297#issues",
-      "rating_atual": "A-(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Liberum",
-      "emissor": "DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-      "cnpj_emissor": "68492961000102",
-      "instrumento": "Senior - Longo prazo",
-      "dt_acao": "2026-12-03",
-      "link": "https://www.liberumratings.com.br/detalhes-ativo/29356",
-      "rating_atual": "A",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Liberum",
-      "emissor": "DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-      "cnpj_emissor": "68492961000102",
-      "instrumento": "Senior - Curto prazo",
-      "dt_acao": "2026-12-03",
-      "link": "https://www.liberumratings.com.br/detalhes-ativo/29356",
-      "rating_atual": "CP2",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6440,7 +5633,52 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "GRUPO FARTURA HORTIFRUT",
+      "cnpj_emissor": "04972092000122",
+      "instrumento": "BRL 302 mln Floating CDI (Brazil) 1.3% bond/note 20-Dec-2030",
+      "dt_acao": "2026-12-03",
+      "link": "https://www.fitchratings.com/entity/grupo-fartura-de-hortifrut-sa-97263297#issues",
+      "rating_atual": "A-(bra)",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Liberum",
+      "emissor": "DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+      "cnpj_emissor": "68492961000102",
+      "instrumento": "Senior - Longo prazo",
+      "dt_acao": "2026-12-03",
+      "link": "https://www.liberumratings.com.br/detalhes-ativo/29356",
+      "rating_atual": "A",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Liberum",
+      "emissor": "DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+      "cnpj_emissor": "68492961000102",
+      "instrumento": "Senior - Curto prazo",
+      "dt_acao": "2026-12-03",
+      "link": "https://www.liberumratings.com.br/detalhes-ativo/29356",
+      "rating_atual": "CP2",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6456,7 +5694,7 @@
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6473,7 +5711,7 @@
       "variacao_notches": "-5",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6490,7 +5728,7 @@
       "variacao_notches": "-5",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6507,7 +5745,7 @@
       "variacao_notches": "-10",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6522,22 +5760,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "IP SUL CONCESSIONARIA ILUMINACAO PUBLICA",
-      "cnpj_emissor": "",
-      "instrumento": "BRL 58 mln Floating IPCA (Brazil) 7.267% bond/note 15-Dec-2035",
-      "dt_acao": "2026-12-02",
-      "link": "https://www.fitchratings.com/entity/ip-sul-concessionaria-de-iluminacao-publica-sa-97101669#issues",
-      "rating_atual": "AA(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6552,7 +5775,22 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "IP SUL CONCESSIONARIA ILUMINACAO PUBLICA",
+      "cnpj_emissor": "",
+      "instrumento": "BRL 58 mln Floating IPCA (Brazil) 7.267% bond/note 15-Dec-2035",
+      "dt_acao": "2026-12-02",
+      "link": "https://www.fitchratings.com/entity/ip-sul-concessionaria-de-iluminacao-publica-sa-97101669#issues",
+      "rating_atual": "AA(bra)",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6568,7 +5806,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6584,7 +5822,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6600,7 +5838,7 @@
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6618,7 +5856,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6635,22 +5873,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "CONCESSIONARIA LINHAS 5 17 METRO SAO PAULO",
-      "cnpj_emissor": "29938085000135",
-      "instrumento": "3rd Debentures Issuance",
-      "dt_acao": "2026-12-01",
-      "link": "https://www.fitchratings.com/entity/concessionaria-das-linhas-5-e-17-do-metro-de-sao-paulo-sa-98002500#issues",
-      "rating_atual": "AAA(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6665,7 +5888,22 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "CONCESSIONARIA LINHAS 5 17 METRO SAO PAULO",
+      "cnpj_emissor": "29938085000135",
+      "instrumento": "3rd Debentures Issuance",
+      "dt_acao": "2026-12-01",
+      "link": "https://www.fitchratings.com/entity/concessionaria-das-linhas-5-e-17-do-metro-de-sao-paulo-sa-98002500#issues",
+      "rating_atual": "AAA(bra)",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6682,52 +5920,24 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
-      "emissor": "SUNO ENERGIAS LIMPAS PROJETOS MADUROS",
-      "cnpj_emissor": "",
-      "instrumento": "BRL 134 mln Floating bond/note 15-Dec-2040",
-      "dt_acao": "2026-11-30",
-      "link": "https://www.fitchratings.com/entity/suno-energias-limpas-projetos-maduros-sa-97853010#issues",
-      "rating_atual": "AA(bra)",
+      "emissor": "AMPLA ENERGIA SERVICOS",
+      "cnpj_emissor": "33050071000158",
+      "instrumento": "1a Emissao Notas Comerciais  BRL 1800 mln CDI + 0.9% Floating CDI (Brazil) CDI bond/note Apr-2026",
+      "dt_acao": "2026-12-01",
+      "link": "https://www.fitchratings.com/entity/ampla-energia-e-servicos-sa-96591706#issues",
+      "rating_anterior": "F1+(bra)",
+      "rating_atual": "WD(bra)",
+      "outlook_anterior": "Em Observação",
       "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
+      "tipo_movimento": "RETIRADO",
       "variacao_notches": "—",
       "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Moody's",
-      "emissor": "ISAAC FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-      "cnpj_emissor": "44516049000177",
-      "instrumento": "N/A",
-      "dt_acao": "2026-11-30",
-      "link": "",
-      "rating_atual": "(P)AAA.br (sf)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Moody's",
-      "emissor": "FIDC PARANA BANCO CONSIGNADO INSS V",
-      "cnpj_emissor": "",
-      "instrumento": "N/A",
-      "dt_acao": "2026-11-30",
-      "link": "",
-      "rating_atual": "(P)AA-.br (sf)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-30"
+      "tipo": "RETIRADO",
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6745,7 +5955,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6762,7 +5972,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6779,7 +5989,7 @@
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6797,7 +6007,7 @@
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6814,7 +6024,7 @@
       "variacao_notches": "+8",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6831,7 +6041,7 @@
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6848,7 +6058,7 @@
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6865,7 +6075,7 @@
       "variacao_notches": "+2",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6882,7 +6092,7 @@
       "variacao_notches": "+2",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6899,7 +6109,7 @@
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6916,7 +6126,7 @@
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6933,7 +6143,7 @@
       "variacao_notches": "+2",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6950,7 +6160,7 @@
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Fitch",
@@ -6968,7 +6178,7 @@
       "variacao_notches": "+3",
       "categoria": "Emissão",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -6985,7 +6195,7 @@
       "variacao_notches": "+2",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7002,7 +6212,7 @@
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7019,7 +6229,7 @@
       "variacao_notches": "+3",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7036,7 +6246,7 @@
       "variacao_notches": "+3",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7053,7 +6263,7 @@
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7070,7 +6280,7 @@
       "variacao_notches": "+11",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7087,7 +6297,7 @@
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7104,7 +6314,7 @@
       "variacao_notches": "+3",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7121,7 +6331,7 @@
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7138,7 +6348,7 @@
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7155,7 +6365,7 @@
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7172,7 +6382,7 @@
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7189,7 +6399,7 @@
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7206,7 +6416,7 @@
       "variacao_notches": "+2",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7223,7 +6433,7 @@
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7240,7 +6450,7 @@
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7257,7 +6467,7 @@
       "variacao_notches": "+6",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7274,24 +6484,7 @@
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
-    },
-    {
-      "agencia": "Austin",
-      "emissor": "FICTOR INVEST FIDC",
-      "cnpj_emissor": "12536691000121",
-      "instrumento": "SUBORDINADAS MEZANINO",
-      "dt_acao": "2025-10-09",
-      "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
-      "rating_anterior": "brBB-",
-      "rating_atual": "brBB+",
-      "outlook_anterior": "Negativa",
-      "outlook_atual": "Negativa",
-      "tipo_movimento": "UPGRADE",
-      "variacao_notches": "+2",
-      "categoria": "Emissão",
-      "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7308,7 +6501,7 @@
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7325,7 +6518,7 @@
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7342,7 +6535,7 @@
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Moody's",
@@ -7359,7 +6552,7 @@
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
     },
     {
       "agencia": "Austin",
@@ -7376,10 +6569,45 @@
       "variacao_notches": "-5",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-30"
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Austin",
+      "emissor": "HIGH YIELD YALEEH FIDC",
+      "cnpj_emissor": "",
+      "instrumento": "SUBORDINADAS PREFERENCIAIS",
+      "dt_acao": "2024-03-06",
+      "link": "https://www.austin.com.br/Historico-Rating/4432/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+      "rating_anterior": "brBBB-",
+      "rating_atual": "brBBB+",
+      "outlook_anterior": "Estável",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "UPGRADE",
+      "variacao_notches": "+2",
+      "categoria": "Emissão",
+      "tipo": "UPGRADE",
+      "dt_captura": "2026-12-31"
     }
   ],
   "historico_completo": [
+    {
+      "agencia": "Fitch",
+      "emissor": "AMPLA ENERGIA SERVICOS",
+      "cnpj_emissor": "33050071000158",
+      "cnpj_devedor_vinculado": "",
+      "instrumento": "1a Emissao Notas Comerciais  BRL 1800 mln CDI + 0.9% Floating CDI (Brazil) CDI bond/note Apr-2026",
+      "categoria": "Emissão",
+      "tipo": "RETIRADO",
+      "tipo_movimento": "RETIRADO",
+      "rating_anterior": "F1+(bra)",
+      "rating_atual": "WD(bra)",
+      "variacao_notches": "—",
+      "outlook_anterior": "Em Observação",
+      "outlook_atual": "Estável",
+      "dt_acao": "2026-12-01",
+      "dt_captura": "2026-12-31",
+      "link": "https://www.fitchratings.com/entity/ampla-energia-e-servicos-sa-96591706#issues"
+    },
     {
       "agencia": "Fitch",
       "emissor": "TRANSMISSORA ALIANCA ENERGIA ELETRICA",
@@ -120099,8 +119327,8 @@
   ],
   "emissores": {
     "tipo": "emissores",
-    "dt_atual": "2026-12-30",
-    "dt_anterior": "2026-11-30",
+    "dt_atual": "2026-12-31",
+    "dt_anterior": "2026-12-01",
     "upgrades": [
       {
         "agencia": "Moody's",
@@ -121056,20 +120284,20 @@
   },
   "emissoes": {
     "tipo": "emissoes",
-    "dt_atual": "2026-12-30",
-    "dt_anterior": "2026-11-30",
+    "dt_atual": "2026-12-31",
+    "dt_anterior": "2026-12-01",
     "upgrades": [
       {
         "agencia": "Austin",
-        "emissor": "FICTOR INVEST FIDC",
-        "cnpj_emissor": "12536691000121",
-        "instrumento": "SUBORDINADAS MEZANINO",
-        "dt_acao": "2025-10-09",
-        "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
-        "rating_anterior": "brBB-",
-        "rating_atual": "brBB+",
-        "outlook_anterior": "Negativa",
-        "outlook_atual": "Negativa",
+        "emissor": "HIGH YIELD YALEEH FIDC",
+        "cnpj_emissor": "",
+        "instrumento": "SUBORDINADAS PREFERENCIAIS",
+        "dt_acao": "2024-03-06",
+        "link": "https://www.austin.com.br/Historico-Rating/4432/High_Yield_do_Yaleeh_FIDC_-_Subordinadas_Preferenciais_",
+        "rating_anterior": "brBBB-",
+        "rating_atual": "brBBB+",
+        "outlook_anterior": "Estável",
+        "outlook_atual": "Estável",
         "tipo_movimento": "UPGRADE",
         "variacao_notches": "+2"
       },
@@ -121478,37 +120706,13 @@
         "variacao_notches": "—"
       },
       {
-        "agencia": "Fitch",
-        "emissor": "SUNO ENERGIAS LIMPAS PROJETOS MADUROS",
-        "cnpj_emissor": "",
-        "instrumento": "BRL 134 mln Floating bond/note 15-Dec-2040",
-        "dt_acao": "2026-11-30",
-        "link": "https://www.fitchratings.com/entity/suno-energias-limpas-projetos-maduros-sa-97853010#issues",
-        "rating_atual": "AA(bra)",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
         "agencia": "Moody's",
-        "emissor": "ISAAC FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-        "cnpj_emissor": "44516049000177",
-        "instrumento": "N/A",
-        "dt_acao": "2026-11-30",
-        "link": "",
-        "rating_atual": "(P)AAA.br (sf)",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Moody's",
-        "emissor": "FIDC PARANA BANCO CONSIGNADO INSS V",
+        "emissor": "BV AUTO IV SEGMENTO FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
         "cnpj_emissor": "",
         "instrumento": "N/A",
-        "dt_acao": "2026-11-30",
+        "dt_acao": "2026-12-01",
         "link": "",
-        "rating_atual": "(P)AA-.br (sf)",
+        "rating_atual": "BBB-.br (sf)",
         "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
@@ -121526,18 +120730,6 @@
         "variacao_notches": "—"
       },
       {
-        "agencia": "Moody's",
-        "emissor": "BV AUTO IV SEGMENTO FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-        "cnpj_emissor": "",
-        "instrumento": "N/A",
-        "dt_acao": "2026-12-01",
-        "link": "",
-        "rating_atual": "BBB-.br (sf)",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
         "agencia": "Fitch",
         "emissor": "IP SUL CONCESSIONARIA ILUMINACAO PUBLICA",
         "cnpj_emissor": "",
@@ -121545,6 +120737,18 @@
         "dt_acao": "2026-12-02",
         "link": "https://www.fitchratings.com/entity/ip-sul-concessionaria-de-iluminacao-publica-sa-97101669#issues",
         "rating_atual": "AA(bra)",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Moody's",
+        "emissor": "RAIA DROGASIL",
+        "cnpj_emissor": "61585865000151",
+        "instrumento": "12ª Emissão de Debêntures - Série Única",
+        "dt_acao": "2026-12-02",
+        "link": "",
+        "rating_atual": "AAA.br",
         "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
@@ -121563,10 +120767,10 @@
       },
       {
         "agencia": "Moody's",
-        "emissor": "RAIA DROGASIL",
-        "cnpj_emissor": "61585865000151",
-        "instrumento": "12ª Emissão de Debêntures - Série Única",
-        "dt_acao": "2026-12-02",
+        "emissor": "COMPANHIA GAS ESTADO RIO GRANDE SUL",
+        "cnpj_emissor": "72300122000104",
+        "instrumento": "2ª Emissão de Debêntures – Série Única",
+        "dt_acao": "2026-12-03",
         "link": "",
         "rating_atual": "AAA.br",
         "outlook_atual": "Estável",
@@ -121611,18 +120815,6 @@
       },
       {
         "agencia": "Moody's",
-        "emissor": "COMPANHIA GAS ESTADO RIO GRANDE SUL",
-        "cnpj_emissor": "72300122000104",
-        "instrumento": "2ª Emissão de Debêntures – Série Única",
-        "dt_acao": "2026-12-03",
-        "link": "",
-        "rating_atual": "AAA.br",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Moody's",
         "emissor": "FUNDO INVESTIMENTO DIREITOS CREDITORIOS FIDC PF FGTS",
         "cnpj_emissor": "",
         "instrumento": "N/A",
@@ -121642,6 +120834,18 @@
         "link": "",
         "rating_atual": "A+.br",
         "outlook_atual": "Positiva",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Moody's",
+        "emissor": "SOLIS PINE MULTI",
+        "cnpj_emissor": "",
+        "instrumento": "N/A",
+        "dt_acao": "2026-12-07",
+        "link": "",
+        "rating_atual": "AAA.br (sf)",
+        "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
       },
@@ -121671,12 +120875,36 @@
       },
       {
         "agencia": "Moody's",
-        "emissor": "SOLIS PINE MULTI",
-        "cnpj_emissor": "",
-        "instrumento": "N/A",
-        "dt_acao": "2026-12-07",
+        "emissor": "IGUA SERGIPE",
+        "cnpj_emissor": "58070452000120",
+        "instrumento": "5ª Emissão de Debêntures - 1ª Série",
+        "dt_acao": "2026-12-08",
         "link": "",
-        "rating_atual": "AAA.br (sf)",
+        "rating_atual": "AA-.br",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Moody's",
+        "emissor": "IGUA SERGIPE",
+        "cnpj_emissor": "58070452000120",
+        "instrumento": "5ª Emissão de Debêntures - 2ª Série",
+        "dt_acao": "2026-12-08",
+        "link": "",
+        "rating_atual": "AA-.br",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Moody's",
+        "emissor": "ARAGUAIA SANEAMENTO",
+        "cnpj_emissor": "",
+        "instrumento": "1ªEmissão de Debentures - Série Única",
+        "dt_acao": "2026-12-08",
+        "link": "",
+        "rating_atual": "AA.br",
         "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
@@ -121749,42 +120977,6 @@
         "dt_acao": "2026-12-08",
         "link": "https://www.fitchratings.com/entity/suzano-sa-80092054#issues",
         "rating_atual": "AAA(bra)",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Moody's",
-        "emissor": "IGUA SERGIPE",
-        "cnpj_emissor": "58070452000120",
-        "instrumento": "5ª Emissão de Debêntures - 1ª Série",
-        "dt_acao": "2026-12-08",
-        "link": "",
-        "rating_atual": "AA-.br",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Moody's",
-        "emissor": "IGUA SERGIPE",
-        "cnpj_emissor": "58070452000120",
-        "instrumento": "5ª Emissão de Debêntures - 2ª Série",
-        "dt_acao": "2026-12-08",
-        "link": "",
-        "rating_atual": "AA-.br",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Moody's",
-        "emissor": "ARAGUAIA SANEAMENTO",
-        "cnpj_emissor": "",
-        "instrumento": "1ªEmissão de Debentures - Série Única",
-        "dt_acao": "2026-12-08",
-        "link": "",
-        "rating_atual": "AA.br",
         "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
@@ -121958,6 +121150,18 @@
         "variacao_notches": "—"
       },
       {
+        "agencia": "Moody's",
+        "emissor": "CONSIGNADOS XIII FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
+        "cnpj_emissor": "",
+        "instrumento": "N/A",
+        "dt_acao": "2026-12-15",
+        "link": "",
+        "rating_atual": "BBB.br (sf)",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
         "agencia": "Fitch",
         "emissor": "OPEA SECURITIZADORA 2026",
         "cnpj_emissor": "02.773.542/0001-22",
@@ -121990,18 +121194,6 @@
         "dt_acao": "2026-12-15",
         "link": "https://www.fitchratings.com/entity/winity-sa-97772836#issues",
         "rating_atual": "AA+(bra)",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Moody's",
-        "emissor": "CONSIGNADOS XIII FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-        "cnpj_emissor": "",
-        "instrumento": "N/A",
-        "dt_acao": "2026-12-15",
-        "link": "",
-        "rating_atual": "BBB.br (sf)",
         "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
@@ -122056,8 +121248,8 @@
       },
       {
         "agencia": "Fitch",
-        "emissor": "EDTE",
-        "cnpj_emissor": "",
+        "emissor": "INOVA CREDTECH III FIDC SEGMENTO MULTICARTEIRA RESPONSABILIDADE LIMITADA",
+        "cnpj_emissor": "52340225000190",
         "instrumento": "BRL 204 mln Floating bond/note 15-Dec-2028",
         "dt_acao": "2026-12-22",
         "link": "https://www.fitchratings.com/entity/edte-empresa-diamantina-de-transmissao-de-energia-sa-96723959#issues",
@@ -122088,6 +121280,18 @@
         "link": "",
         "rating_atual": "(P)AA+.br (sf)",
         "outlook_atual": "Estável",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Fitch",
+        "emissor": "IN",
+        "cnpj_emissor": "05208211001703",
+        "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
+        "dt_acao": "2026-12-23",
+        "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues",
+        "rating_atual": "AA+(bra)",
+        "outlook_atual": "Negativa",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
       },
@@ -122837,6 +122041,20 @@
         "rating_anterior": "AAAsf(bra)",
         "rating_atual": "PIFsf(bra)",
         "outlook_anterior": "Estável",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "RETIRADO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Fitch",
+        "emissor": "AMPLA ENERGIA SERVICOS",
+        "cnpj_emissor": "33050071000158",
+        "instrumento": "1a Emissao Notas Comerciais  BRL 1800 mln CDI + 0.9% Floating CDI (Brazil) CDI bond/note Apr-2026",
+        "dt_acao": "2026-12-01",
+        "link": "https://www.fitchratings.com/entity/ampla-energia-e-servicos-sa-96591706#issues",
+        "rating_anterior": "F1+(bra)",
+        "rating_atual": "WD(bra)",
+        "outlook_anterior": "Em Observação",
         "outlook_atual": "Estável",
         "tipo_movimento": "RETIRADO",
         "variacao_notches": "—"
