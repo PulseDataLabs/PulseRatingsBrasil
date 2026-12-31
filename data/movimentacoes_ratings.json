@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T02:08:41.576330",
+  "timestamp": "2026-12-31T14:14:49.676154",
   "dt_atual": "2026-12-31",
   "dt_anterior": "2026-12-30",
   "resumo": {
@@ -10,14 +10,14 @@
     "downgrades_emissoes": 26,
     "total_downgrades": 35,
     "novos_emissores": 7,
-    "novos_emissoes": 55,
-    "total_novos": 62,
+    "novos_emissoes": 54,
+    "total_novos": 61,
     "outlooks_emissores": 10,
     "outlooks_emissoes": 46,
     "total_outlooks": 56,
     "retirados_emissores": 3,
-    "retirados_emissoes": 21,
-    "total_retirados": 24
+    "retirados_emissoes": 22,
+    "total_retirados": 25
   },
   "periodo_recente": {
     "dt_atual": "2026-12-31",
@@ -30,14 +30,14 @@
       "downgrades_emissoes": 26,
       "total_downgrades": 35,
       "novos_emissores": 7,
-      "novos_emissoes": 55,
-      "total_novos": 62,
+      "novos_emissoes": 54,
+      "total_novos": 61,
       "outlooks_emissores": 10,
       "outlooks_emissoes": 46,
       "total_outlooks": 56,
       "retirados_emissores": 3,
-      "retirados_emissoes": 21,
-      "total_retirados": 24
+      "retirados_emissoes": 22,
+      "total_retirados": 25
     },
     "emissores": {
       "tipo": "emissores",
@@ -785,7 +785,7 @@
         {
           "agencia": "Moody's",
           "emissor": "SPRINGS CAPITAL",
-          "cnpj_emissor": "",
+          "cnpj_emissor": "09576295000113",
           "instrumento": "Avaliações de Qualidade de Gestor de Investimentos",
           "dt_acao": "2026-12-18",
           "link": "",
@@ -1232,6 +1232,20 @@
         },
         {
           "agencia": "Fitch",
+          "emissor": "IN",
+          "cnpj_emissor": "05208211001703",
+          "instrumento": "USD 698.33 mln 11% bond/note 12-Aug-2030",
+          "dt_acao": "2026-12-22",
+          "link": "https://www.fitchratings.com/entity/csn-islands-xi-corp-89679471#issues",
+          "rating_anterior": "CCC+",
+          "rating_atual": "CCC",
+          "outlook_anterior": "Em Observação",
+          "outlook_atual": "Em Observação",
+          "tipo_movimento": "DOWNGRADE",
+          "variacao_notches": "-1"
+        },
+        {
+          "agencia": "Fitch",
           "emissor": "CSN MINERACAO",
           "cnpj_emissor": "08902291000115",
           "instrumento": "BRL 655 mln 7.067% bond/note 15-Jul-2037",
@@ -1257,20 +1271,6 @@
           "outlook_atual": "Em Observação",
           "tipo_movimento": "DOWNGRADE",
           "variacao_notches": "-2"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "IN",
-          "cnpj_emissor": "05208211001703",
-          "instrumento": "USD 698.33 mln 11% bond/note 12-Aug-2030",
-          "dt_acao": "2026-12-22",
-          "link": "https://www.fitchratings.com/entity/csn-islands-xi-corp-89679471#issues",
-          "rating_anterior": "CCC+",
-          "rating_atual": "CCC",
-          "outlook_anterior": "Em Observação",
-          "outlook_atual": "Em Observação",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-1"
         },
         {
           "agencia": "Fitch",
@@ -1422,7 +1422,7 @@
         {
           "agencia": "Moody's",
           "emissor": "BV AUTO IV SEGMENTO FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj_emissor": "",
+          "cnpj_emissor": "69512010000102",
           "instrumento": "N/A",
           "dt_acao": "2026-12-01",
           "link": "",
@@ -1554,7 +1554,7 @@
         {
           "agencia": "Moody's",
           "emissor": "SOLIS PINE MULTI",
-          "cnpj_emissor": "",
+          "cnpj_emissor": "68551854000108",
           "instrumento": "N/A",
           "dt_acao": "2026-12-07",
           "link": "",
@@ -1566,7 +1566,7 @@
         {
           "agencia": "Fitch",
           "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
-          "cnpj_emissor": "",
+          "cnpj_emissor": "09391823000160",
           "instrumento": "1a Emissao - 1a serie",
           "dt_acao": "2026-12-07",
           "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
@@ -1578,7 +1578,7 @@
         {
           "agencia": "Fitch",
           "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
-          "cnpj_emissor": "",
+          "cnpj_emissor": "09391823000160",
           "instrumento": "1a Emissao - 2a serie",
           "dt_acao": "2026-12-07",
           "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
@@ -1614,7 +1614,7 @@
         {
           "agencia": "Moody's",
           "emissor": "ARAGUAIA SANEAMENTO",
-          "cnpj_emissor": "",
+          "cnpj_emissor": "16876276000178",
           "instrumento": "1ªEmissão de Debentures - Série Única",
           "dt_acao": "2026-12-08",
           "link": "",
@@ -1866,7 +1866,7 @@
         {
           "agencia": "Moody's",
           "emissor": "CONSIGNADOS XIII FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-          "cnpj_emissor": "",
+          "cnpj_emissor": "63802702000109",
           "instrumento": "N/A",
           "dt_acao": "2026-12-15",
           "link": "",
@@ -1962,8 +1962,8 @@
         },
         {
           "agencia": "Fitch",
-          "emissor": "INOVA CREDTECH III FIDC SEGMENTO MULTICARTEIRA RESPONSABILIDADE LIMITADA",
-          "cnpj_emissor": "52340225000190",
+          "emissor": "EDTE",
+          "cnpj_emissor": "",
           "instrumento": "BRL 204 mln Floating bond/note 15-Dec-2028",
           "dt_acao": "2026-12-22",
           "link": "https://www.fitchratings.com/entity/edte-empresa-diamantina-de-transmissao-de-energia-sa-96723959#issues",
@@ -1988,24 +1988,12 @@
         {
           "agencia": "Moody's",
           "emissor": "IS GREEN SOLFACIL VIII FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj_emissor": "",
+          "cnpj_emissor": "70264590000145",
           "instrumento": "N/A",
           "dt_acao": "2026-12-23",
           "link": "",
           "rating_atual": "(P)AA+.br (sf)",
           "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "IN",
-          "cnpj_emissor": "05208211001703",
-          "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
-          "dt_acao": "2026-12-23",
-          "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues",
-          "rating_atual": "AA+(bra)",
-          "outlook_atual": "Negativa",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
         },
@@ -2049,7 +2037,7 @@
         {
           "agencia": "Moody's",
           "emissor": "MANTIQUEIRA HOLDING",
-          "cnpj_emissor": "",
+          "cnpj_emissor": "46568486000160",
           "instrumento": "1ª Emissão de Debêntures - Série Única",
           "dt_acao": "2026-12-29",
           "link": "",
@@ -2968,6 +2956,20 @@
           "outlook_atual": "Estável",
           "tipo_movimento": "RETIRADO",
           "variacao_notches": "—"
+        },
+        {
+          "agencia": "Fitch",
+          "emissor": "COMPANHIA RIOGRANDENSE SANEAMENTO CORSAN",
+          "cnpj_emissor": "54748175000100",
+          "instrumento": "BRL 1.5 bln 1st serie bond/note 31-Dec-2026",
+          "dt_acao": "2026-12-31",
+          "link": "https://www.fitchratings.com/entity/companhia-riograndense-de-saneamento-corsan-97071542#issues",
+          "rating_anterior": "AA-(bra)",
+          "rating_atual": "NR",
+          "outlook_anterior": "Em Observação",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "RETIRADO",
+          "variacao_notches": "—"
         }
       ]
     }
@@ -2989,8 +2991,8 @@
       "outlooks_emissoes": 0,
       "total_outlooks": 0,
       "retirados_emissores": 0,
-      "retirados_emissoes": 0,
-      "total_retirados": 0
+      "retirados_emissoes": 1,
+      "total_retirados": 1
     },
     "emissores": {
       "tipo": "emissores",
@@ -3025,10 +3027,42 @@
       ],
       "novos": [],
       "outlooks": [],
-      "retirados": []
+      "retirados": [
+        {
+          "agencia": "Fitch",
+          "emissor": "COMPANHIA RIOGRANDENSE SANEAMENTO CORSAN",
+          "cnpj_emissor": "54748175000100",
+          "instrumento": "BRL 1.5 bln 1st serie bond/note 31-Dec-2026",
+          "dt_acao": "2026-12-31",
+          "link": "https://www.fitchratings.com/entity/companhia-riograndense-de-saneamento-corsan-97071542#issues",
+          "rating_anterior": "AA-(bra)",
+          "rating_atual": "NR",
+          "outlook_anterior": "Em Observação",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "RETIRADO",
+          "variacao_notches": "—"
+        }
+      ]
     }
   },
   "movimentacoes": [
+    {
+      "agencia": "Fitch",
+      "emissor": "COMPANHIA RIOGRANDENSE SANEAMENTO CORSAN",
+      "cnpj_emissor": "54748175000100",
+      "instrumento": "BRL 1.5 bln 1st serie bond/note 31-Dec-2026",
+      "dt_acao": "2026-12-31",
+      "link": "https://www.fitchratings.com/entity/companhia-riograndense-de-saneamento-corsan-97071542#issues",
+      "rating_anterior": "AA-(bra)",
+      "rating_atual": "NR",
+      "outlook_anterior": "Em Observação",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "RETIRADO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "RETIRADO",
+      "dt_captura": "2026-12-31"
+    },
     {
       "agencia": "Fitch",
       "emissor": "RIZA SECURITIZADORA 2022",
@@ -3100,7 +3134,7 @@
     {
       "agencia": "Moody's",
       "emissor": "MANTIQUEIRA HOLDING",
-      "cnpj_emissor": "",
+      "cnpj_emissor": "46568486000160",
       "instrumento": "1ª Emissão de Debêntures - Série Única",
       "dt_acao": "2026-12-29",
       "link": "",
@@ -3210,27 +3244,12 @@
     {
       "agencia": "Moody's",
       "emissor": "IS GREEN SOLFACIL VIII FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-      "cnpj_emissor": "",
+      "cnpj_emissor": "70264590000145",
       "instrumento": "N/A",
       "dt_acao": "2026-12-23",
       "link": "",
       "rating_atual": "(P)AA+.br (sf)",
       "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "IN",
-      "cnpj_emissor": "05208211001703",
-      "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
-      "dt_acao": "2026-12-23",
-      "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues",
-      "rating_atual": "AA+(bra)",
-      "outlook_atual": "Negativa",
       "tipo_movimento": "NOVO",
       "variacao_notches": "—",
       "categoria": "Emissão",
@@ -3307,6 +3326,23 @@
     },
     {
       "agencia": "Fitch",
+      "emissor": "IN",
+      "cnpj_emissor": "05208211001703",
+      "instrumento": "USD 698.33 mln 11% bond/note 12-Aug-2030",
+      "dt_acao": "2026-12-22",
+      "link": "https://www.fitchratings.com/entity/csn-islands-xi-corp-89679471#issues",
+      "rating_anterior": "CCC+",
+      "rating_atual": "CCC",
+      "outlook_anterior": "Em Observação",
+      "outlook_atual": "Em Observação",
+      "tipo_movimento": "DOWNGRADE",
+      "variacao_notches": "-1",
+      "categoria": "Emissão",
+      "tipo": "DOWNGRADE",
+      "dt_captura": "2026-12-31"
+    },
+    {
+      "agencia": "Fitch",
       "emissor": "CSN MINERACAO",
       "cnpj_emissor": "08902291000115",
       "instrumento": "BRL 655 mln 7.067% bond/note 15-Jul-2037",
@@ -3335,23 +3371,6 @@
       "outlook_atual": "Em Observação",
       "tipo_movimento": "DOWNGRADE",
       "variacao_notches": "-2",
-      "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "IN",
-      "cnpj_emissor": "05208211001703",
-      "instrumento": "USD 698.33 mln 11% bond/note 12-Aug-2030",
-      "dt_acao": "2026-12-22",
-      "link": "https://www.fitchratings.com/entity/csn-islands-xi-corp-89679471#issues",
-      "rating_anterior": "CCC+",
-      "rating_atual": "CCC",
-      "outlook_anterior": "Em Observação",
-      "outlook_atual": "Em Observação",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
       "dt_captura": "2026-12-31"
@@ -3484,8 +3503,8 @@
     },
     {
       "agencia": "Fitch",
-      "emissor": "INOVA CREDTECH III FIDC SEGMENTO MULTICARTEIRA RESPONSABILIDADE LIMITADA",
-      "cnpj_emissor": "52340225000190",
+      "emissor": "EDTE",
+      "cnpj_emissor": "",
       "instrumento": "BRL 204 mln Floating bond/note 15-Dec-2028",
       "dt_acao": "2026-12-22",
       "link": "https://www.fitchratings.com/entity/edte-empresa-diamantina-de-transmissao-de-energia-sa-96723959#issues",
@@ -3726,7 +3745,7 @@
     {
       "agencia": "Moody's",
       "emissor": "SPRINGS CAPITAL",
-      "cnpj_emissor": "",
+      "cnpj_emissor": "09576295000113",
       "instrumento": "Avaliações de Qualidade de Gestor de Investimentos",
       "dt_acao": "2026-12-18",
       "link": "",
@@ -4145,7 +4164,7 @@
     {
       "agencia": "Moody's",
       "emissor": "CONSIGNADOS XIII FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-      "cnpj_emissor": "",
+      "cnpj_emissor": "63802702000109",
       "instrumento": "N/A",
       "dt_acao": "2026-12-15",
       "link": "",
@@ -5349,7 +5368,7 @@
     {
       "agencia": "Moody's",
       "emissor": "ARAGUAIA SANEAMENTO",
-      "cnpj_emissor": "",
+      "cnpj_emissor": "16876276000178",
       "instrumento": "1ªEmissão de Debentures - Série Única",
       "dt_acao": "2026-12-08",
       "link": "",
@@ -5499,7 +5518,7 @@
     {
       "agencia": "Moody's",
       "emissor": "SOLIS PINE MULTI",
-      "cnpj_emissor": "",
+      "cnpj_emissor": "68551854000108",
       "instrumento": "N/A",
       "dt_acao": "2026-12-07",
       "link": "",
@@ -5514,7 +5533,7 @@
     {
       "agencia": "Fitch",
       "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
-      "cnpj_emissor": "",
+      "cnpj_emissor": "09391823000160",
       "instrumento": "1a Emissao - 1a serie",
       "dt_acao": "2026-12-07",
       "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
@@ -5529,7 +5548,7 @@
     {
       "agencia": "Fitch",
       "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
-      "cnpj_emissor": "",
+      "cnpj_emissor": "09391823000160",
       "instrumento": "1a Emissao - 2a serie",
       "dt_acao": "2026-12-07",
       "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
@@ -5878,7 +5897,7 @@
     {
       "agencia": "Moody's",
       "emissor": "BV AUTO IV SEGMENTO FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-      "cnpj_emissor": "",
+      "cnpj_emissor": "69512010000102",
       "instrumento": "N/A",
       "dt_acao": "2026-12-01",
       "link": "",
@@ -6590,6 +6609,24 @@
     }
   ],
   "historico_completo": [
+    {
+      "agencia": "Fitch",
+      "emissor": "COMPANHIA RIOGRANDENSE SANEAMENTO CORSAN",
+      "cnpj_emissor": "54748175000100",
+      "cnpj_devedor_vinculado": "",
+      "instrumento": "BRL 1.5 bln 1st serie bond/note 31-Dec-2026",
+      "categoria": "Emissão",
+      "tipo": "RETIRADO",
+      "tipo_movimento": "RETIRADO",
+      "rating_anterior": "AA-(bra)",
+      "rating_atual": "NR",
+      "variacao_notches": "—",
+      "outlook_anterior": "Em Observação",
+      "outlook_atual": "Estável",
+      "dt_acao": "2026-12-31",
+      "dt_captura": "2026-12-31",
+      "link": "https://www.fitchratings.com/entity/companhia-riograndense-de-saneamento-corsan-97071542#issues"
+    },
     {
       "agencia": "Fitch",
       "emissor": "AMPLA ENERGIA SERVICOS",
@@ -120071,7 +120108,7 @@
       {
         "agencia": "Moody's",
         "emissor": "SPRINGS CAPITAL",
-        "cnpj_emissor": "",
+        "cnpj_emissor": "09576295000113",
         "instrumento": "Avaliações de Qualidade de Gestor de Investimentos",
         "dt_acao": "2026-12-18",
         "link": "",
@@ -120518,6 +120555,20 @@
       },
       {
         "agencia": "Fitch",
+        "emissor": "IN",
+        "cnpj_emissor": "05208211001703",
+        "instrumento": "USD 698.33 mln 11% bond/note 12-Aug-2030",
+        "dt_acao": "2026-12-22",
+        "link": "https://www.fitchratings.com/entity/csn-islands-xi-corp-89679471#issues",
+        "rating_anterior": "CCC+",
+        "rating_atual": "CCC",
+        "outlook_anterior": "Em Observação",
+        "outlook_atual": "Em Observação",
+        "tipo_movimento": "DOWNGRADE",
+        "variacao_notches": "-1"
+      },
+      {
+        "agencia": "Fitch",
         "emissor": "CSN MINERACAO",
         "cnpj_emissor": "08902291000115",
         "instrumento": "BRL 655 mln 7.067% bond/note 15-Jul-2037",
@@ -120543,20 +120594,6 @@
         "outlook_atual": "Em Observação",
         "tipo_movimento": "DOWNGRADE",
         "variacao_notches": "-2"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "IN",
-        "cnpj_emissor": "05208211001703",
-        "instrumento": "USD 698.33 mln 11% bond/note 12-Aug-2030",
-        "dt_acao": "2026-12-22",
-        "link": "https://www.fitchratings.com/entity/csn-islands-xi-corp-89679471#issues",
-        "rating_anterior": "CCC+",
-        "rating_atual": "CCC",
-        "outlook_anterior": "Em Observação",
-        "outlook_atual": "Em Observação",
-        "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-1"
       },
       {
         "agencia": "Fitch",
@@ -120708,7 +120745,7 @@
       {
         "agencia": "Moody's",
         "emissor": "BV AUTO IV SEGMENTO FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-        "cnpj_emissor": "",
+        "cnpj_emissor": "69512010000102",
         "instrumento": "N/A",
         "dt_acao": "2026-12-01",
         "link": "",
@@ -120840,7 +120877,7 @@
       {
         "agencia": "Moody's",
         "emissor": "SOLIS PINE MULTI",
-        "cnpj_emissor": "",
+        "cnpj_emissor": "68551854000108",
         "instrumento": "N/A",
         "dt_acao": "2026-12-07",
         "link": "",
@@ -120852,7 +120889,7 @@
       {
         "agencia": "Fitch",
         "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
-        "cnpj_emissor": "",
+        "cnpj_emissor": "09391823000160",
         "instrumento": "1a Emissao - 1a serie",
         "dt_acao": "2026-12-07",
         "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
@@ -120864,7 +120901,7 @@
       {
         "agencia": "Fitch",
         "emissor": "AXIA ENERGIA UHE SANTO ANTONIO",
-        "cnpj_emissor": "",
+        "cnpj_emissor": "09391823000160",
         "instrumento": "1a Emissao - 2a serie",
         "dt_acao": "2026-12-07",
         "link": "https://www.fitchratings.com/entity/santo-antonio-energia-sa-91718290#issues",
@@ -120900,7 +120937,7 @@
       {
         "agencia": "Moody's",
         "emissor": "ARAGUAIA SANEAMENTO",
-        "cnpj_emissor": "",
+        "cnpj_emissor": "16876276000178",
         "instrumento": "1ªEmissão de Debentures - Série Única",
         "dt_acao": "2026-12-08",
         "link": "",
@@ -121152,7 +121189,7 @@
       {
         "agencia": "Moody's",
         "emissor": "CONSIGNADOS XIII FUNDO INVESTIMENTO DIREITOS CREDITORIOS",
-        "cnpj_emissor": "",
+        "cnpj_emissor": "63802702000109",
         "instrumento": "N/A",
         "dt_acao": "2026-12-15",
         "link": "",
@@ -121248,8 +121285,8 @@
       },
       {
         "agencia": "Fitch",
-        "emissor": "INOVA CREDTECH III FIDC SEGMENTO MULTICARTEIRA RESPONSABILIDADE LIMITADA",
-        "cnpj_emissor": "52340225000190",
+        "emissor": "EDTE",
+        "cnpj_emissor": "",
         "instrumento": "BRL 204 mln Floating bond/note 15-Dec-2028",
         "dt_acao": "2026-12-22",
         "link": "https://www.fitchratings.com/entity/edte-empresa-diamantina-de-transmissao-de-energia-sa-96723959#issues",
@@ -121274,24 +121311,12 @@
       {
         "agencia": "Moody's",
         "emissor": "IS GREEN SOLFACIL VIII FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-        "cnpj_emissor": "",
+        "cnpj_emissor": "70264590000145",
         "instrumento": "N/A",
         "dt_acao": "2026-12-23",
         "link": "",
         "rating_atual": "(P)AA+.br (sf)",
         "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "IN",
-        "cnpj_emissor": "05208211001703",
-        "instrumento": "BRL 197 mln 8.69% bond/note 15-Jan-2040",
-        "dt_acao": "2026-12-23",
-        "link": "https://www.fitchratings.com/entity/faro-energy-projetos-solares-holding-iv-sa-97664304#issues",
-        "rating_atual": "AA+(bra)",
-        "outlook_atual": "Negativa",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
       },
@@ -121335,7 +121360,7 @@
       {
         "agencia": "Moody's",
         "emissor": "MANTIQUEIRA HOLDING",
-        "cnpj_emissor": "",
+        "cnpj_emissor": "46568486000160",
         "instrumento": "1ª Emissão de Debêntures - Série Única",
         "dt_acao": "2026-12-29",
         "link": "",
@@ -122251,6 +122276,20 @@
         "rating_anterior": "AAA(bra)",
         "rating_atual": "NR",
         "outlook_anterior": "Estável",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "RETIRADO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Fitch",
+        "emissor": "COMPANHIA RIOGRANDENSE SANEAMENTO CORSAN",
+        "cnpj_emissor": "54748175000100",
+        "instrumento": "BRL 1.5 bln 1st serie bond/note 31-Dec-2026",
+        "dt_acao": "2026-12-31",
+        "link": "https://www.fitchratings.com/entity/companhia-riograndense-de-saneamento-corsan-97071542#issues",
+        "rating_anterior": "AA-(bra)",
+        "rating_atual": "NR",
+        "outlook_anterior": "Em Observação",
         "outlook_atual": "Estável",
         "tipo_movimento": "RETIRADO",
         "variacao_notches": "—"

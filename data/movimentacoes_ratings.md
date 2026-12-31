@@ -9,9 +9,9 @@
 | :--- | :---: | :---: | :---: |
 | 🟢 **Upgrades (Elevações)** | 40 | 2 | **42** |
 | 🔴 **Downgrades (Rebaixamentos)** | 9 | 26 | **35** |
-| 🔵 **Novos Ratings** | 7 | 55 | **62** |
+| 🔵 **Novos Ratings** | 7 | 54 | **61** |
 | 🟡 **Mudanças de Perspectiva** | 10 | 46 | **56** |
-| ⚪ **Ratings Retirados / Liquidados** | 3 | 21 | **24** |
+| ⚪ **Ratings Retirados / Liquidados** | 3 | 22 | **25** |
 
 ### 🟢 Elevações de Rating (Upgrades) — 42
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
@@ -85,9 +85,9 @@
 | Fitch | **ITAREMA GERACAO ENERGIA** | BRL 46 mln Variable 7.807% bond/note 15-Dec-2028 | `AAA(bra)` | **`AA-(bra)`** | `-3` | Negativa | 11/12/2026 |
 | Fitch | **RINCAO ALBINOS ENERGETICA** | BRL 61 mln Floating bond/note 15-Jun-2037 | `BBB+(bra)` | **`BB-(bra)`** | `-5` | Negativa | 14/12/2026 |
 | Fitch | **RINCAO SAO MIGUEL ENERGETICA** | BRL 38 mln Floating bond/note 15-Jun-2037 credit agreement dated as of 15-Dec-2019 | `BB+(bra)` | **`CC(bra)`** | `-9` | Estável | 14/12/2026 |
+| Fitch | **IN** | USD 698.33 mln 11% bond/note 12-Aug-2030 | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **CSN MINERACAO** | BRL 655 mln 7.067% bond/note 15-Jul-2037 | `B(bra)` | **`CCC+(bra)`** | `-2` | Em Observação | 22/12/2026 |
 | Fitch | **CSN MINERACAO** | BRL 745 mln 6.8798% Series 12 bond/note 15-Jul-2032 | `B(bra)` | **`CCC+(bra)`** | `-2` | Em Observação | 22/12/2026 |
-| Fitch | **IN** | USD 698.33 mln 11% bond/note 12-Aug-2030 | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | BRL 62.585 mln 2a serie 16a Debentures Issuance due 2039 | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | BRL 437.415 mln 1a Serie 16a Debentures Issuance due 2034 | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | BRL 800 mln 1a/2a Series 15a Debentures Issuance due in 15-Apr-2039 | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
@@ -158,7 +158,7 @@
 | Fitch | **ECO SECURITIZADORA 2024** | certificates ser 3 | `Asf(bra)` | Estável | **Positiva** | 02/12/2026 |
 | Fitch | **RDVE SUBHOLDING** | BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022 | `AA(bra)` | Estável | **Negativa** | 16/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (62)
+### 🔵 Novos Ratings Atribuídos (61)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **VIBRA ENERGIA** | Long Term Issuer Default Rating | **`BBB-`** | Estável | 07/12/2026 |
@@ -191,9 +191,9 @@
 | Fitch | **SUZANO** | BRL 2 bln Floating bond/note 15-Sep-2038 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 293.25 mln Floating bond/note 15-Sep-2033 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 750 mln Floating bond/note 15-Sep-2037 | **`AAA(bra)`** | Estável | 08/12/2026 |
-| *...e mais 32 novos ratings.* | | | | | |
+| *...e mais 31 novos ratings.* | | | | | |
 
-### ⚪ Ratings Retirados / Liquidados (24)
+### ⚪ Ratings Retirados / Liquidados (25)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | National Long Term Rating | `AA(bra)` | Negativa | 09/12/2026 |
@@ -220,7 +220,8 @@
 | Fitch | **NEXA RESOURCES** | USD 500 mln 6.5% bond/note 18-Jan-2028 | `BBB-` | Em Observação | 21/12/2026 |
 | Fitch | **AQUAPOLO AMBIENTAL** | BRL 326.7 mln Floating bond/note 01-Aug-2029 | `BB+(bra)` | Em Observação | 29/12/2026 |
 | Fitch | **TRANSMISSORA ALIANCA ENERGIA ELETRICA** | 11a Emissão de Deb - BRL 800 mln Floating bond/note 30-Dec-2026 | `AAA(bra)` | Estável | 30/12/2026 |
+| Fitch | **COMPANHIA RIOGRANDENSE SANEAMENTO CORSAN** | BRL 1.5 bln 1st serie bond/note 31-Dec-2026 | `AA-(bra)` | Em Observação | 31/12/2026 |
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (30/12/2026 → 31/12/2026)
-*Total nas últimas 24h: 🟢 0 upgrades | 🔴 1 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*
+*Total nas últimas 24h: 🟢 0 upgrades | 🔴 1 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 1 retirados.*
