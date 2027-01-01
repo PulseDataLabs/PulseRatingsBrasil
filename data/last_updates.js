@@ -36,7 +36,7 @@ window.PULSERATINGS_LAST_UPDATES = {
     "max": "2027-01-01"
   },
   "moodys_emissores.csv": {
-    "min": "2026-12-31",
-    "max": "2026-12-31"
+    "min": "2027-01-01",
+    "max": "2027-01-01"
   }
 };

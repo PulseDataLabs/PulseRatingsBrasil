@@ -7,13 +7,13 @@
 ### 📈 Resumo Geral do Período Monitorado
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
-| 🟢 **Upgrades (Elevações)** | 37 | 4 | **41** |
-| 🔴 **Downgrades (Rebaixamentos)** | 9 | 25 | **34** |
-| 🔵 **Novos Ratings** | 8 | 57 | **65** |
+| 🟢 **Upgrades (Elevações)** | 35 | 4 | **39** |
+| 🔴 **Downgrades (Rebaixamentos)** | 9 | 24 | **33** |
+| 🔵 **Novos Ratings** | 8 | 58 | **66** |
 | 🟡 **Mudanças de Perspectiva** | 10 | 43 | **53** |
 | ⚪ **Ratings Retirados / Liquidados** | 3 | 20 | **23** |
 
-### 🟢 Elevações de Rating (Upgrades) — 41
+### 🟢 Elevações de Rating (Upgrades) — 39
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Moody's | **BANCO AGIBANK** | Rating de Depósitos Bancários | `AA.br` | **`ML A-1.br`** | `+2` | Estável | 15/06/2026 |
@@ -35,8 +35,6 @@
 | Moody's | **BANCO FATOR** | Rating de Depósitos Bancários | `BBB-.br` | **`ML A-3.br`** | `+6` | Estável | 28/11/2025 |
 | Moody's | **BANCO BS2** | Rating de Depósitos Bancários | `A.br` | **`ML A-1.br`** | `+5` | Estável | 09/12/2025 |
 | Moody's | **BANCO LUSO BRASILEIRO** | Rating de Depósitos Bancários | `BBB+.br` | **`ML A-2.br`** | `+5` | Estável | 12/12/2025 |
-| Moody's | **RED** | Rating de Depósitos Bancários | `B.br` | **`ML A-1.br`** | `+14` | Estável | 09/11/2026 |
-| Moody's | **RED** | Rating de Emissor | `B.br` | **`AAA.br`** | `+14` | Estável | 09/11/2026 |
 | Moody's | **BR PARTNERS BANCO INVESTIMENTO** | Rating de Depósitos Bancários | `AA.br` | **`ML A-1.br`** | `+2` | Estável | 19/12/2025 |
 | Moody's | **UNIPRIME IGUACU** | Rating de Depósitos Bancários | `BB-.br` | **`ML B.br`** | `+8` | Estável | 22/10/2026 |
 | Moody's | **COOPERATIVA CENTRAL CREDITO ECONOMIA INTERACAO SOLIDARIA** | Rating de Depósitos Bancários | `A-.br` | **`ML A-2.br`** | `+4` | Estável | 15/12/2026 |
@@ -55,10 +53,10 @@
 | Fitch | **COOPERATIVA CREDITO UNICRED CENTRO** | National Long Term Rating | `A(bra)` | **`A+(bra)`** | `+1` | Estável | 18/12/2026 |
 | Austin | **RED** | SENIORES ÚNICA | `brBB` | **`brBBB`** | `+3` | Estável | 27/10/2020 |
 | Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB-` | **`brBBB+`** | `+2` | Estável | 06/03/2024 |
-| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB-` | **`brBB+`** | `+2` | Negativa | 09/10/2025 |
+| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB-` | **`brBBB`** | `+4` | Negativa | 09/10/2025 |
 | Fitch | **ECO SECURITIZADORA 2022** | notes ser 2 | `AA-sf(bra)` | **`AAAsf(bra)`** | `+3` | Estável | 24/06/2026 |
 
-### 🔴 Rebaixamentos de Rating (Downgrades) — 34
+### 🔴 Rebaixamentos de Rating (Downgrades) — 33
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Moody's | **COMPANHIA SANEAMENTO AMBIENTAL DISTRITO FEDERAL** | Rating de Emissor | `AAA.br` | **`AA.br`** | `-2` | Negativa | 08/12/2026 |
@@ -71,7 +69,6 @@
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | National Long Term Rating | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | Local Currency Long Term Issuer Default Rating | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
 | Austin | **FIDC** | SENIORES 4ª SÉRIE | `brAA-` | **`brBBB-`** | `-6` | Estável | 02/04/2020 |
-| Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA` | **`brAA-`** | `-1` | Estável | 27/09/2019 |
 | Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brBB+` | **`brB-`** | `-5` | Estável | 12/08/2024 |
 | Moody's | **BRK AMBIENTAL** | 1ª Emissão de Debêntures - Série Única | `AA+.br` | **`AA.br`** | `-1` | Estável | 18/12/2026 |
 | Moody's | **BETA PRODUTORA ENERGIA SPE** | 1ª Emissão de Debêntures - Série Única | `A-.br` | **`BB.br`** | `-5` | RUR para Rebaixamento | 28/12/2026 |
@@ -153,7 +150,7 @@
 | Liberum | **SIMPLIX CONSIGNADO PRIVADO II FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESP LIMITADA** | Mezanino - Longo prazo | `BB-` | Estável | **Negativa** | 15/12/2026 |
 | Fitch | **RDVE SUBHOLDING** | BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022 | `AA(bra)` | Estável | **Negativa** | 16/12/2026 |
 
-### 🔵 Novos Ratings Atribuídos (65)
+### 🔵 Novos Ratings Atribuídos (66)
 | Agência | Emissor | Instrumento / Tipo | Rating | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | Fitch | **VIBRA ENERGIA** | Long Term Issuer Default Rating | **`BBB-`** | Estável | 07/12/2026 |
@@ -166,18 +163,18 @@
 | Moody's | **RAIZEN** | Rating de Emissor | **`BBB+.br`** | Positiva | 30/12/2026 |
 | Moody's | **RAIZEN ENERGIA** | 7ª Emissão de Debêntures - Série Única | **`BB+.br`** | Estável | 30/12/2026 |
 | Fitch | **PRAVALER CREDITO UNIVERSITARIO III FIDC** | notes ser 3 | **`AAA(EXP)sf(bra)`** | Estável | 15/12/2026 |
-| Moody's | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS** | N/A | **`(P)AAA.br (sf)`** | Estável | 04/12/2026 |
 | Fitch | **IP SUL CONCESSIONARIA ILUMINACAO PUBLICA** | BRL 61.33 mln Floating IPCA (Brazil) 7.266% bond/note 15-Dec-2035 | **`AA(bra)`** | Estável | 02/12/2026 |
-| Moody's | **RAIA DROGASIL** | 12ª Emissão de Debêntures - Série Única | **`AAA.br`** | Estável | 02/12/2026 |
 | Fitch | **IP SUL CONCESSIONARIA ILUMINACAO PUBLICA** | BRL 58 mln Floating IPCA (Brazil) 7.267% bond/note 15-Dec-2035 | **`AA(bra)`** | Estável | 02/12/2026 |
-| Moody's | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | 2ª Emissão de Debêntures – Série Única | **`AAA.br`** | Estável | 03/12/2026 |
+| Moody's | **RAIA DROGASIL** | 12ª Emissão de Debêntures - Série Única | **`AAA.br`** | Estável | 02/12/2026 |
 | Fitch | **GRUPO FARTURA HORTIFRUT** | BRL 302 mln Floating CDI (Brazil) 1.3% bond/note 20-Dec-2030 | **`A-(bra)`** | Estável | 03/12/2026 |
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Longo prazo | **`A`** | Estável | 03/12/2026 |
 | Liberum | **DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA** | Senior - Curto prazo | **`CP2`** | Estável | 03/12/2026 |
+| Moody's | **COMPANHIA GAS ESTADO RIO GRANDE SUL** | 2ª Emissão de Debêntures – Série Única | **`AAA.br`** | Estável | 03/12/2026 |
+| Moody's | **FUNDO INVESTIMENTO DIREITOS CREDITORIOS FIDC PF FGTS** | N/A | **`(P)AAA.br (sf)`** | Estável | 04/12/2026 |
 | Moody's | **TIM** | 9ª Emissão de Debêntures - Série Única | **`A+.br`** | Positiva | 04/12/2026 |
-| Moody's | **SOLIS PINE MULTI** | N/A | **`AAA.br (sf)`** | Estável | 07/12/2026 |
 | Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 1a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
 | Fitch | **AXIA ENERGIA UHE SANTO ANTONIO** | 1a Emissao - 2a serie | **`AAA(bra)`** | Estável | 07/12/2026 |
+| Moody's | **SOLIS PINE MULTI** | N/A | **`AAA.br (sf)`** | Estável | 07/12/2026 |
 | Austin | **XVI FIDC** | SUBORDINADAS PREFERENCIAIS | **`brBBB+`** | Estável | 08/12/2026 |
 | Austin | **XVI FIDC** | SENIORES ÚNICA | **`brA+`** | Estável | 08/12/2026 |
 | Fitch | **SUZANO** | BRL 2 bln Floating bond/note 15-Sep-2038 | **`AAA(bra)`** | Estável | 08/12/2026 |
@@ -186,7 +183,7 @@
 | Fitch | **SUZANO** | BRL 956.75 mln Floating bond/note 15-Sep-2035 | **`AAA(bra)`** | Estável | 08/12/2026 |
 | Moody's | **IGUA SERGIPE** | 5ª Emissão de Debêntures - 1ª Série | **`AA-.br`** | Estável | 08/12/2026 |
 | Moody's | **IGUA SERGIPE** | 5ª Emissão de Debêntures - 2ª Série | **`AA-.br`** | Estável | 08/12/2026 |
-| *...e mais 35 novos ratings.* | | | | | |
+| *...e mais 36 novos ratings.* | | | | | |
 
 ### ⚪ Ratings Retirados / Liquidados (23)
 | Agência | Emissor | Instrumento / Tipo | Último Rating | Perspectiva | Data |
@@ -217,4 +214,4 @@
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (31/12/2026 → 01/01/2027)
-*Total nas últimas 24h: 🟢 0 upgrades | 🔴 1 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 1 retirados.*
+*Total nas últimas 24h: 🟢 3 upgrades | 🔴 3 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 1 retirados.*
