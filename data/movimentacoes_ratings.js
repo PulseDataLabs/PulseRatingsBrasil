@@ -1,48 +1,48 @@
 window.PULSERATINGS_MOVIMENTACOES = {
-  "timestamp": "2026-12-31T18:29:14.316730",
-  "dt_atual": "2026-12-31",
-  "dt_anterior": "2026-12-30",
+  "timestamp": "2027-01-01T01:59:48.494355",
+  "dt_atual": "2027-01-01",
+  "dt_anterior": "2026-12-31",
   "resumo": {
     "upgrades_emissores": 37,
     "upgrades_emissoes": 4,
     "total_upgrades": 41,
     "downgrades_emissores": 9,
-    "downgrades_emissoes": 26,
-    "total_downgrades": 35,
+    "downgrades_emissoes": 23,
+    "total_downgrades": 32,
     "novos_emissores": 8,
     "novos_emissoes": 57,
     "total_novos": 65,
     "outlooks_emissores": 10,
-    "outlooks_emissoes": 46,
-    "total_outlooks": 56,
+    "outlooks_emissoes": 43,
+    "total_outlooks": 53,
     "retirados_emissores": 3,
-    "retirados_emissoes": 22,
-    "total_retirados": 25
+    "retirados_emissoes": 20,
+    "total_retirados": 23
   },
   "periodo_recente": {
-    "dt_atual": "2026-12-31",
-    "dt_anterior": "2026-12-01",
+    "dt_atual": "2027-01-01",
+    "dt_anterior": "2026-12-02",
     "resumo": {
       "upgrades_emissores": 37,
       "upgrades_emissoes": 4,
       "total_upgrades": 41,
       "downgrades_emissores": 9,
-      "downgrades_emissoes": 26,
-      "total_downgrades": 35,
+      "downgrades_emissoes": 23,
+      "total_downgrades": 32,
       "novos_emissores": 8,
       "novos_emissoes": 57,
       "total_novos": 65,
       "outlooks_emissores": 10,
-      "outlooks_emissoes": 46,
-      "total_outlooks": 56,
+      "outlooks_emissoes": 43,
+      "total_outlooks": 53,
       "retirados_emissores": 3,
-      "retirados_emissoes": 22,
-      "total_retirados": 25
+      "retirados_emissoes": 20,
+      "total_retirados": 23
     },
     "emissores": {
       "tipo": "emissores",
-      "dt_atual": "2026-12-31",
-      "dt_anterior": "2026-12-01",
+      "dt_atual": "2027-01-01",
+      "dt_anterior": "2026-12-02",
       "upgrades": [
         {
           "agencia": "Moody's",
@@ -968,8 +968,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
     },
     "emissoes": {
       "tipo": "emissoes",
-      "dt_atual": "2026-12-31",
-      "dt_anterior": "2026-12-01",
+      "dt_atual": "2027-01-01",
+      "dt_anterior": "2026-12-02",
       "upgrades": [
         {
           "agencia": "Austin",
@@ -1005,13 +1005,13 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "cnpj_emissor": "12536691000121",
           "instrumento": "SUBORDINADAS MEZANINO",
           "dt_acao": "2025-10-09",
-          "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
-          "rating_anterior": "brBB",
-          "rating_atual": "brBB+",
+          "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+          "rating_anterior": "brBB-",
+          "rating_atual": "brBBB",
           "outlook_anterior": "Negativa",
           "outlook_atual": "Negativa",
           "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+1"
+          "variacao_notches": "+4"
         },
         {
           "agencia": "Fitch",
@@ -1045,20 +1045,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "variacao_notches": "-6"
         },
         {
-          "agencia": "Austin",
-          "emissor": "FIDC IC SOMAPAY",
-          "cnpj_emissor": "",
-          "instrumento": "SUBORDINADAS MEZANINO",
-          "dt_acao": "2024-08-12",
-          "link": "https://www.austin.com.br/Historico-Rating/4694/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
-          "rating_anterior": "brBB+",
-          "rating_atual": "brB-",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-5"
-        },
-        {
           "agencia": "Moody's",
           "emissor": "BRK AMBIENTAL",
           "cnpj_emissor": "05380441000180",
@@ -1073,20 +1059,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "variacao_notches": "-1"
         },
         {
-          "agencia": "Fitch",
-          "emissor": "ECO SECURITIZADORA 2025",
-          "cnpj_emissor": "10.753.164/0001-43",
-          "instrumento": "notes ser 4",
-          "dt_acao": "2026-12-02",
-          "link": "https://www.fitchratings.com/entity/eco-securitizadora-2025-405-1-2-3-4-lar-97771682#issues",
-          "rating_anterior": "AAAsf(bra)",
-          "rating_atual": "Asf(bra)",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Positiva",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-5"
-        },
-        {
           "agencia": "Moody's",
           "emissor": "BETA PRODUTORA ENERGIA SPE",
           "cnpj_emissor": "11371025000118",
@@ -1097,20 +1069,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "rating_atual": "BB.br",
           "outlook_anterior": "Negativa",
           "outlook_atual": "RUR para Rebaixamento",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-5"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "ECO SECURITIZADORA 2026",
-          "cnpj_emissor": "10.753.164/0001-43",
-          "instrumento": "notes ser 4",
-          "dt_acao": "2026-12-02",
-          "link": "https://www.fitchratings.com/entity/eco-securitizadora-2026-442-1-2-3-4-lar-97866647#issues",
-          "rating_anterior": "AAAsf(bra)",
-          "rating_atual": "Asf(bra)",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Positiva",
           "tipo_movimento": "DOWNGRADE",
           "variacao_notches": "-5"
         },
@@ -1422,19 +1380,9 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "instrumento": "notes ser 3",
           "dt_acao": "2026-12-15",
           "link": "https://www.fitchratings.com/entity/credito-universitario-iii-fidc-97848777#issues",
+          "rating_anterior": "NRsf",
           "rating_atual": "AAA(EXP)sf(bra)",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "RED",
-          "cnpj_emissor": "08632394000102",
-          "instrumento": "N/A",
-          "dt_acao": "2026-12-01",
-          "link": "",
-          "rating_atual": "BBB-.br (sf)",
+          "outlook_anterior": "Estável",
           "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
@@ -1447,18 +1395,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "dt_acao": "2026-12-04",
           "link": "",
           "rating_atual": "(P)AAA.br (sf)",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "CONCESSIONARIA LINHAS 5 17 METRO SAO PAULO",
-          "cnpj_emissor": "29938085000135",
-          "instrumento": "3rd Debentures Issuance",
-          "dt_acao": "2026-12-01",
-          "link": "https://www.fitchratings.com/entity/concessionaria-das-linhas-5-e-17-do-metro-de-sao-paulo-sa-98002500#issues",
-          "rating_atual": "AAA(bra)",
           "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
@@ -1500,6 +1436,18 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "variacao_notches": "—"
         },
         {
+          "agencia": "Moody's",
+          "emissor": "COMPANHIA GAS ESTADO RIO GRANDE SUL",
+          "cnpj_emissor": "72300122000104",
+          "instrumento": "2ª Emissão de Debêntures – Série Única",
+          "dt_acao": "2026-12-03",
+          "link": "",
+          "rating_atual": "AAA.br",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
           "agencia": "Fitch",
           "emissor": "GRUPO FARTURA HORTIFRUT",
           "cnpj_emissor": "04972092000122",
@@ -1531,18 +1479,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "dt_acao": "2026-12-03",
           "link": "https://www.liberumratings.com.br/detalhes-ativo/29356",
           "rating_atual": "CP2",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "COMPANHIA GAS ESTADO RIO GRANDE SUL",
-          "cnpj_emissor": "72300122000104",
-          "instrumento": "2ª Emissão de Debêntures – Série Única",
-          "dt_acao": "2026-12-03",
-          "link": "",
-          "rating_atual": "AAA.br",
           "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
@@ -1599,10 +1535,10 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "agencia": "Austin",
           "emissor": "XVI FIDC",
           "cnpj_emissor": "",
-          "instrumento": "SENIORES ÚNICA",
+          "instrumento": "SUBORDINADAS PREFERENCIAIS",
           "dt_acao": "2026-12-08",
-          "link": "https://www.austin.com.br/Historico-Rating/5301/XVI_FIDC_-_Seniores_Única",
-          "rating_atual": "brA+",
+          "link": "https://www.austin.com.br/Historico-Rating/5302/XVI_FIDC_-_Subordinadas_Preferenciais_",
+          "rating_atual": "brBBB+",
           "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
@@ -1611,10 +1547,10 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "agencia": "Austin",
           "emissor": "XVI FIDC",
           "cnpj_emissor": "",
-          "instrumento": "SUBORDINADAS PREFERENCIAIS",
+          "instrumento": "SENIORES ÚNICA",
           "dt_acao": "2026-12-08",
-          "link": "https://www.austin.com.br/Historico-Rating/5302/XVI_FIDC_-_Subordinadas_Preferenciais_",
-          "rating_atual": "brBBB+",
+          "link": "https://www.austin.com.br/Historico-Rating/5301/XVI_FIDC_-_Seniores_Única",
+          "rating_atual": "brA+",
           "outlook_atual": "Estável",
           "tipo_movimento": "NOVO",
           "variacao_notches": "—"
@@ -2007,6 +1943,18 @@ window.PULSERATINGS_MOVIMENTACOES = {
         },
         {
           "agencia": "Moody's",
+          "emissor": "BLOCO ONZE AEROPORTOS",
+          "cnpj_emissor": "48725405000113",
+          "instrumento": "N/A",
+          "dt_acao": "2026-12-23",
+          "link": "",
+          "rating_atual": "AAA.br",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Moody's",
           "emissor": "IS GREEN SOLFACIL VIII FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
           "cnpj_emissor": "70264590000145",
           "instrumento": "N/A",
@@ -2071,6 +2019,18 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "emissor": "MANTIQUEIRA HOLDING",
           "cnpj_emissor": "46568486000160",
           "instrumento": "1ª Emissão de Debêntures - Série Única",
+          "dt_acao": "2026-12-29",
+          "link": "",
+          "rating_atual": "AAA.br",
+          "outlook_atual": "Estável",
+          "tipo_movimento": "NOVO",
+          "variacao_notches": "—"
+        },
+        {
+          "agencia": "Moody's",
+          "emissor": "MANTIQUEIRA HOLDING",
+          "cnpj_emissor": "46568486000160",
+          "instrumento": "N/A",
           "dt_acao": "2026-12-29",
           "link": "",
           "rating_atual": "AAA.br",
@@ -2640,45 +2600,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         },
         {
           "agencia": "Fitch",
-          "emissor": "HABITASEC 2022",
-          "cnpj_emissor": "",
-          "instrumento": "notes ser 1",
-          "dt_acao": "2026-12-02",
-          "link": "https://www.fitchratings.com/entity/habitasec-2022-1-lar-97435851#issues",
-          "rating_atual": "Asf(bra)",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Positiva",
-          "tipo_movimento": "OUTLOOK",
-          "variacao_notches": "0"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "HABITASEC 2022",
-          "cnpj_emissor": "",
-          "instrumento": "notes ser 2",
-          "dt_acao": "2026-12-02",
-          "link": "https://www.fitchratings.com/entity/habitasec-2022-1-lar-97435851#issues",
-          "rating_atual": "Asf(bra)",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Positiva",
-          "tipo_movimento": "OUTLOOK",
-          "variacao_notches": "0"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "ECO SECURITIZADORA 2024",
-          "cnpj_emissor": "10.753.164/0001-43",
-          "instrumento": "certificates ser 3",
-          "dt_acao": "2026-12-02",
-          "link": "https://www.fitchratings.com/entity/eco-securitizadora-2024-319-1-2-3-lar-97588422#issues",
-          "rating_atual": "Asf(bra)",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Positiva",
-          "tipo_movimento": "OUTLOOK",
-          "variacao_notches": "0"
-        },
-        {
-          "agencia": "Fitch",
           "emissor": "RDVE SUBHOLDING",
           "cnpj_emissor": "",
           "instrumento": "BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022",
@@ -2715,20 +2636,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "link": "https://www.fitchratings.com/entity/fundo-de-investimento-em-direitos-creditorios-tramontina-i-97277721#issues",
           "rating_anterior": "AAAsf(bra)",
           "rating_atual": "PIFsf(bra)",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "RETIRADO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "FIDC BB VOTORANTIM HIGHLAND INFRAESTRUTURA RL",
-          "cnpj_emissor": "",
-          "instrumento": "notes",
-          "dt_acao": "2026-12-01",
-          "link": "https://www.fitchratings.com/entity/fundo-de-investimento-em-direitos-creditorios-bb-votorantim-highland-infraestrutura-93034891#issues",
-          "rating_anterior": "Csf(bra)",
-          "rating_atual": "WDsf(bra)",
           "outlook_anterior": "Estável",
           "outlook_atual": "Estável",
           "tipo_movimento": "RETIRADO",
@@ -2775,20 +2682,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
           "rating_anterior": "AAAsf(bra)",
           "rating_atual": "PIFsf(bra)",
           "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "RETIRADO",
-          "variacao_notches": "—"
-        },
-        {
-          "agencia": "Fitch",
-          "emissor": "AMPLA ENERGIA SERVICOS",
-          "cnpj_emissor": "33050071000158",
-          "instrumento": "1a Emissao Notas Comerciais  BRL 1800 mln CDI + 0.9% Floating CDI (Brazil) CDI bond/note Apr-2026",
-          "dt_acao": "2026-12-01",
-          "link": "https://www.fitchratings.com/entity/ampla-energia-e-servicos-sa-96591706#issues",
-          "rating_anterior": "F1+(bra)",
-          "rating_atual": "WD(bra)",
-          "outlook_anterior": "Em Observação",
           "outlook_atual": "Estável",
           "tipo_movimento": "RETIRADO",
           "variacao_notches": "—"
@@ -3007,159 +2900,73 @@ window.PULSERATINGS_MOVIMENTACOES = {
     }
   },
   "diario": {
-    "dt_atual": "2026-12-31",
-    "dt_anterior": "2026-12-30",
+    "dt_atual": "2027-01-01",
+    "dt_anterior": "2026-12-31",
     "resumo": {
-      "upgrades_emissores": 3,
+      "upgrades_emissores": 0,
       "upgrades_emissoes": 2,
-      "total_upgrades": 5,
+      "total_upgrades": 2,
       "downgrades_emissores": 0,
-      "downgrades_emissoes": 1,
-      "total_downgrades": 1,
-      "novos_emissores": 1,
+      "downgrades_emissoes": 0,
+      "total_downgrades": 0,
+      "novos_emissores": 0,
       "novos_emissoes": 0,
-      "total_novos": 1,
+      "total_novos": 0,
       "outlooks_emissores": 0,
       "outlooks_emissoes": 0,
       "total_outlooks": 0,
       "retirados_emissores": 0,
-      "retirados_emissoes": 1,
-      "total_retirados": 1
+      "retirados_emissoes": 0,
+      "total_retirados": 0
     },
     "emissores": {
       "tipo": "emissores",
-      "dt_atual": "2026-12-31",
-      "dt_anterior": "2026-12-30",
-      "upgrades": [
-        {
-          "agencia": "Moody's",
-          "emissor": "RED",
-          "cnpj_emissor": "08632394000102",
-          "instrumento": "Rating de Depósitos Bancários",
-          "dt_acao": "2026-11-09",
-          "link": "",
-          "rating_anterior": "B.br",
-          "rating_atual": "ML A-1.br",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+14"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "RED",
-          "cnpj_emissor": "08632394000102",
-          "instrumento": "Rating de Emissor",
-          "dt_acao": "2026-11-09",
-          "link": "",
-          "rating_anterior": "B.br",
-          "rating_atual": "AAA.br",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+14"
-        },
-        {
-          "agencia": "Moody's",
-          "emissor": "RAIZEN ENERGIA",
-          "cnpj_emissor": "08070508000178",
-          "instrumento": "Rating de Emissor",
-          "dt_acao": "2026-12-30",
-          "link": "",
-          "rating_anterior": "CC.br",
-          "rating_atual": "BB.br",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+8"
-        }
-      ],
+      "dt_atual": "2027-01-01",
+      "dt_anterior": "2026-12-31",
+      "upgrades": [],
       "downgrades": [],
-      "novos": [
-        {
-          "agencia": "Moody's",
-          "emissor": "RAIZEN",
-          "cnpj_emissor": "33453598000123",
-          "instrumento": "Rating de Emissor",
-          "dt_acao": "2026-12-30",
-          "link": "",
-          "rating_atual": "BBB+.br",
-          "outlook_atual": "Positiva",
-          "tipo_movimento": "NOVO",
-          "variacao_notches": "—"
-        }
-      ],
+      "novos": [],
       "outlooks": [],
       "retirados": []
     },
     "emissoes": {
       "tipo": "emissoes",
-      "dt_atual": "2026-12-31",
-      "dt_anterior": "2026-12-30",
+      "dt_atual": "2027-01-01",
+      "dt_anterior": "2026-12-31",
       "upgrades": [
         {
           "agencia": "Austin",
-          "emissor": "RED",
-          "cnpj_emissor": "08632394000102",
-          "instrumento": "SENIORES ÚNICA",
-          "dt_acao": "2020-10-27",
-          "link": "https://www.austin.com.br/Historico-Rating/3642/Intersector_Crédito_Estudantil_FIDC_-_Seniores_Única",
-          "rating_anterior": "brBB",
-          "rating_atual": "brBBB",
+          "emissor": "FIDC IC SOMAPAY",
+          "cnpj_emissor": "",
+          "instrumento": "SUBORDINADAS MEZANINO",
+          "dt_acao": "2024-08-12",
+          "link": "https://www.austin.com.br/Historico-Rating/4693/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
+          "rating_anterior": "brB-",
+          "rating_atual": "brBB+",
           "outlook_anterior": "Estável",
           "outlook_atual": "Estável",
           "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+3"
+          "variacao_notches": "+5"
         },
         {
-          "agencia": "Moody's",
-          "emissor": "RAIZEN ENERGIA",
-          "cnpj_emissor": "08070508000178",
-          "instrumento": "7ª Emissão de Debêntures - Série Única",
-          "dt_acao": "2026-12-30",
-          "link": "",
-          "rating_anterior": "CC.br",
-          "rating_atual": "BB+.br",
-          "outlook_anterior": "Negativa",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "UPGRADE",
-          "variacao_notches": "+9"
-        }
-      ],
-      "downgrades": [
-        {
           "agencia": "Austin",
-          "emissor": "FIDC",
-          "cnpj_emissor": "00822299000160",
-          "instrumento": "SENIORES 4ª SÉRIE",
-          "dt_acao": "2020-04-02",
-          "link": "https://www.austin.com.br/Historico-Rating/3496/FIC_FIDC_Sul_Brasil_Mezanino_-_Seniores_4ª_série",
-          "rating_anterior": "brAA-",
-          "rating_atual": "brBBB-",
-          "outlook_anterior": "Estável",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "DOWNGRADE",
-          "variacao_notches": "-6"
+          "emissor": "FICTOR INVEST FIDC",
+          "cnpj_emissor": "12536691000121",
+          "instrumento": "SUBORDINADAS MEZANINO",
+          "dt_acao": "2025-10-09",
+          "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+          "rating_anterior": "brBB+",
+          "rating_atual": "brBBB",
+          "outlook_anterior": "Negativa",
+          "outlook_atual": "Negativa",
+          "tipo_movimento": "UPGRADE",
+          "variacao_notches": "+2"
         }
       ],
+      "downgrades": [],
       "novos": [],
       "outlooks": [],
-      "retirados": [
-        {
-          "agencia": "Fitch",
-          "emissor": "COMPANHIA RIOGRANDENSE SANEAMENTO CORSAN",
-          "cnpj_emissor": "54748175000100",
-          "instrumento": "BRL 1.5 bln 1st serie bond/note 31-Dec-2026",
-          "dt_acao": "2026-12-31",
-          "link": "https://www.fitchratings.com/entity/companhia-riograndense-de-saneamento-corsan-97071542#issues",
-          "rating_anterior": "AA-(bra)",
-          "rating_atual": "NR",
-          "outlook_anterior": "Em Observação",
-          "outlook_atual": "Estável",
-          "tipo_movimento": "RETIRADO",
-          "variacao_notches": "—"
-        }
-      ]
+      "retirados": []
     }
   },
   "movimentacoes": [
@@ -3178,7 +2985,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3195,7 +3002,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+8",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3210,7 +3017,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3227,7 +3034,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3244,7 +3051,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3261,7 +3068,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3276,7 +3083,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3293,7 +3100,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3308,7 +3115,22 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
+    },
+    {
+      "agencia": "Moody's",
+      "emissor": "MANTIQUEIRA HOLDING",
+      "cnpj_emissor": "46568486000160",
+      "instrumento": "N/A",
+      "dt_acao": "2026-12-29",
+      "link": "",
+      "rating_atual": "AAA.br",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3323,7 +3145,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3340,7 +3162,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3357,7 +3179,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-5",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Austin",
@@ -3372,7 +3194,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Austin",
@@ -3387,7 +3209,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3403,7 +3225,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3418,7 +3240,22 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
+    },
+    {
+      "agencia": "Moody's",
+      "emissor": "BLOCO ONZE AEROPORTOS",
+      "cnpj_emissor": "48725405000113",
+      "instrumento": "N/A",
+      "dt_acao": "2026-12-23",
+      "link": "",
+      "rating_atual": "AAA.br",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3433,7 +3270,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3450,7 +3287,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-2",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3467,7 +3304,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3484,7 +3321,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3501,7 +3338,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3518,7 +3355,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3535,7 +3372,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3553,7 +3390,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3571,7 +3408,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3589,7 +3426,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3607,7 +3444,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3625,7 +3462,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3643,7 +3480,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3661,7 +3498,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3676,7 +3513,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3691,7 +3528,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3707,7 +3544,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3724,7 +3561,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3741,7 +3578,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3756,7 +3593,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3771,7 +3608,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3786,7 +3623,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -3802,7 +3639,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -3818,7 +3655,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -3834,7 +3671,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -3850,7 +3687,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -3866,7 +3703,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3883,7 +3720,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3900,7 +3737,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+3",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3917,7 +3754,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3932,7 +3769,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3948,7 +3785,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -3965,7 +3802,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3980,7 +3817,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -3995,7 +3832,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -4011,7 +3848,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -4027,7 +3864,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4044,7 +3881,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4061,7 +3898,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-2",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -4077,7 +3914,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4094,7 +3931,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4111,7 +3948,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -4127,7 +3964,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -4143,7 +3980,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4160,7 +3997,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4177,7 +4014,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4194,7 +4031,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4209,7 +4046,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4225,7 +4062,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4240,7 +4077,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4256,7 +4093,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4273,7 +4110,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -4290,7 +4127,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4306,7 +4143,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4315,13 +4152,15 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "instrumento": "notes ser 3",
       "dt_acao": "2026-12-15",
       "link": "https://www.fitchratings.com/entity/credito-universitario-iii-fidc-97848777#issues",
+      "rating_anterior": "NRsf",
       "rating_atual": "AAA(EXP)sf(bra)",
+      "outlook_anterior": "Estável",
       "outlook_atual": "Estável",
       "tipo_movimento": "NOVO",
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4336,7 +4175,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4352,7 +4191,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4367,7 +4206,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4382,7 +4221,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -4397,7 +4236,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -4413,7 +4252,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -4429,7 +4268,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4446,7 +4285,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4463,7 +4302,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4479,7 +4318,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4496,7 +4335,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-5",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4513,7 +4352,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-9",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4528,7 +4367,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4543,7 +4382,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4558,7 +4397,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4573,7 +4412,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4588,7 +4427,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4605,7 +4444,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -4622,7 +4461,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+3",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4639,7 +4478,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4656,7 +4495,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4672,7 +4511,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4688,7 +4527,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4705,7 +4544,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-3",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4720,7 +4559,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4735,7 +4574,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4750,7 +4589,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4765,7 +4604,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -4782,7 +4621,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4799,7 +4638,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-2",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -4815,7 +4654,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4831,7 +4670,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4848,7 +4687,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-12",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4865,7 +4704,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-14",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4882,7 +4721,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4899,7 +4738,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-2",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -4914,7 +4753,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -4930,7 +4769,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -4947,7 +4786,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -4962,7 +4801,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -4977,7 +4816,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -4992,7 +4831,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5008,7 +4847,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5024,7 +4863,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5040,7 +4879,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5056,7 +4895,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5072,7 +4911,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5088,7 +4927,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5104,7 +4943,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5120,7 +4959,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5136,7 +4975,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5152,7 +4991,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5168,7 +5007,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5184,7 +5023,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5200,7 +5039,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5216,7 +5055,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5232,7 +5071,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5248,7 +5087,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5264,7 +5103,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5280,7 +5119,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5296,7 +5135,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5312,7 +5151,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5328,7 +5167,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5344,7 +5183,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5360,7 +5199,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5376,7 +5215,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5392,7 +5231,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5408,7 +5247,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5424,7 +5263,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Liberum",
@@ -5440,7 +5279,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5457,7 +5296,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5474,7 +5313,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5491,7 +5330,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -5508,22 +5347,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-2",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Austin",
-      "emissor": "XVI FIDC",
-      "cnpj_emissor": "",
-      "instrumento": "SENIORES ÚNICA",
-      "dt_acao": "2026-12-08",
-      "link": "https://www.austin.com.br/Historico-Rating/5301/XVI_FIDC_-_Seniores_Única",
-      "rating_atual": "brA+",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Austin",
@@ -5538,7 +5362,22 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
+    },
+    {
+      "agencia": "Austin",
+      "emissor": "XVI FIDC",
+      "cnpj_emissor": "",
+      "instrumento": "SENIORES ÚNICA",
+      "dt_acao": "2026-12-08",
+      "link": "https://www.austin.com.br/Historico-Rating/5301/XVI_FIDC_-_Seniores_Única",
+      "rating_atual": "brA+",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5553,7 +5392,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5568,7 +5407,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5583,7 +5422,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5598,7 +5437,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -5613,7 +5452,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -5628,7 +5467,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -5643,7 +5482,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5658,7 +5497,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5673,7 +5512,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5688,7 +5527,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissor",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -5703,7 +5542,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5718,7 +5557,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5733,7 +5572,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5750,7 +5589,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-1",
       "categoria": "Emissor",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -5765,7 +5604,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -5780,7 +5619,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -5796,7 +5635,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -5812,52 +5651,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissão",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "GRUPO FARTURA HORTIFRUT",
-      "cnpj_emissor": "04972092000122",
-      "instrumento": "BRL 302 mln Floating CDI (Brazil) 1.3% bond/note 20-Dec-2030",
-      "dt_acao": "2026-12-03",
-      "link": "https://www.fitchratings.com/entity/grupo-fartura-de-hortifrut-sa-97263297#issues",
-      "rating_atual": "A-(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Liberum",
-      "emissor": "DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-      "cnpj_emissor": "68492961000102",
-      "instrumento": "Senior - Longo prazo",
-      "dt_acao": "2026-12-03",
-      "link": "https://www.liberumratings.com.br/detalhes-ativo/29356",
-      "rating_atual": "A",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Liberum",
-      "emissor": "DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-      "cnpj_emissor": "68492961000102",
-      "instrumento": "Senior - Curto prazo",
-      "dt_acao": "2026-12-03",
-      "link": "https://www.liberumratings.com.br/detalhes-ativo/29356",
-      "rating_atual": "CP2",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -5872,7 +5666,52 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "GRUPO FARTURA HORTIFRUT",
+      "cnpj_emissor": "04972092000122",
+      "instrumento": "BRL 302 mln Floating CDI (Brazil) 1.3% bond/note 20-Dec-2030",
+      "dt_acao": "2026-12-03",
+      "link": "https://www.fitchratings.com/entity/grupo-fartura-de-hortifrut-sa-97263297#issues",
+      "rating_atual": "A-(bra)",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2027-01-01"
+    },
+    {
+      "agencia": "Liberum",
+      "emissor": "DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+      "cnpj_emissor": "68492961000102",
+      "instrumento": "Senior - Longo prazo",
+      "dt_acao": "2026-12-03",
+      "link": "https://www.liberumratings.com.br/detalhes-ativo/29356",
+      "rating_atual": "A",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2027-01-01"
+    },
+    {
+      "agencia": "Liberum",
+      "emissor": "DAYCOVAL LONDRES PB I FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+      "cnpj_emissor": "68492961000102",
+      "instrumento": "Senior - Curto prazo",
+      "dt_acao": "2026-12-03",
+      "link": "https://www.liberumratings.com.br/detalhes-ativo/29356",
+      "rating_atual": "CP2",
+      "outlook_atual": "Estável",
+      "tipo_movimento": "NOVO",
+      "variacao_notches": "—",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5888,41 +5727,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "0",
       "categoria": "Emissor",
       "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "ECO SECURITIZADORA 2025",
-      "cnpj_emissor": "10.753.164/0001-43",
-      "instrumento": "notes ser 4",
-      "dt_acao": "2026-12-02",
-      "link": "https://www.fitchratings.com/entity/eco-securitizadora-2025-405-1-2-3-4-lar-97771682#issues",
-      "rating_anterior": "AAAsf(bra)",
-      "rating_atual": "Asf(bra)",
-      "outlook_anterior": "Estável",
-      "outlook_atual": "Positiva",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-5",
-      "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "ECO SECURITIZADORA 2026",
-      "cnpj_emissor": "10.753.164/0001-43",
-      "instrumento": "notes ser 4",
-      "dt_acao": "2026-12-02",
-      "link": "https://www.fitchratings.com/entity/eco-securitizadora-2026-442-1-2-3-4-lar-97866647#issues",
-      "rating_anterior": "AAAsf(bra)",
-      "rating_atual": "Asf(bra)",
-      "outlook_anterior": "Estável",
-      "outlook_atual": "Positiva",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-5",
-      "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5939,7 +5744,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-10",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5954,7 +5759,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -5969,7 +5774,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -5984,55 +5789,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "HABITASEC 2022",
-      "cnpj_emissor": "",
-      "instrumento": "notes ser 1",
-      "dt_acao": "2026-12-02",
-      "link": "https://www.fitchratings.com/entity/habitasec-2022-1-lar-97435851#issues",
-      "rating_atual": "Asf(bra)",
-      "outlook_anterior": "Estável",
-      "outlook_atual": "Positiva",
-      "tipo_movimento": "OUTLOOK",
-      "variacao_notches": "0",
-      "categoria": "Emissão",
-      "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "HABITASEC 2022",
-      "cnpj_emissor": "",
-      "instrumento": "notes ser 2",
-      "dt_acao": "2026-12-02",
-      "link": "https://www.fitchratings.com/entity/habitasec-2022-1-lar-97435851#issues",
-      "rating_atual": "Asf(bra)",
-      "outlook_anterior": "Estável",
-      "outlook_atual": "Positiva",
-      "tipo_movimento": "OUTLOOK",
-      "variacao_notches": "0",
-      "categoria": "Emissão",
-      "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "ECO SECURITIZADORA 2024",
-      "cnpj_emissor": "10.753.164/0001-43",
-      "instrumento": "certificates ser 3",
-      "dt_acao": "2026-12-02",
-      "link": "https://www.fitchratings.com/entity/eco-securitizadora-2024-319-1-2-3-lar-97588422#issues",
-      "rating_atual": "Asf(bra)",
-      "outlook_anterior": "Estável",
-      "outlook_atual": "Positiva",
-      "tipo_movimento": "OUTLOOK",
-      "variacao_notches": "0",
-      "categoria": "Emissão",
-      "tipo": "OUTLOOK",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -6050,7 +5807,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -6067,71 +5824,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Moody's",
-      "emissor": "RED",
-      "cnpj_emissor": "08632394000102",
-      "instrumento": "N/A",
-      "dt_acao": "2026-12-01",
-      "link": "",
-      "rating_atual": "BBB-.br (sf)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "CONCESSIONARIA LINHAS 5 17 METRO SAO PAULO",
-      "cnpj_emissor": "29938085000135",
-      "instrumento": "3rd Debentures Issuance",
-      "dt_acao": "2026-12-01",
-      "link": "https://www.fitchratings.com/entity/concessionaria-das-linhas-5-e-17-do-metro-de-sao-paulo-sa-98002500#issues",
-      "rating_atual": "AAA(bra)",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "NOVO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "NOVO",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "FIDC BB VOTORANTIM HIGHLAND INFRAESTRUTURA RL",
-      "cnpj_emissor": "",
-      "instrumento": "notes",
-      "dt_acao": "2026-12-01",
-      "link": "https://www.fitchratings.com/entity/fundo-de-investimento-em-direitos-creditorios-bb-votorantim-highland-infraestrutura-93034891#issues",
-      "rating_anterior": "Csf(bra)",
-      "rating_atual": "WDsf(bra)",
-      "outlook_anterior": "Estável",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "RETIRADO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Fitch",
-      "emissor": "AMPLA ENERGIA SERVICOS",
-      "cnpj_emissor": "33050071000158",
-      "instrumento": "1a Emissao Notas Comerciais  BRL 1800 mln CDI + 0.9% Floating CDI (Brazil) CDI bond/note Apr-2026",
-      "dt_acao": "2026-12-01",
-      "link": "https://www.fitchratings.com/entity/ampla-energia-e-servicos-sa-96591706#issues",
-      "rating_anterior": "F1+(bra)",
-      "rating_atual": "WD(bra)",
-      "outlook_anterior": "Em Observação",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "RETIRADO",
-      "variacao_notches": "—",
-      "categoria": "Emissão",
-      "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -6149,7 +5842,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -6166,7 +5859,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6183,7 +5876,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+14",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6200,7 +5893,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+14",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6217,7 +5910,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -6235,7 +5928,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "—",
       "categoria": "Emissão",
       "tipo": "RETIRADO",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6252,7 +5945,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+8",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6269,7 +5962,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6286,7 +5979,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6303,7 +5996,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+2",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6320,7 +6013,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+2",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6337,7 +6030,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6354,7 +6047,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Fitch",
@@ -6372,7 +6065,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+3",
       "categoria": "Emissão",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6389,7 +6082,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+2",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6406,7 +6099,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6423,7 +6116,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+3",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6440,7 +6133,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+11",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6457,7 +6150,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6474,7 +6167,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+3",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6491,7 +6184,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6508,7 +6201,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6525,7 +6218,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6542,7 +6235,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+2",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6559,7 +6252,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6576,7 +6269,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6593,7 +6286,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+6",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6610,7 +6303,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+5",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Austin",
@@ -6618,16 +6311,16 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "cnpj_emissor": "12536691000121",
       "instrumento": "SUBORDINADAS MEZANINO",
       "dt_acao": "2025-10-09",
-      "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
-      "rating_anterior": "brBB",
-      "rating_atual": "brBB+",
+      "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+      "rating_anterior": "brBB-",
+      "rating_atual": "brBBB",
       "outlook_anterior": "Negativa",
       "outlook_atual": "Negativa",
       "tipo_movimento": "UPGRADE",
-      "variacao_notches": "+1",
+      "variacao_notches": "+4",
       "categoria": "Emissão",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6644,7 +6337,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+1",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6661,7 +6354,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6678,7 +6371,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Moody's",
@@ -6695,24 +6388,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+4",
       "categoria": "Emissor",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
-    },
-    {
-      "agencia": "Austin",
-      "emissor": "FIDC IC SOMAPAY",
-      "cnpj_emissor": "",
-      "instrumento": "SUBORDINADAS MEZANINO",
-      "dt_acao": "2024-08-12",
-      "link": "https://www.austin.com.br/Historico-Rating/4694/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
-      "rating_anterior": "brBB+",
-      "rating_atual": "brB-",
-      "outlook_anterior": "Estável",
-      "outlook_atual": "Estável",
-      "tipo_movimento": "DOWNGRADE",
-      "variacao_notches": "-5",
-      "categoria": "Emissão",
-      "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Austin",
@@ -6729,7 +6405,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+2",
       "categoria": "Emissão",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Austin",
@@ -6746,7 +6422,7 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "+3",
       "categoria": "Emissão",
       "tipo": "UPGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     },
     {
       "agencia": "Austin",
@@ -6763,10 +6439,64 @@ window.PULSERATINGS_MOVIMENTACOES = {
       "variacao_notches": "-6",
       "categoria": "Emissão",
       "tipo": "DOWNGRADE",
-      "dt_captura": "2026-12-31"
+      "dt_captura": "2027-01-01"
     }
   ],
   "historico_completo": [
+    {
+      "agencia": "Moody's",
+      "emissor": "MANTIQUEIRA HOLDING",
+      "cnpj_emissor": "46568486000160",
+      "cnpj_devedor_vinculado": "",
+      "instrumento": "N/A",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "tipo_movimento": "NOVO",
+      "rating_anterior": "",
+      "rating_atual": "AAA.br",
+      "variacao_notches": "—",
+      "outlook_anterior": "",
+      "outlook_atual": "Estável",
+      "dt_acao": "2026-12-29",
+      "dt_captura": "2027-01-01",
+      "link": ""
+    },
+    {
+      "agencia": "Moody's",
+      "emissor": "BLOCO ONZE AEROPORTOS",
+      "cnpj_emissor": "48725405000113",
+      "cnpj_devedor_vinculado": "",
+      "instrumento": "N/A",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "tipo_movimento": "NOVO",
+      "rating_anterior": "",
+      "rating_atual": "AAA.br",
+      "variacao_notches": "—",
+      "outlook_anterior": "",
+      "outlook_atual": "Estável",
+      "dt_acao": "2026-12-23",
+      "dt_captura": "2027-01-01",
+      "link": ""
+    },
+    {
+      "agencia": "Fitch",
+      "emissor": "PRAVALER CREDITO UNIVERSITARIO III FIDC",
+      "cnpj_emissor": "34408539000104",
+      "cnpj_devedor_vinculado": "",
+      "instrumento": "notes ser 3",
+      "categoria": "Emissão",
+      "tipo": "NOVO",
+      "tipo_movimento": "NOVO",
+      "rating_anterior": "NRsf",
+      "rating_atual": "AAA(EXP)sf(bra)",
+      "variacao_notches": "—",
+      "outlook_anterior": "Estável",
+      "outlook_atual": "Estável",
+      "dt_acao": "2026-12-15",
+      "dt_captura": "2027-01-01",
+      "link": "https://www.fitchratings.com/entity/credito-universitario-iii-fidc-97848777#issues"
+    },
     {
       "agencia": "Fitch",
       "emissor": "COMPANHIA RIOGRANDENSE SANEAMENTO CORSAN",
@@ -119702,8 +119432,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
   ],
   "emissores": {
     "tipo": "emissores",
-    "dt_atual": "2026-12-31",
-    "dt_anterior": "2026-12-01",
+    "dt_atual": "2027-01-01",
+    "dt_anterior": "2026-12-02",
     "upgrades": [
       {
         "agencia": "Moody's",
@@ -120629,8 +120359,8 @@ window.PULSERATINGS_MOVIMENTACOES = {
   },
   "emissoes": {
     "tipo": "emissoes",
-    "dt_atual": "2026-12-31",
-    "dt_anterior": "2026-12-01",
+    "dt_atual": "2027-01-01",
+    "dt_anterior": "2026-12-02",
     "upgrades": [
       {
         "agencia": "Austin",
@@ -120666,13 +120396,13 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "cnpj_emissor": "12536691000121",
         "instrumento": "SUBORDINADAS MEZANINO",
         "dt_acao": "2025-10-09",
-        "link": "https://www.austin.com.br/Historico-Rating/5035/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
-        "rating_anterior": "brBB",
-        "rating_atual": "brBB+",
+        "link": "https://www.austin.com.br/Historico-Rating/5034/Fictor_Invest_FIDC_-_Subordinadas_Mezanino_",
+        "rating_anterior": "brBB-",
+        "rating_atual": "brBBB",
         "outlook_anterior": "Negativa",
         "outlook_atual": "Negativa",
         "tipo_movimento": "UPGRADE",
-        "variacao_notches": "+1"
+        "variacao_notches": "+4"
       },
       {
         "agencia": "Fitch",
@@ -120706,20 +120436,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "variacao_notches": "-6"
       },
       {
-        "agencia": "Austin",
-        "emissor": "FIDC IC SOMAPAY",
-        "cnpj_emissor": "",
-        "instrumento": "SUBORDINADAS MEZANINO",
-        "dt_acao": "2024-08-12",
-        "link": "https://www.austin.com.br/Historico-Rating/4694/FIDC_IC_Somapay_-_Subordinadas_Mezanino_",
-        "rating_anterior": "brBB+",
-        "rating_atual": "brB-",
-        "outlook_anterior": "Estável",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-5"
-      },
-      {
         "agencia": "Moody's",
         "emissor": "BRK AMBIENTAL",
         "cnpj_emissor": "05380441000180",
@@ -120734,20 +120450,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "variacao_notches": "-1"
       },
       {
-        "agencia": "Fitch",
-        "emissor": "ECO SECURITIZADORA 2025",
-        "cnpj_emissor": "10.753.164/0001-43",
-        "instrumento": "notes ser 4",
-        "dt_acao": "2026-12-02",
-        "link": "https://www.fitchratings.com/entity/eco-securitizadora-2025-405-1-2-3-4-lar-97771682#issues",
-        "rating_anterior": "AAAsf(bra)",
-        "rating_atual": "Asf(bra)",
-        "outlook_anterior": "Estável",
-        "outlook_atual": "Positiva",
-        "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-5"
-      },
-      {
         "agencia": "Moody's",
         "emissor": "BETA PRODUTORA ENERGIA SPE",
         "cnpj_emissor": "11371025000118",
@@ -120758,20 +120460,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "rating_atual": "BB.br",
         "outlook_anterior": "Negativa",
         "outlook_atual": "RUR para Rebaixamento",
-        "tipo_movimento": "DOWNGRADE",
-        "variacao_notches": "-5"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "ECO SECURITIZADORA 2026",
-        "cnpj_emissor": "10.753.164/0001-43",
-        "instrumento": "notes ser 4",
-        "dt_acao": "2026-12-02",
-        "link": "https://www.fitchratings.com/entity/eco-securitizadora-2026-442-1-2-3-4-lar-97866647#issues",
-        "rating_anterior": "AAAsf(bra)",
-        "rating_atual": "Asf(bra)",
-        "outlook_anterior": "Estável",
-        "outlook_atual": "Positiva",
         "tipo_movimento": "DOWNGRADE",
         "variacao_notches": "-5"
       },
@@ -121083,19 +120771,9 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "instrumento": "notes ser 3",
         "dt_acao": "2026-12-15",
         "link": "https://www.fitchratings.com/entity/credito-universitario-iii-fidc-97848777#issues",
+        "rating_anterior": "NRsf",
         "rating_atual": "AAA(EXP)sf(bra)",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Moody's",
-        "emissor": "RED",
-        "cnpj_emissor": "08632394000102",
-        "instrumento": "N/A",
-        "dt_acao": "2026-12-01",
-        "link": "",
-        "rating_atual": "BBB-.br (sf)",
+        "outlook_anterior": "Estável",
         "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
@@ -121108,18 +120786,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "dt_acao": "2026-12-04",
         "link": "",
         "rating_atual": "(P)AAA.br (sf)",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "CONCESSIONARIA LINHAS 5 17 METRO SAO PAULO",
-        "cnpj_emissor": "29938085000135",
-        "instrumento": "3rd Debentures Issuance",
-        "dt_acao": "2026-12-01",
-        "link": "https://www.fitchratings.com/entity/concessionaria-das-linhas-5-e-17-do-metro-de-sao-paulo-sa-98002500#issues",
-        "rating_atual": "AAA(bra)",
         "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
@@ -121161,6 +120827,18 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "variacao_notches": "—"
       },
       {
+        "agencia": "Moody's",
+        "emissor": "COMPANHIA GAS ESTADO RIO GRANDE SUL",
+        "cnpj_emissor": "72300122000104",
+        "instrumento": "2ª Emissão de Debêntures – Série Única",
+        "dt_acao": "2026-12-03",
+        "link": "",
+        "rating_atual": "AAA.br",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
         "agencia": "Fitch",
         "emissor": "GRUPO FARTURA HORTIFRUT",
         "cnpj_emissor": "04972092000122",
@@ -121192,18 +120870,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "dt_acao": "2026-12-03",
         "link": "https://www.liberumratings.com.br/detalhes-ativo/29356",
         "rating_atual": "CP2",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "NOVO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Moody's",
-        "emissor": "COMPANHIA GAS ESTADO RIO GRANDE SUL",
-        "cnpj_emissor": "72300122000104",
-        "instrumento": "2ª Emissão de Debêntures – Série Única",
-        "dt_acao": "2026-12-03",
-        "link": "",
-        "rating_atual": "AAA.br",
         "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
@@ -121260,10 +120926,10 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "agencia": "Austin",
         "emissor": "XVI FIDC",
         "cnpj_emissor": "",
-        "instrumento": "SENIORES ÚNICA",
+        "instrumento": "SUBORDINADAS PREFERENCIAIS",
         "dt_acao": "2026-12-08",
-        "link": "https://www.austin.com.br/Historico-Rating/5301/XVI_FIDC_-_Seniores_Única",
-        "rating_atual": "brA+",
+        "link": "https://www.austin.com.br/Historico-Rating/5302/XVI_FIDC_-_Subordinadas_Preferenciais_",
+        "rating_atual": "brBBB+",
         "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
@@ -121272,10 +120938,10 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "agencia": "Austin",
         "emissor": "XVI FIDC",
         "cnpj_emissor": "",
-        "instrumento": "SUBORDINADAS PREFERENCIAIS",
+        "instrumento": "SENIORES ÚNICA",
         "dt_acao": "2026-12-08",
-        "link": "https://www.austin.com.br/Historico-Rating/5302/XVI_FIDC_-_Subordinadas_Preferenciais_",
-        "rating_atual": "brBBB+",
+        "link": "https://www.austin.com.br/Historico-Rating/5301/XVI_FIDC_-_Seniores_Única",
+        "rating_atual": "brA+",
         "outlook_atual": "Estável",
         "tipo_movimento": "NOVO",
         "variacao_notches": "—"
@@ -121668,6 +121334,18 @@ window.PULSERATINGS_MOVIMENTACOES = {
       },
       {
         "agencia": "Moody's",
+        "emissor": "BLOCO ONZE AEROPORTOS",
+        "cnpj_emissor": "48725405000113",
+        "instrumento": "N/A",
+        "dt_acao": "2026-12-23",
+        "link": "",
+        "rating_atual": "AAA.br",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Moody's",
         "emissor": "IS GREEN SOLFACIL VIII FINANCEIRO FUNDO INVESTIMENTO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
         "cnpj_emissor": "70264590000145",
         "instrumento": "N/A",
@@ -121732,6 +121410,18 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "emissor": "MANTIQUEIRA HOLDING",
         "cnpj_emissor": "46568486000160",
         "instrumento": "1ª Emissão de Debêntures - Série Única",
+        "dt_acao": "2026-12-29",
+        "link": "",
+        "rating_atual": "AAA.br",
+        "outlook_atual": "Estável",
+        "tipo_movimento": "NOVO",
+        "variacao_notches": "—"
+      },
+      {
+        "agencia": "Moody's",
+        "emissor": "MANTIQUEIRA HOLDING",
+        "cnpj_emissor": "46568486000160",
+        "instrumento": "N/A",
         "dt_acao": "2026-12-29",
         "link": "",
         "rating_atual": "AAA.br",
@@ -122301,45 +121991,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
       },
       {
         "agencia": "Fitch",
-        "emissor": "HABITASEC 2022",
-        "cnpj_emissor": "",
-        "instrumento": "notes ser 1",
-        "dt_acao": "2026-12-02",
-        "link": "https://www.fitchratings.com/entity/habitasec-2022-1-lar-97435851#issues",
-        "rating_atual": "Asf(bra)",
-        "outlook_anterior": "Estável",
-        "outlook_atual": "Positiva",
-        "tipo_movimento": "OUTLOOK",
-        "variacao_notches": "0"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "HABITASEC 2022",
-        "cnpj_emissor": "",
-        "instrumento": "notes ser 2",
-        "dt_acao": "2026-12-02",
-        "link": "https://www.fitchratings.com/entity/habitasec-2022-1-lar-97435851#issues",
-        "rating_atual": "Asf(bra)",
-        "outlook_anterior": "Estável",
-        "outlook_atual": "Positiva",
-        "tipo_movimento": "OUTLOOK",
-        "variacao_notches": "0"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "ECO SECURITIZADORA 2024",
-        "cnpj_emissor": "10.753.164/0001-43",
-        "instrumento": "certificates ser 3",
-        "dt_acao": "2026-12-02",
-        "link": "https://www.fitchratings.com/entity/eco-securitizadora-2024-319-1-2-3-lar-97588422#issues",
-        "rating_atual": "Asf(bra)",
-        "outlook_anterior": "Estável",
-        "outlook_atual": "Positiva",
-        "tipo_movimento": "OUTLOOK",
-        "variacao_notches": "0"
-      },
-      {
-        "agencia": "Fitch",
         "emissor": "RDVE SUBHOLDING",
         "cnpj_emissor": "",
         "instrumento": "BRL 331 mln 7.042% bond/note 15-Apr-2038 credit agreement dated as of 15-Apr-2022",
@@ -122376,20 +122027,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "link": "https://www.fitchratings.com/entity/fundo-de-investimento-em-direitos-creditorios-tramontina-i-97277721#issues",
         "rating_anterior": "AAAsf(bra)",
         "rating_atual": "PIFsf(bra)",
-        "outlook_anterior": "Estável",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "RETIRADO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "FIDC BB VOTORANTIM HIGHLAND INFRAESTRUTURA RL",
-        "cnpj_emissor": "",
-        "instrumento": "notes",
-        "dt_acao": "2026-12-01",
-        "link": "https://www.fitchratings.com/entity/fundo-de-investimento-em-direitos-creditorios-bb-votorantim-highland-infraestrutura-93034891#issues",
-        "rating_anterior": "Csf(bra)",
-        "rating_atual": "WDsf(bra)",
         "outlook_anterior": "Estável",
         "outlook_atual": "Estável",
         "tipo_movimento": "RETIRADO",
@@ -122436,20 +122073,6 @@ window.PULSERATINGS_MOVIMENTACOES = {
         "rating_anterior": "AAAsf(bra)",
         "rating_atual": "PIFsf(bra)",
         "outlook_anterior": "Estável",
-        "outlook_atual": "Estável",
-        "tipo_movimento": "RETIRADO",
-        "variacao_notches": "—"
-      },
-      {
-        "agencia": "Fitch",
-        "emissor": "AMPLA ENERGIA SERVICOS",
-        "cnpj_emissor": "33050071000158",
-        "instrumento": "1a Emissao Notas Comerciais  BRL 1800 mln CDI + 0.9% Floating CDI (Brazil) CDI bond/note Apr-2026",
-        "dt_acao": "2026-12-01",
-        "link": "https://www.fitchratings.com/entity/ampla-energia-e-servicos-sa-96591706#issues",
-        "rating_anterior": "F1+(bra)",
-        "rating_atual": "WD(bra)",
-        "outlook_anterior": "Em Observação",
         "outlook_atual": "Estável",
         "tipo_movimento": "RETIRADO",
         "variacao_notches": "—"
