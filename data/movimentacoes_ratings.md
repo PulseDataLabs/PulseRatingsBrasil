@@ -8,7 +8,7 @@
 | Categoria | Emissores | Emissões | Total |
 | :--- | :---: | :---: | :---: |
 | 🟢 **Upgrades (Elevações)** | 37 | 4 | **41** |
-| 🔴 **Downgrades (Rebaixamentos)** | 9 | 23 | **32** |
+| 🔴 **Downgrades (Rebaixamentos)** | 9 | 25 | **34** |
 | 🔵 **Novos Ratings** | 8 | 57 | **65** |
 | 🟡 **Mudanças de Perspectiva** | 10 | 43 | **53** |
 | ⚪ **Ratings Retirados / Liquidados** | 3 | 20 | **23** |
@@ -55,10 +55,10 @@
 | Fitch | **COOPERATIVA CREDITO UNICRED CENTRO** | National Long Term Rating | `A(bra)` | **`A+(bra)`** | `+1` | Estável | 18/12/2026 |
 | Austin | **RED** | SENIORES ÚNICA | `brBB` | **`brBBB`** | `+3` | Estável | 27/10/2020 |
 | Austin | **HIGH YIELD YALEEH FIDC** | SUBORDINADAS PREFERENCIAIS | `brBBB-` | **`brBBB+`** | `+2` | Estável | 06/03/2024 |
-| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB-` | **`brBBB`** | `+4` | Negativa | 09/10/2025 |
+| Austin | **FICTOR INVEST FIDC** | SUBORDINADAS MEZANINO | `brBB-` | **`brBB+`** | `+2` | Negativa | 09/10/2025 |
 | Fitch | **ECO SECURITIZADORA 2022** | notes ser 2 | `AA-sf(bra)` | **`AAAsf(bra)`** | `+3` | Estável | 24/06/2026 |
 
-### 🔴 Rebaixamentos de Rating (Downgrades) — 32
+### 🔴 Rebaixamentos de Rating (Downgrades) — 34
 | Agência | Emissor | Instrumento / Tipo | Anterior | Novo Rating | Variação | Perspectiva | Data Ação |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | Moody's | **COMPANHIA SANEAMENTO AMBIENTAL DISTRITO FEDERAL** | Rating de Emissor | `AAA.br` | **`AA.br`** | `-2` | Negativa | 08/12/2026 |
@@ -71,6 +71,8 @@
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | National Long Term Rating | `CCC+(bra)` | **`CCC(bra)`** | `-1` | Em Observação | 22/12/2026 |
 | Fitch | **COMPANHIA SIDERURGICA NACIONAL** | Local Currency Long Term Issuer Default Rating | `CCC+` | **`CCC`** | `-1` | Em Observação | 22/12/2026 |
 | Austin | **FIDC** | SENIORES 4ª SÉRIE | `brAA-` | **`brBBB-`** | `-6` | Estável | 02/04/2020 |
+| Austin | **FIDC CONSIGNADOS FEDERAIS** | SUBORDINADAS PREFERENCIAIS | `brAA` | **`brAA-`** | `-1` | Estável | 27/09/2019 |
+| Austin | **FIDC IC SOMAPAY** | SUBORDINADAS MEZANINO | `brBB+` | **`brB-`** | `-5` | Estável | 12/08/2024 |
 | Moody's | **BRK AMBIENTAL** | 1ª Emissão de Debêntures - Série Única | `AA+.br` | **`AA.br`** | `-1` | Estável | 18/12/2026 |
 | Moody's | **BETA PRODUTORA ENERGIA SPE** | 1ª Emissão de Debêntures - Série Única | `A-.br` | **`BB.br`** | `-5` | RUR para Rebaixamento | 28/12/2026 |
 | Fitch | **RIZA SECURITIZADORA 2022** | notes ser 1 | `CCC+sf(bra)` | **`CCCsf(bra)`** | `-1` | Em Observação | 30/12/2026 |
@@ -215,4 +217,4 @@
 
 ---
 ### ⚡ Movimentações da Última Captura Diária (31/12/2026 → 01/01/2027)
-*Total nas últimas 24h: 🟢 2 upgrades | 🔴 0 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 0 retirados.*
+*Total nas últimas 24h: 🟢 0 upgrades | 🔴 1 downgrades | 🔵 0 novos | 🟡 0 perspectivas | ⚪ 1 retirados.*
